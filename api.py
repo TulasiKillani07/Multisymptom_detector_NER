@@ -541,18 +541,24 @@ async def batch_predict(request: BatchPredictionRequest):
 # ============================================================================
 # MAIN
 # ============================================================================
+# MAIN
+# ============================================================================
 if __name__ == "__main__":
     import uvicorn
+    import os
+    
+    # Get port from environment variable (for Render deployment) or use default
+    port = int(os.getenv("PORT", 8001))
     
     print("🚀 Starting Medical NER API...")
-    print("📍 Server will be available at: http://localhost:8001")
-    print("📖 API docs: http://localhost:8001/docs")
+    print(f"📍 Server will be available at: http://localhost:{port}")
+    print(f"📖 API docs: http://localhost:{port}/docs")
     print("🔄 Auto-reload enabled (reload_delay=2s)")
     
     uvicorn.run(
         "api:app",
         host="0.0.0.0",
-        port=8001,
+        port=port,
         reload=True,
         reload_delay=2
     )
