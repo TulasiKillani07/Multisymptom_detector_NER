@@ -1,0 +1,101 @@
+# Medical NER Model Configuration
+
+# Project Settings
+project:
+  name: "Medical NER Model"
+  version: "1.0.0"
+  description: "Named Entity Recognition for Medical Text"
+
+# Paths
+paths:
+  data:
+    raw: "data/raw"
+    training: "data/training"
+  models:
+    output: "models"
+    trained: "models/medical_ner_model"
+  outputs:
+    logs: "outputs/logs"
+    predictions: "outputs/predictions"
+
+# Model Configuration
+model:
+  base_model: "en_core_web_md"  # Medium model
+  name: "medical_ner_model"
+  
+  # Entity Labels
+  labels:
+    - "SYMPTOM"
+    - "DISEASE"
+    - "SEVERITY"
+    - "DURATION"
+  
+  # Training Parameters
+  training:
+    n_iter: 30
+    batch_size:
+      min: 4
+      max: 32
+      compound: 1.001
+    dropout: 0.5
+    learn_rate: 0.001
+    early_stopping:
+      enabled: true
+      patience: 5
+      metric: "f1"  # Monitor F1 score on dev set
+
+# Data Configuration
+data:
+  training_files:
+    # Original files (3000 sentences)
+    - "single_symptom.json"
+    - "multiple_symptoms.json"
+    - "symptom_duration.json"
+    - "symptom_severity.json"
+    - "symptom_severity_duration.json"
+    - "disease_based.json"
+    - "disease_symptom.json"
+    - "disease_symptom_duration.json"
+    - "question_style.json"
+    - "combined_complex.json"
+    # Additional files (2000 sentences)
+    - "pos_variations.json"
+    - "medical_terminology.json"
+    - "colloquial_similarity.json"
+    - "edge_cases.json"
+  
+  drugs_database: "drugs.json"
+  
+  # Entity Lists
+  severity_levels:
+    - "mild"
+    - "moderate"
+    - "severe"
+    - "acute"
+    - "chronic"
+    - "slight"
+    - "intense"
+    - "extreme"
+  
+  duration_patterns:
+    - "2 days"
+    - "3 days"
+    - "1 week"
+    - "2 weeks"
+    - "3 weeks"
+    - "1 month"
+    - "since morning"
+    - "since yesterday"
+    - "for a few hours"
+    - "for a long time"
+
+# Inference Configuration
+inference:
+  max_results: 5
+  confidence_threshold: 0.5
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "outputs/logs/training.log"

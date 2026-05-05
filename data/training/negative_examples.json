@@ -1,0 +1,1011 @@
+[
+  {
+    "text": "what could be causing this?",
+    "entities": []
+  },
+  {
+    "text": "should i be worried?",
+    "entities": []
+  },
+  {
+    "text": "is this related?",
+    "entities": []
+  },
+  {
+    "text": "what does this mean?",
+    "entities": []
+  },
+  {
+    "text": "can you help me?",
+    "entities": []
+  },
+  {
+    "text": "is this normal?",
+    "entities": []
+  },
+  {
+    "text": "what should i do?",
+    "entities": []
+  },
+  {
+    "text": "how serious is this?",
+    "entities": []
+  },
+  {
+    "text": "could this be serious?",
+    "entities": []
+  },
+  {
+    "text": "is there anything i can do?",
+    "entities": []
+  },
+  {
+    "text": "what are the options?",
+    "entities": []
+  },
+  {
+    "text": "should i see a doctor?",
+    "entities": []
+  },
+  {
+    "text": "is this something to worry about?",
+    "entities": []
+  },
+  {
+    "text": "what might this indicate?",
+    "entities": []
+  },
+  {
+    "text": "could you explain this?",
+    "entities": []
+  },
+  {
+    "text": "is this a problem?",
+    "entities": []
+  },
+  {
+    "text": "what causes this?",
+    "entities": []
+  },
+  {
+    "text": "how does this happen?",
+    "entities": []
+  },
+  {
+    "text": "why is this happening?",
+    "entities": []
+  },
+  {
+    "text": "what can i do about it?",
+    "entities": []
+  },
+  {
+    "text": "i have been",
+    "entities": []
+  },
+  {
+    "text": "i noticed that",
+    "entities": []
+  },
+  {
+    "text": "it seems like",
+    "entities": []
+  },
+  {
+    "text": "i think that",
+    "entities": []
+  },
+  {
+    "text": "i feel like",
+    "entities": []
+  },
+  {
+    "text": "there is",
+    "entities": []
+  },
+  {
+    "text": "there are",
+    "entities": []
+  },
+  {
+    "text": "it has been",
+    "entities": []
+  },
+  {
+    "text": "i have noticed",
+    "entities": []
+  },
+  {
+    "text": "recently i",
+    "entities": []
+  },
+  {
+    "text": "even",
+    "entities": []
+  },
+  {
+    "text": "also",
+    "entities": []
+  },
+  {
+    "text": "too",
+    "entities": []
+  },
+  {
+    "text": "very",
+    "entities": []
+  },
+  {
+    "text": "really",
+    "entities": []
+  },
+  {
+    "text": "quite",
+    "entities": []
+  },
+  {
+    "text": "somewhat",
+    "entities": []
+  },
+  {
+    "text": "rather",
+    "entities": []
+  },
+  {
+    "text": "been high",
+    "entities": []
+  },
+  {
+    "text": "been low",
+    "entities": []
+  },
+  {
+    "text": "noticed sudden",
+    "entities": []
+  },
+  {
+    "text": "i have fever, what could be causing this?",
+    "entities": [
+      [
+        7,
+        12,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "headache for 2 days, should i be worried?",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        20,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain started yesterday, is this related?",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea and dizziness, could this be serious?",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe back pain, what does this mean?",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough for a week, should i see a doctor?",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        16,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue and weakness, is this normal?",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fever since morning, what should i do?",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "frequent urination",
+    "entities": [
+      [
+        0,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "excessive thirst",
+    "entities": [
+      [
+        0,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "thirst and frequent urination",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i have frequent urination",
+    "entities": [
+      [
+        7,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing thirst",
+    "entities": [
+      [
+        13,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "increased thirst for 2 days",
+    "entities": [
+      [
+        10,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "frequent urination since yesterday",
+    "entities": [
+      [
+        0,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "excessive thirst and frequent urination",
+    "entities": [
+      [
+        0,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        39,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i have been feeling tired",
+    "entities": [
+      [
+        20,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i noticed sudden headache",
+    "entities": [
+      [
+        17,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "blood pressure has been high",
+    "entities": []
+  },
+  {
+    "text": "temperature has been high",
+    "entities": []
+  },
+  {
+    "text": "pain has been getting worse",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "even mild headache bothers me",
+    "entities": [
+      [
+        5,
+        9,
+        "SEVERITY"
+      ],
+      [
+        10,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "also experiencing nausea",
+    "entities": [
+      [
+        18,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "there is swelling in my leg",
+    "entities": [
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "headaches almost daily with sensitivity to light",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        48,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "nausea and vomiting with dizziness",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fever with chills and body ache",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough along with chest pain",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue accompanied by weakness",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "over the past few weeks, could this be serious?",
+    "entities": [
+      [
+        0,
+        23,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "for the last month, what should i do?",
+    "entities": [
+      [
+        0,
+        18,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "since yesterday, is this normal?",
+    "entities": [
+      [
+        0,
+        15,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for 3 days, should i be worried?",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever since morning, what could be causing this?",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "There is pain in my chest",
+    "entities": [
+      [
+        9,
+        13,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "The headache is severe",
+    "entities": [
+      [
+        4,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        22,
+        "SEVERITY"
+      ]
+    ]
+  },
+  {
+    "text": "I have fever, cough, and nausea",
+    "entities": [
+      [
+        7,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "My symptoms include fever and chills",
+    "entities": [
+      [
+        20,
+        25,
+        "SYMPTOM"
+      ],
+      [
+        30,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i have been experiencing headache for 2 days and i am wondering what could be causing this",
+    "entities": [
+      [
+        25,
+        33,
+        "SYMPTOM"
+      ],
+      [
+        34,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "my fever started yesterday and i am not sure if i should be worried about it",
+    "entities": [
+      [
+        3,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i noticed that i have chest pain since morning and it is getting worse",
+    "entities": [
+      [
+        22,
+        32,
+        "SYMPTOM"
+      ],
+      [
+        33,
+        46,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "there is severe back pain that started for the past week",
+    "entities": [
+      [
+        9,
+        15,
+        "SEVERITY"
+      ],
+      [
+        16,
+        25,
+        "SYMPTOM"
+      ],
+      [
+        39,
+        56,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "There is swelling in my leg",
+    "entities": [
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "There is fever in my body",
+    "entities": [
+      [
+        9,
+        14,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i have been feeling weak",
+    "entities": [
+      [
+        20,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "been feeling dizzy",
+    "entities": [
+      [
+        13,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "pain started yesterday",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever started yesterday morning",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache started since morning",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "pain in chest",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "ache in back",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "swelling in ankle",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "should be",
+    "entities": []
+  },
+  {
+    "text": "could be",
+    "entities": []
+  },
+  {
+    "text": "would be",
+    "entities": []
+  },
+  {
+    "text": "might be",
+    "entities": []
+  },
+  {
+    "text": "can be",
+    "entities": []
+  },
+  {
+    "text": "will be",
+    "entities": []
+  },
+  {
+    "text": "must be",
+    "entities": []
+  },
+  {
+    "text": "continuous",
+    "entities": []
+  },
+  {
+    "text": "persistent",
+    "entities": []
+  },
+  {
+    "text": "chronic",
+    "entities": []
+  },
+  {
+    "text": "acute",
+    "entities": []
+  },
+  {
+    "text": "severe",
+    "entities": []
+  },
+  {
+    "text": "mild",
+    "entities": []
+  },
+  {
+    "text": "moderate",
+    "entities": []
+  },
+  {
+    "text": "always",
+    "entities": []
+  },
+  {
+    "text": "sometimes",
+    "entities": []
+  },
+  {
+    "text": "often",
+    "entities": []
+  },
+  {
+    "text": "rarely",
+    "entities": []
+  },
+  {
+    "text": "never",
+    "entities": []
+  },
+  {
+    "text": "usually",
+    "entities": []
+  },
+  {
+    "text": "extremely",
+    "entities": []
+  },
+  {
+    "text": "slightly",
+    "entities": []
+  },
+  {
+    "text": "getting",
+    "entities": []
+  },
+  {
+    "text": "having",
+    "entities": []
+  },
+  {
+    "text": "feeling",
+    "entities": []
+  },
+  {
+    "text": "experiencing",
+    "entities": []
+  },
+  {
+    "text": "suffering",
+    "entities": []
+  },
+  {
+    "text": "been",
+    "entities": []
+  },
+  {
+    "text": "being",
+    "entities": []
+  },
+  {
+    "text": "seems",
+    "entities": []
+  },
+  {
+    "text": "appears",
+    "entities": []
+  },
+  {
+    "text": "looks like",
+    "entities": []
+  },
+  {
+    "text": "feels like",
+    "entities": []
+  },
+  {
+    "text": "it could be serious",
+    "entities": []
+  },
+  {
+    "text": "this should be checked",
+    "entities": []
+  },
+  {
+    "text": "it might be nothing",
+    "entities": []
+  },
+  {
+    "text": "seems very bad",
+    "entities": []
+  },
+  {
+    "text": "appears quite severe",
+    "entities": []
+  },
+  {
+    "text": "looks really concerning",
+    "entities": []
+  },
+  {
+    "text": "feels extremely uncomfortable",
+    "entities": []
+  },
+  {
+    "text": "been getting worse",
+    "entities": []
+  },
+  {
+    "text": "having some issues",
+    "entities": []
+  },
+  {
+    "text": "experiencing problems",
+    "entities": []
+  }
+]

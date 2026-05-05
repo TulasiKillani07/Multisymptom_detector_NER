@@ -1,0 +1,2152 @@
+[
+  {
+    "text": "feeling fever",
+    "entities": [
+      [
+        8,
+        13,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling headache",
+    "entities": [
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling vomiting",
+    "entities": [
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling dizziness",
+    "entities": [
+      [
+        8,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling stomach pain",
+    "entities": [
+      [
+        8,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting nausea",
+    "entities": [
+      [
+        8,
+        14,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting vomiting",
+    "entities": [
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting dizziness",
+    "entities": [
+      [
+        8,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting fatigue",
+    "entities": [
+      [
+        8,
+        15,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting chest pain",
+    "entities": [
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling fever",
+    "entities": [
+      [
+        13,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling headache",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling cough",
+    "entities": [
+      [
+        13,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling nausea",
+    "entities": [
+      [
+        13,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling vomiting",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling dizziness",
+    "entities": [
+      [
+        13,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling fatigue",
+    "entities": [
+      [
+        13,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling weakness",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling chest pain",
+    "entities": [
+      [
+        13,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i am feeling stomach pain",
+    "entities": [
+      [
+        13,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 1 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 1 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 1 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 1 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 1 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 1 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 1 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 1 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 1 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 1 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 2 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 2 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 2 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 2 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 2 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 2 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 2 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 2 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 2 weeks",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 2 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 2 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 2 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 2 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 2 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 3 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 3 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 3 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 3 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 3 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 3 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 3 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 3 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 3 weeks",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 3 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 3 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 3 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 3 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 3 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 3 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 5 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 5 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 5 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 5 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 5 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 5 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 5 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 5 weeks",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 5 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 5 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 5 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 5 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 5 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 5 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 7 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 7 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 7 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 7 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 7 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 7 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 7 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 7 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 7 weeks",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 7 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 7 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache for the past 7 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 7 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past 7 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting for the past 7 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms over the past 2 days",
+    "entities": [
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms over the past 2 weeks",
+    "entities": [
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms over the past 3 days",
+    "entities": [
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms over the past 3 weeks",
+    "entities": [
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms over the past 5 days",
+    "entities": [
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms over the past 5 weeks",
+    "entities": [
+      [
+        9,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild migraine",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "mild diabetes",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "mild hypertension",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        17,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "mild asthma",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        11,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "mild arthritis",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        14,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "moderate migraine",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "moderate diabetes",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "moderate hypertension",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        21,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "moderate asthma",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        15,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "moderate arthritis",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        18,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "severe migraine",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "severe diabetes",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "severe hypertension",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        19,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "severe arthritis",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        16,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "acute migraine",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "acute diabetes",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "acute hypertension",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        18,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "acute asthma",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        12,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "acute arthritis",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        15,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "chronic migraine",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "chronic diabetes",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "chronic hypertension",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        20,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "chronic asthma",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        14,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "chronic arthritis",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        17,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have mild migraine",
+    "entities": [
+      [
+        7,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have mild diabetes",
+    "entities": [
+      [
+        7,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have mild hypertension",
+    "entities": [
+      [
+        7,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have moderate migraine",
+    "entities": [
+      [
+        7,
+        15,
+        "SEVERITY"
+      ],
+      [
+        16,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have moderate diabetes",
+    "entities": [
+      [
+        7,
+        15,
+        "SEVERITY"
+      ],
+      [
+        16,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have moderate hypertension",
+    "entities": [
+      [
+        7,
+        15,
+        "SEVERITY"
+      ],
+      [
+        16,
+        28,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have severe migraine",
+    "entities": [
+      [
+        7,
+        13,
+        "SEVERITY"
+      ],
+      [
+        14,
+        22,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have severe diabetes",
+    "entities": [
+      [
+        7,
+        13,
+        "SEVERITY"
+      ],
+      [
+        14,
+        22,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have severe hypertension",
+    "entities": [
+      [
+        7,
+        13,
+        "SEVERITY"
+      ],
+      [
+        14,
+        26,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have acute migraine",
+    "entities": [
+      [
+        7,
+        12,
+        "SEVERITY"
+      ],
+      [
+        13,
+        21,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have acute diabetes",
+    "entities": [
+      [
+        7,
+        12,
+        "SEVERITY"
+      ],
+      [
+        13,
+        21,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have acute hypertension",
+    "entities": [
+      [
+        7,
+        12,
+        "SEVERITY"
+      ],
+      [
+        13,
+        25,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have chronic migraine",
+    "entities": [
+      [
+        7,
+        14,
+        "SEVERITY"
+      ],
+      [
+        15,
+        23,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have chronic diabetes",
+    "entities": [
+      [
+        7,
+        14,
+        "SEVERITY"
+      ],
+      [
+        15,
+        23,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i have chronic hypertension",
+    "entities": [
+      [
+        7,
+        14,
+        "SEVERITY"
+      ],
+      [
+        15,
+        27,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with mild migraine",
+    "entities": [
+      [
+        15,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        28,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with mild diabetes",
+    "entities": [
+      [
+        15,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        28,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with mild hypertension",
+    "entities": [
+      [
+        15,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        32,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with moderate migraine",
+    "entities": [
+      [
+        15,
+        23,
+        "SEVERITY"
+      ],
+      [
+        24,
+        32,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with moderate diabetes",
+    "entities": [
+      [
+        15,
+        23,
+        "SEVERITY"
+      ],
+      [
+        24,
+        32,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with moderate hypertension",
+    "entities": [
+      [
+        15,
+        23,
+        "SEVERITY"
+      ],
+      [
+        24,
+        36,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with severe migraine",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        30,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with severe diabetes",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        30,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "diagnosed with severe hypertension",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        34,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "headache started yesterday evening",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever since yesterday evening",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "pain worse yesterday evening",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough started yesterday morning",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea since yesterday afternoon",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        32,
+        "DURATION"
+      ]
+    ]
+  }
+]

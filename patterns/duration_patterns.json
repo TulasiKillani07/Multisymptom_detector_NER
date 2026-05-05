@@ -1,0 +1,131 @@
+{
+  "description": "Duration pattern matching for fallback extraction",
+  "patterns": [
+    {
+      "pattern": "\\b(\\d+)\\s+(day|days)\\b",
+      "examples": ["1 day", "2 days", "3 days", "5 days", "10 days"]
+    },
+    {
+      "pattern": "\\b(\\d+)\\s+(week|weeks)\\b",
+      "examples": ["1 week", "2 weeks", "3 weeks", "a week"]
+    },
+    {
+      "pattern": "\\b(\\d+)\\s+(month|months)\\b",
+      "examples": ["1 month", "2 months", "6 months", "a month"]
+    },
+    {
+      "pattern": "\\b(\\d+)\\s+(year|years)\\b",
+      "examples": ["1 year", "2 years", "5 years"]
+    },
+    {
+      "pattern": "\\b(\\d+)\\s+(hour|hours)\\b",
+      "examples": ["1 hour", "2 hours", "3 hours", "24 hours"]
+    },
+    {
+      "pattern": "\\b(\\d+)\\s+(minute|minutes)\\b",
+      "examples": ["5 minutes", "10 minutes", "30 minutes"]
+    },
+    {
+      "pattern": "\\byesterday\\b",
+      "examples": ["yesterday"]
+    },
+    {
+      "pattern": "\\btoday\\b",
+      "examples": ["today"]
+    },
+    {
+      "pattern": "\\btonight\\b",
+      "examples": ["tonight"]
+    },
+    {
+      "pattern": "\\blast night\\b",
+      "examples": ["last night"]
+    },
+    {
+      "pattern": "\\blast week\\b",
+      "examples": ["last week"]
+    },
+    {
+      "pattern": "\\blast month\\b",
+      "examples": ["last month"]
+    },
+    {
+      "pattern": "\\bthis morning\\b",
+      "examples": ["this morning"]
+    },
+    {
+      "pattern": "\\bthis evening\\b",
+      "examples": ["this evening"]
+    },
+    {
+      "pattern": "\\bthis afternoon\\b",
+      "examples": ["this afternoon"]
+    },
+    {
+      "pattern": "\\bmorning\\b",
+      "examples": ["morning"]
+    },
+    {
+      "pattern": "\\bevening\\b",
+      "examples": ["evening"]
+    },
+    {
+      "pattern": "\\bafternoon\\b",
+      "examples": ["afternoon"]
+    },
+    {
+      "pattern": "\\bthe past (\\d+) (day|days|week|weeks|month|months)\\b",
+      "examples": ["the past 2 days", "the past week", "the past 3 months"]
+    },
+    {
+      "pattern": "\\ba (day|week|month|year)\\b",
+      "examples": ["a day", "a week", "a month", "a year"]
+    },
+    {
+      "pattern": "\\bmonday\\b",
+      "examples": ["monday"]
+    },
+    {
+      "pattern": "\\btuesday\\b",
+      "examples": ["tuesday"]
+    },
+    {
+      "pattern": "\\bwednesday\\b",
+      "examples": ["wednesday"]
+    },
+    {
+      "pattern": "\\bthursday\\b",
+      "examples": ["thursday"]
+    },
+    {
+      "pattern": "\\bfriday\\b",
+      "examples": ["friday"]
+    },
+    {
+      "pattern": "\\bsaturday\\b",
+      "examples": ["saturday"]
+    },
+    {
+      "pattern": "\\bsunday\\b",
+      "examples": ["sunday"]
+    },
+    {
+      "pattern": "\\bnow\\b",
+      "examples": ["now"]
+    },
+    {
+      "pattern": "\\bcurrently\\b",
+      "examples": ["currently"]
+    },
+    {
+      "pattern": "\\brecently\\b",
+      "examples": ["recently"]
+    }
+  ],
+  "notes": [
+    "These patterns match ONLY the time value",
+    "Prepositions (since, for, from) are NOT included",
+    "Use these patterns for fallback when NER model misses durations",
+    "Patterns use word boundaries (\\b) to avoid partial matches"
+  ]
+}

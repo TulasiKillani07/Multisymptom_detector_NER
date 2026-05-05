@@ -1,0 +1,10247 @@
+[
+  {
+    "text": "very severe back pain for 1 month",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having slight toothache",
+    "entities": [
+      [
+        7,
+        13,
+        "SEVERITY"
+      ],
+      [
+        14,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had bloating yesterday but now body aches",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        33,
+        43,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "extreme sneezing and tingling",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "congestion since yesterday",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having acute diarrhea",
+    "entities": [
+      [
+        7,
+        12,
+        "SEVERITY"
+      ],
+      [
+        13,
+        21,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "rash and toothache for the past week",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with weakness",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild stomach pain today but chronic tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        35,
+        "SEVERITY"
+      ],
+      [
+        36,
+        43,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with sneezing",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough and back pain since last week",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate bloating and itching",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no fatigue but now ear pain",
+    "entities": [
+      [
+        3,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "stiffness and diarrhea",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "very severe cough for 2 days",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with difficulty breathing",
+    "entities": [
+      [
+        13,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute cramps since last night",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "he diagnosed with depression",
+    "entities": [
+      [
+        18,
+        28,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "very severe diarrhea since last night",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "DISEASE"
+      ],
+      [
+        21,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate body aches since monday",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with acute rash",
+    "entities": [
+      [
+        16,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild swelling for 1 day",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no constipation but now body aches",
+    "entities": [
+      [
+        3,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient has depression with chills",
+    "entities": [
+      [
+        12,
+        22,
+        "DISEASE"
+      ],
+      [
+        28,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "shoulder pain with abdominal pain",
+    "entities": [
+      [
+        0,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild chest pain yesterday but mild tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        34,
+        "SEVERITY"
+      ],
+      [
+        35,
+        42,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cramps with sneezing",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense fatigue and joint pain",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient diagnosed with depression",
+    "entities": [
+      [
+        23,
+        33,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "cough or numbness",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with mild rash",
+    "entities": [
+      [
+        16,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue for the past week",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        8,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose and numbness",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "congestion with sore throat",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing extreme itching",
+    "entities": [
+      [
+        13,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "very severe fever for 2 hours",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic diarrhea for 1 month",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "DISEASE"
+      ],
+      [
+        17,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no back pain but now vomiting",
+    "entities": [
+      [
+        3,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing or headache",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having fatigue",
+    "entities": [
+      [
+        7,
+        14,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had back pain yesterday but now body aches",
+    "entities": [
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        34,
+        44,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with intense blurred vision",
+    "entities": [
+      [
+        13,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "weakness and shortness of breath",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i has pneumonia with rash",
+    "entities": [
+      [
+        6,
+        15,
+        "DISEASE"
+      ],
+      [
+        21,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic cramps for the past month",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild vomiting and back pain",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "he has asthma",
+    "entities": [
+      [
+        7,
+        13,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "numbness with diarrhea",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "had stiffness yesterday now difficulty breathing",
+    "entities": [
+      [
+        4,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        48,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate diarrhea for 2 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "DISEASE"
+      ],
+      [
+        18,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no cramps but now difficulty breathing",
+    "entities": [
+      [
+        3,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute tingling today but mild tonight",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        25,
+        29,
+        "SEVERITY"
+      ],
+      [
+        30,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "intense muscle pain for a week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with moderate body aches",
+    "entities": [
+      [
+        13,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had watery eyes yesterday but now congestion",
+    "entities": [
+      [
+        6,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        36,
+        46,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with vomiting",
+    "entities": [
+      [
+        16,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild nausea yesterday but severe today",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        21,
+        "DURATION"
+      ],
+      [
+        26,
+        32,
+        "SEVERITY"
+      ],
+      [
+        33,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "itching or fatigue",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with nausea",
+    "entities": [
+      [
+        13,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from mild weakness",
+    "entities": [
+      [
+        15,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "abdominal pain or leg pain",
+    "entities": [
+      [
+        0,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had muscle pain today now wheezing",
+    "entities": [
+      [
+        4,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        21,
+        "DURATION"
+      ],
+      [
+        26,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of shoulder pain",
+    "entities": [
+      [
+        15,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight difficulty breathing since last week",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        27,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        43,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute itching today but acute tonight",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "DURATION"
+      ],
+      [
+        24,
+        29,
+        "SEVERITY"
+      ],
+      [
+        30,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting and shortness of breath",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate vomiting yesterday but chronic tonight",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        32,
+        39,
+        "SEVERITY"
+      ],
+      [
+        40,
+        47,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic fever for 1 day",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate insomnia since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "patient diagnosed with kidney disease",
+    "entities": [
+      [
+        23,
+        37,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i had sneezing today but now toothache",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "person diagnosed with anemia",
+    "entities": [
+      [
+        22,
+        28,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from sneezing",
+    "entities": [
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing since morning",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        22,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had constipation today but now muscle pain",
+    "entities": [
+      [
+        6,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        24,
+        "DURATION"
+      ],
+      [
+        33,
+        44,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no congestion but now muscle pain",
+    "entities": [
+      [
+        3,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing with toothache",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe wheezing today but acute tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        21,
+        "DURATION"
+      ],
+      [
+        26,
+        31,
+        "SEVERITY"
+      ],
+      [
+        32,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no sore throat but now back pain",
+    "entities": [
+      [
+        3,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain and runny nose since tuesday",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        27,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cold and cough for 3 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic blurred vision and toothache",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        27,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no constipation but now back pain",
+    "entities": [
+      [
+        3,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic itching yesterday but severe tonight",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing shortness of breath",
+    "entities": [
+      [
+        13,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had vomiting today but now diarrhea",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        37,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of severe sweating",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense bloating and weakness",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of headache",
+    "entities": [
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose and tremors for 1 day",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing headache",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight watery eyes and back pain",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose since last night",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stiffness with fatigue",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate shortness of breath today but chronic tonight",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        28,
+        "SYMPTOM"
+      ],
+      [
+        29,
+        34,
+        "DURATION"
+      ],
+      [
+        39,
+        46,
+        "SEVERITY"
+      ],
+      [
+        47,
+        54,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had insomnia yesterday now joint pain",
+    "entities": [
+      [
+        4,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "tingling with vomiting",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had sweating yesterday now chills",
+    "entities": [
+      [
+        4,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic nausea yesterday but moderate tonight",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        29,
+        37,
+        "SEVERITY"
+      ],
+      [
+        38,
+        45,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no stiffness but now sweating",
+    "entities": [
+      [
+        3,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe body aches for 1 month",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "difficulty breathing for 1 day",
+    "entities": [
+      [
+        0,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with extreme numbness",
+    "entities": [
+      [
+        13,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of slight toothache",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic constipation today but chronic tonight",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        38,
+        "SEVERITY"
+      ],
+      [
+        39,
+        46,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no ear pain but now shoulder pain",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute body aches for 3 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no stomach pain but now rash",
+    "entities": [
+      [
+        3,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic vomiting since last week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate chills for the past week",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from blurred vision",
+    "entities": [
+      [
+        15,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute chest pain yesterday but mild today",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        35,
+        "SEVERITY"
+      ],
+      [
+        36,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath and back pain",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute congestion yesterday but chronic today",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        38,
+        "SEVERITY"
+      ],
+      [
+        39,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had bloating yesterday but now headache",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        33,
+        41,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute back pain since yesterday",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had stiffness yesterday now shortness of breath",
+    "entities": [
+      [
+        4,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        47,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic body aches and shoulder pain",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had diarrhea yesterday now watery eyes",
+    "entities": [
+      [
+        4,
+        12,
+        "DISEASE"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient has depression",
+    "entities": [
+      [
+        12,
+        22,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "very severe leg pain and shortness of breath",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        44,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sneezing and abdominal pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "muscle pain for 2 hours",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        23,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "leg pain and stiffness",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with sweating",
+    "entities": [
+      [
+        16,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "itching or toothache",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild runny nose yesterday but chronic today",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        37,
+        "SEVERITY"
+      ],
+      [
+        38,
+        43,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "watery eyes or cough",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chills since last week",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        22,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of congestion",
+    "entities": [
+      [
+        15,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic shortness of breath yesterday but chronic today",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        27,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        37,
+        "DURATION"
+      ],
+      [
+        42,
+        49,
+        "SEVERITY"
+      ],
+      [
+        50,
+        55,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "he diagnosed with anemia",
+    "entities": [
+      [
+        18,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain and shoulder pain",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic congestion yesterday but severe today",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ],
+      [
+        33,
+        39,
+        "SEVERITY"
+      ],
+      [
+        40,
+        45,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had stomach pain today but now sore throat",
+    "entities": [
+      [
+        6,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        24,
+        "DURATION"
+      ],
+      [
+        33,
+        44,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe shoulder pain and cold",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "itching for the past week",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        8,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with back pain",
+    "entities": [
+      [
+        16,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "joint pain or congestion",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "abdominal pain or rash",
+    "entities": [
+      [
+        0,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dizziness and sweating for 3 days",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe swelling and sneezing",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild diarrhea for 2 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "DISEASE"
+      ],
+      [
+        14,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "he has copd",
+    "entities": [
+      [
+        7,
+        11,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "mild toothache yesterday but severe tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        29,
+        35,
+        "SEVERITY"
+      ],
+      [
+        36,
+        43,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with shoulder pain",
+    "entities": [
+      [
+        16,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient diagnosed with cancer",
+    "entities": [
+      [
+        23,
+        29,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "body aches or abdominal pain",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "shoulder pain with sweating",
+    "entities": [
+      [
+        0,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate tingling for a week",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild joint pain yesterday but moderate today",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        38,
+        "SEVERITY"
+      ],
+      [
+        39,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no insomnia but now cramps",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate fever yesterday but moderate today",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        29,
+        37,
+        "SEVERITY"
+      ],
+      [
+        38,
+        43,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had rash today but now cough",
+    "entities": [
+      [
+        6,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        16,
+        "DURATION"
+      ],
+      [
+        25,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate itching for the past week",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "insomnia or headache",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dizziness with chills",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had muscle pain yesterday but now dizziness",
+    "entities": [
+      [
+        6,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        36,
+        45,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had blurred vision today but now numbness",
+    "entities": [
+      [
+        6,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        26,
+        "DURATION"
+      ],
+      [
+        35,
+        43,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sweating and wheezing for the past month",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        40,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild chills for the past week",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose or numbness",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from chest pain",
+    "entities": [
+      [
+        15,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "diarrhea for 2 days",
+    "entities": [
+      [
+        0,
+        8,
+        "DISEASE"
+      ],
+      [
+        9,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute constipation and bloating",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from moderate ear pain",
+    "entities": [
+      [
+        15,
+        23,
+        "SEVERITY"
+      ],
+      [
+        24,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight sore throat and congestion",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight neck pain for 1 day",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing sweating",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "tingling and sneezing since monday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe diarrhea for 2 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "DISEASE"
+      ],
+      [
+        16,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe body aches for the past month",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no runny nose but now watery eyes",
+    "entities": [
+      [
+        3,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat with nausea",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had toothache today now stiffness",
+    "entities": [
+      [
+        4,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "DURATION"
+      ],
+      [
+        24,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "person has liver disease",
+    "entities": [
+      [
+        11,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "severe ear pain for 3 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe back pain yesterday but acute tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had blurred vision today now cough",
+    "entities": [
+      [
+        4,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        24,
+        "DURATION"
+      ],
+      [
+        29,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "numbness and ear pain since last night",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "patient has hypertension",
+    "entities": [
+      [
+        12,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "moderate chest pain yesterday but moderate today",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        29,
+        "DURATION"
+      ],
+      [
+        34,
+        42,
+        "SEVERITY"
+      ],
+      [
+        43,
+        48,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "very severe bloating since last week",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stiffness or neck pain",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight shoulder pain since last week",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had blurred vision today but now wheezing",
+    "entities": [
+      [
+        6,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        26,
+        "DURATION"
+      ],
+      [
+        35,
+        43,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had shoulder pain yesterday now congestion",
+    "entities": [
+      [
+        4,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        32,
+        42,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "numbness and bloating",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute joint pain for 3 hours",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache and constipation",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic sneezing yesterday but severe tonight",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        37,
+        "SEVERITY"
+      ],
+      [
+        38,
+        45,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having acute sore throat",
+    "entities": [
+      [
+        7,
+        12,
+        "SEVERITY"
+      ],
+      [
+        13,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "nausea and diarrhea",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        19,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "he has anxiety disorder",
+    "entities": [
+      [
+        7,
+        23,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "slight insomnia for 3 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "rash and sneezing for 2 weeks",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had ear pain today but now swelling",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain and stiffness for 3 days",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "SYMPTOM"
+      ],
+      [
+        27,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with fever",
+    "entities": [
+      [
+        13,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had insomnia yesterday but now tingling",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        33,
+        41,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat and headache since morning",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        24,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute insomnia for 2 hours",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute headache since yesterday",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from severe dizziness",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i has bronchitis",
+    "entities": [
+      [
+        6,
+        16,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "cramps and runny nose for 2 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from swelling",
+    "entities": [
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i has liver disease with toothache",
+    "entities": [
+      [
+        6,
+        19,
+        "DISEASE"
+      ],
+      [
+        25,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense weakness since morning",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "abdominal pain for the past month",
+    "entities": [
+      [
+        0,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from mild muscle pain",
+    "entities": [
+      [
+        15,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute constipation for 3 hours",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough with weakness",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic watery eyes for the past month",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had congestion today now vomiting",
+    "entities": [
+      [
+        4,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        25,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe stiffness today but acute tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        32,
+        "SEVERITY"
+      ],
+      [
+        33,
+        40,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from neck pain",
+    "entities": [
+      [
+        15,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight shortness of breath and abdominal pain",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        26,
+        "SYMPTOM"
+      ],
+      [
+        31,
+        45,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute sore throat yesterday but mild tonight",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        32,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i has epilepsy",
+    "entities": [
+      [
+        6,
+        14,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "numbness and tremors",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight itching since morning",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "ear pain since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate toothache since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having weakness",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from severe rash",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient has arthritis",
+    "entities": [
+      [
+        12,
+        21,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat or dizziness",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having watery eyes",
+    "entities": [
+      [
+        7,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of intense difficulty breathing",
+    "entities": [
+      [
+        15,
+        22,
+        "SEVERITY"
+      ],
+      [
+        23,
+        43,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "numbness for the past week",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had fever today now blurred vision",
+    "entities": [
+      [
+        4,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        15,
+        "DURATION"
+      ],
+      [
+        20,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no cough but now constipation",
+    "entities": [
+      [
+        3,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "rash with cramps",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had insomnia today but now vomiting",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient has thyroid disorder with vomiting",
+    "entities": [
+      [
+        12,
+        28,
+        "DISEASE"
+      ],
+      [
+        34,
+        42,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chills for 1 day",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        16,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no rash but now cold",
+    "entities": [
+      [
+        3,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sneezing with insomnia",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "neck pain and tingling for 5 days",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "very severe shortness of breath for a week",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        31,
+        "SYMPTOM"
+      ],
+      [
+        32,
+        42,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "patient diagnosed with epilepsy",
+    "entities": [
+      [
+        23,
+        31,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "she has cancer",
+    "entities": [
+      [
+        8,
+        14,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing extreme diarrhea",
+    "entities": [
+      [
+        13,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        29,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from shortness of breath",
+    "entities": [
+      [
+        15,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with diarrhea",
+    "entities": [
+      [
+        16,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "having intense wheezing",
+    "entities": [
+      [
+        7,
+        14,
+        "SEVERITY"
+      ],
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sweating and cough for 2 hours",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "very severe tremors and wheezing",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having stiffness",
+    "entities": [
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate numbness and muscle pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute blurred vision for the past month",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "constipation with difficulty breathing",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe sneezing today but acute tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        21,
+        "DURATION"
+      ],
+      [
+        26,
+        31,
+        "SEVERITY"
+      ],
+      [
+        32,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had cramps today now stiffness",
+    "entities": [
+      [
+        4,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        16,
+        "DURATION"
+      ],
+      [
+        21,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had stiffness yesterday but now sweating",
+    "entities": [
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        34,
+        42,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute blurred vision today but chronic tonight",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        38,
+        "SEVERITY"
+      ],
+      [
+        39,
+        46,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "very severe headache and itching",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "joint pain with diarrhea",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "patient has epilepsy with congestion",
+    "entities": [
+      [
+        12,
+        20,
+        "DISEASE"
+      ],
+      [
+        26,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild fatigue for 2 hours",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "person has kidney disease",
+    "entities": [
+      [
+        11,
+        25,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "congestion for 2 days",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        21,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe sore throat since monday",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cramps or itching",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "leg pain and sneezing",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "toothache with insomnia",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "very severe chills and fever",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with blurred vision",
+    "entities": [
+      [
+        16,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense runny nose since tuesday",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had headache today but now stomach pain",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        41,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no bloating but now leg pain",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had muscle pain today but now stomach pain",
+    "entities": [
+      [
+        6,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        23,
+        "DURATION"
+      ],
+      [
+        32,
+        44,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had stomach pain yesterday but now fever",
+    "entities": [
+      [
+        6,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ],
+      [
+        37,
+        42,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "joint pain and fatigue since monday",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no weakness but now constipation",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having dizziness",
+    "entities": [
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "constipation or fever",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing and watery eyes for 3 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        24,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no chest pain but now sneezing",
+    "entities": [
+      [
+        3,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight joint pain and tingling",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient has liver disease with sore throat",
+    "entities": [
+      [
+        12,
+        25,
+        "DISEASE"
+      ],
+      [
+        31,
+        42,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "ear pain or itching",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had chest pain today but now weakness",
+    "entities": [
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        22,
+        "DURATION"
+      ],
+      [
+        31,
+        39,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "leg pain for 2 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had abdominal pain yesterday but now blurred vision",
+    "entities": [
+      [
+        6,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        30,
+        "DURATION"
+      ],
+      [
+        39,
+        53,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had blurred vision today but now runny nose",
+    "entities": [
+      [
+        6,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        26,
+        "DURATION"
+      ],
+      [
+        35,
+        45,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild fatigue for the past month",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "rash and stiffness",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "stiffness and runny nose for 2 days",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        24,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing moderate insomnia",
+    "entities": [
+      [
+        13,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "she diagnosed with pneumonia",
+    "entities": [
+      [
+        19,
+        28,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "mild sore throat today but severe tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        33,
+        "SEVERITY"
+      ],
+      [
+        34,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "she diagnosed with stroke",
+    "entities": [
+      [
+        19,
+        25,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with acute abdominal pain",
+    "entities": [
+      [
+        16,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing stiffness",
+    "entities": [
+      [
+        13,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from extreme itching",
+    "entities": [
+      [
+        15,
+        22,
+        "SEVERITY"
+      ],
+      [
+        23,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had toothache today but now bloating",
+    "entities": [
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        21,
+        "DURATION"
+      ],
+      [
+        30,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "difficulty breathing and cramps",
+    "entities": [
+      [
+        0,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense chills for a week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing very severe sweating",
+    "entities": [
+      [
+        13,
+        24,
+        "SEVERITY"
+      ],
+      [
+        25,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate insomnia today but mild tonight",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        32,
+        "SEVERITY"
+      ],
+      [
+        33,
+        40,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute swelling yesterday but chronic tonight",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        29,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic toothache for 2 weeks",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "sneezing and tremors for the past week",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "patient diagnosed with liver disease",
+    "entities": [
+      [
+        23,
+        36,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "patient diagnosed with anxiety disorder",
+    "entities": [
+      [
+        23,
+        39,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "mild headache for 2 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute insomnia and swelling",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild joint pain yesterday but moderate tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        38,
+        "SEVERITY"
+      ],
+      [
+        39,
+        46,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe runny nose since tuesday",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with insomnia",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had toothache today but now tremors",
+    "entities": [
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        21,
+        "DURATION"
+      ],
+      [
+        30,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute itching for the past month",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "numbness with muscle pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had numbness today now sore throat",
+    "entities": [
+      [
+        4,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        18,
+        "DURATION"
+      ],
+      [
+        23,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute chest pain yesterday but acute today",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        42,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "back pain with difficulty breathing",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic shortness of breath for the past month",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        27,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        46,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "she has anxiety disorder with fever",
+    "entities": [
+      [
+        8,
+        24,
+        "DISEASE"
+      ],
+      [
+        30,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe body aches for 3 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had chest pain today now congestion",
+    "entities": [
+      [
+        4,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        25,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "body aches with neck pain",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "very severe vomiting for the past week",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "he has tuberculosis with difficulty breathing",
+    "entities": [
+      [
+        7,
+        19,
+        "DISEASE"
+      ],
+      [
+        25,
+        45,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain with difficulty breathing",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i has tuberculosis",
+    "entities": [
+      [
+        6,
+        18,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "sweating and wheezing for 1 day",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had watery eyes yesterday but now shortness of breath",
+    "entities": [
+      [
+        6,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        36,
+        55,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "bloating and insomnia for 3 hours",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills and watery eyes since monday",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat with chills",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having rash",
+    "entities": [
+      [
+        7,
+        11,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain and cold for the past week",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no dizziness but now swelling",
+    "entities": [
+      [
+        3,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense leg pain for a week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild chest pain and insomnia",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "back pain and difficulty breathing",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic shoulder pain for 2 days",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cramps since morning",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        20,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cold with muscle pain",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing chronic constipation",
+    "entities": [
+      [
+        13,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate sweating since morning",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stiffness with bloating",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic abdominal pain for the past week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        40,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had constipation yesterday but now watery eyes",
+    "entities": [
+      [
+        6,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ],
+      [
+        37,
+        48,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "blurred vision and shoulder pain for the past week",
+    "entities": [
+      [
+        0,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        32,
+        "SYMPTOM"
+      ],
+      [
+        33,
+        50,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from slight congestion",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "numbness with fever",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no shortness of breath but now abdominal pain",
+    "entities": [
+      [
+        3,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        31,
+        45,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "very severe sweating for 2 hours",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had numbness today now weakness",
+    "entities": [
+      [
+        4,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        18,
+        "DURATION"
+      ],
+      [
+        23,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe fever yesterday but moderate tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        35,
+        "SEVERITY"
+      ],
+      [
+        36,
+        43,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing and difficulty breathing",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no abdominal pain but now difficulty breathing",
+    "entities": [
+      [
+        3,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        26,
+        46,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing constipation",
+    "entities": [
+      [
+        13,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no watery eyes but now toothache",
+    "entities": [
+      [
+        3,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "very severe tingling and neck pain",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute sneezing since last week",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "extreme difficulty breathing since tuesday",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        28,
+        "SYMPTOM"
+      ],
+      [
+        29,
+        42,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having muscle pain",
+    "entities": [
+      [
+        7,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had muscle pain yesterday now diarrhea",
+    "entities": [
+      [
+        4,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        38,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with acute fatigue",
+    "entities": [
+      [
+        16,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had back pain yesterday but now muscle pain",
+    "entities": [
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        34,
+        45,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "he has osteoporosis with rash",
+    "entities": [
+      [
+        7,
+        19,
+        "DISEASE"
+      ],
+      [
+        25,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense muscle pain since yesterday",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute congestion yesterday but moderate today",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        39,
+        "SEVERITY"
+      ],
+      [
+        40,
+        45,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "person has stroke",
+    "entities": [
+      [
+        11,
+        17,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "intense joint pain and stomach pain",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense tingling since last week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "patient has copd with constipation",
+    "entities": [
+      [
+        12,
+        16,
+        "DISEASE"
+      ],
+      [
+        22,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had sore throat yesterday now vomiting",
+    "entities": [
+      [
+        4,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute numbness and itching",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing cramps",
+    "entities": [
+      [
+        13,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no dizziness but now stomach pain",
+    "entities": [
+      [
+        3,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no joint pain but now chest pain",
+    "entities": [
+      [
+        3,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "he diagnosed with kidney disease",
+    "entities": [
+      [
+        18,
+        32,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "sneezing and back pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic numbness and shoulder pain",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing chronic cough",
+    "entities": [
+      [
+        13,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "leg pain and cough since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of acute abdominal pain",
+    "entities": [
+      [
+        15,
+        20,
+        "SEVERITY"
+      ],
+      [
+        21,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic tremors and body aches",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe cold since last week",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "body aches with fever",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had bloating yesterday now watery eyes",
+    "entities": [
+      [
+        4,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing nausea",
+    "entities": [
+      [
+        13,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with moderate cramps",
+    "entities": [
+      [
+        13,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of mild numbness",
+    "entities": [
+      [
+        15,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild toothache today but mild tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        25,
+        29,
+        "SEVERITY"
+      ],
+      [
+        30,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe wheezing for 1 month",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from back pain",
+    "entities": [
+      [
+        15,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild neck pain and blurred vision",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dizziness for 1 month",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        21,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no headache but now fatigue",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sweating and body aches",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate wheezing yesterday but moderate tonight",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        32,
+        40,
+        "SEVERITY"
+      ],
+      [
+        41,
+        48,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had cough yesterday but now abdominal pain",
+    "entities": [
+      [
+        6,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        21,
+        "DURATION"
+      ],
+      [
+        30,
+        44,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had shortness of breath yesterday now blurred vision",
+    "entities": [
+      [
+        4,
+        23,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        33,
+        "DURATION"
+      ],
+      [
+        38,
+        52,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had wheezing today but now dizziness",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose for the past week",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "very severe tingling for 2 hours",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe nausea and fever",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "person has cancer with cough",
+    "entities": [
+      [
+        11,
+        17,
+        "DISEASE"
+      ],
+      [
+        23,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had dizziness yesterday now diarrhea",
+    "entities": [
+      [
+        4,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        36,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "shoulder pain since monday",
+    "entities": [
+      [
+        0,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had vomiting today but now runny nose",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        39,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain for the past week",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had vomiting today but now back pain",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "numbness with chest pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "person has diabetes",
+    "entities": [
+      [
+        11,
+        19,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "no leg pain but now abdominal pain",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with very severe body aches",
+    "entities": [
+      [
+        16,
+        27,
+        "SEVERITY"
+      ],
+      [
+        28,
+        38,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "slight fatigue for 2 weeks",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic diarrhea for 2 days",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "DISEASE"
+      ],
+      [
+        17,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with intense swelling",
+    "entities": [
+      [
+        16,
+        23,
+        "SEVERITY"
+      ],
+      [
+        24,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense stomach pain for 1 day",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had itching today but now wheezing",
+    "entities": [
+      [
+        6,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "DURATION"
+      ],
+      [
+        28,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild cramps for 3 hours",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        23,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no congestion but now fatigue",
+    "entities": [
+      [
+        3,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from mild sneezing",
+    "entities": [
+      [
+        15,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe sweating for 5 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting since last week",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate tingling and cough",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute chest pain for 1 day",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cold with shoulder pain",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cold with rash",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        14,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fever and sweating",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had dizziness yesterday now sneezing",
+    "entities": [
+      [
+        4,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild chest pain and joint pain",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "extreme numbness for 3 hours",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of runny nose",
+    "entities": [
+      [
+        15,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "weakness or dizziness",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic abdominal pain for 3 hours",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate bloating today but moderate tonight",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose and leg pain",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense weakness for 1 month",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "intense tingling for the past week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain since tuesday",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "tingling and itching for 2 hours",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had sore throat yesterday now fever",
+    "entities": [
+      [
+        4,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with fatigue",
+    "entities": [
+      [
+        16,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic insomnia for 2 weeks",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "he has osteoporosis with leg pain",
+    "entities": [
+      [
+        7,
+        19,
+        "DISEASE"
+      ],
+      [
+        25,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "he diagnosed with epilepsy",
+    "entities": [
+      [
+        18,
+        26,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i had back pain yesterday but now diarrhea",
+    "entities": [
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        34,
+        42,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "very severe abdominal pain for 3 days",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        26,
+        "SYMPTOM"
+      ],
+      [
+        27,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe sneezing for 2 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "swelling and cold",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild chills and ear pain",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had diarrhea yesterday now toothache",
+    "entities": [
+      [
+        4,
+        12,
+        "DISEASE"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ],
+      [
+        27,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe blurred vision for 1 day",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        21,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having itching",
+    "entities": [
+      [
+        7,
+        14,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting or constipation",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "tingling or chest pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "bloating with nausea",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild sweating and fatigue",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dizziness or headache",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose and diarrhea",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        23,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing and runny nose",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "person has epilepsy",
+    "entities": [
+      [
+        11,
+        19,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "stiffness and swelling for 2 hours",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        23,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe constipation for 3 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe constipation yesterday but mild today",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        29,
+        "DURATION"
+      ],
+      [
+        34,
+        38,
+        "SEVERITY"
+      ],
+      [
+        39,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having leg pain",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "person has heart disease",
+    "entities": [
+      [
+        11,
+        24,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i had sneezing yesterday but now nausea",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        33,
+        39,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "he has anemia",
+    "entities": [
+      [
+        7,
+        13,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing back pain",
+    "entities": [
+      [
+        13,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "muscle pain with watery eyes",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "patient diagnosed with tuberculosis",
+    "entities": [
+      [
+        23,
+        35,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of extreme muscle pain",
+    "entities": [
+      [
+        15,
+        22,
+        "SEVERITY"
+      ],
+      [
+        23,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "ear pain with rash",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate rash for the past month",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "slight chills since last night",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "extreme bloating since yesterday",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "person has osteoporosis",
+    "entities": [
+      [
+        11,
+        23,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "i had runny nose yesterday but now nausea",
+    "entities": [
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        35,
+        41,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had congestion today now diarrhea",
+    "entities": [
+      [
+        4,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        25,
+        33,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of slight cough",
+    "entities": [
+      [
+        15,
+        21,
+        "SEVERITY"
+      ],
+      [
+        22,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "constipation with chest pain",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "had itching yesterday now muscle pain",
+    "entities": [
+      [
+        4,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        21,
+        "DURATION"
+      ],
+      [
+        26,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had sneezing yesterday but now itching",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        33,
+        40,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute itching yesterday but acute tonight",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        33,
+        "SEVERITY"
+      ],
+      [
+        34,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "bloating and difficulty breathing",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild abdominal pain today but severe tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "intense fatigue for 1 day",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe stomach pain since last night",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild blurred vision yesterday but moderate tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        29,
+        "DURATION"
+      ],
+      [
+        34,
+        42,
+        "SEVERITY"
+      ],
+      [
+        43,
+        50,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "extreme vomiting for 1 month",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "presenting with runny nose",
+    "entities": [
+      [
+        16,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of extreme body aches",
+    "entities": [
+      [
+        15,
+        22,
+        "SEVERITY"
+      ],
+      [
+        23,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "very severe diarrhea for 3 hours",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        20,
+        "DISEASE"
+      ],
+      [
+        21,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "back pain for 2 weeks",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        21,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "muscle pain since tuesday",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had neck pain yesterday but now abdominal pain",
+    "entities": [
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        34,
+        48,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had runny nose today but now headache",
+    "entities": [
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        22,
+        "DURATION"
+      ],
+      [
+        31,
+        39,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no cramps but now back pain",
+    "entities": [
+      [
+        3,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath for a week",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of neck pain",
+    "entities": [
+      [
+        15,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "muscle pain with sore throat",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "bloating with runny nose",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe congestion today but moderate tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        23,
+        "DURATION"
+      ],
+      [
+        28,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stiffness with chest pain",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no headache but now toothache",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        29,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "weakness with blurred vision",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "weakness with ear pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with slight shoulder pain",
+    "entities": [
+      [
+        13,
+        19,
+        "SEVERITY"
+      ],
+      [
+        20,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense sweating for 2 weeks",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute tremors since yesterday",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "abdominal pain for the past week",
+    "entities": [
+      [
+        0,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i diagnosed with copd",
+    "entities": [
+      [
+        17,
+        21,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "weakness for 2 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having sweating",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "diarrhea with abdominal pain",
+    "entities": [
+      [
+        0,
+        8,
+        "DISEASE"
+      ],
+      [
+        14,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "headache and itching",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having moderate cramps",
+    "entities": [
+      [
+        7,
+        15,
+        "SEVERITY"
+      ],
+      [
+        16,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "itching with neck pain",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate wheezing yesterday but acute tonight",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        32,
+        37,
+        "SEVERITY"
+      ],
+      [
+        38,
+        45,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no rash but now congestion",
+    "entities": [
+      [
+        3,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe muscle pain yesterday but acute today",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ],
+      [
+        33,
+        38,
+        "SEVERITY"
+      ],
+      [
+        39,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "neck pain with watery eyes",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe shoulder pain today but acute tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        26,
+        "DURATION"
+      ],
+      [
+        31,
+        36,
+        "SEVERITY"
+      ],
+      [
+        37,
+        44,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cramps or wheezing",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense difficulty breathing for a week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        28,
+        "SYMPTOM"
+      ],
+      [
+        29,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of tremors",
+    "entities": [
+      [
+        15,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "rash and fatigue for 5 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute fatigue today but chronic tonight",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "DURATION"
+      ],
+      [
+        24,
+        31,
+        "SEVERITY"
+      ],
+      [
+        32,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having moderate runny nose",
+    "entities": [
+      [
+        7,
+        15,
+        "SEVERITY"
+      ],
+      [
+        16,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate vomiting and numbness",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had sore throat today but now wheezing",
+    "entities": [
+      [
+        6,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        23,
+        "DURATION"
+      ],
+      [
+        32,
+        40,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "she has heart disease",
+    "entities": [
+      [
+        8,
+        21,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "cramps or sneezing",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "suffering from intense muscle pain",
+    "entities": [
+      [
+        15,
+        22,
+        "SEVERITY"
+      ],
+      [
+        23,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with mild sneezing",
+    "entities": [
+      [
+        13,
+        17,
+        "SEVERITY"
+      ],
+      [
+        18,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having very severe stiffness",
+    "entities": [
+      [
+        7,
+        18,
+        "SEVERITY"
+      ],
+      [
+        19,
+        28,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "tingling with neck pain",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough since tuesday",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "abdominal pain and diarrhea",
+    "entities": [
+      [
+        0,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        27,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "abdominal pain and swelling",
+    "entities": [
+      [
+        0,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of moderate watery eyes",
+    "entities": [
+      [
+        15,
+        23,
+        "SEVERITY"
+      ],
+      [
+        24,
+        35,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate abdominal pain since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        23,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild blurred vision and tremors",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        24,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had runny nose yesterday but now sneezing",
+    "entities": [
+      [
+        6,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ],
+      [
+        35,
+        43,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "extreme tremors for 1 day",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain since morning",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "he diagnosed with arthritis",
+    "entities": [
+      [
+        18,
+        27,
+        "DISEASE"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing and cough for 2 hours",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild swelling for 5 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "bloating with toothache",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "ear pain and sore throat since last week",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        24,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        40,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had chest pain yesterday now fatigue",
+    "entities": [
+      [
+        4,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        29,
+        36,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild vomiting today but acute tonight",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "DURATION"
+      ],
+      [
+        24,
+        29,
+        "SEVERITY"
+      ],
+      [
+        30,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "muscle pain with tingling",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild difficulty breathing for 2 weeks",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        25,
+        "SYMPTOM"
+      ],
+      [
+        26,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild itching for the past week",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "had chills today now dizziness",
+    "entities": [
+      [
+        4,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        16,
+        "DURATION"
+      ],
+      [
+        21,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "wheezing since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild joint pain and chills",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "complaining of dizziness",
+    "entities": [
+      [
+        15,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "experiencing tingling",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "acute bloating yesterday but mild today",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ],
+      [
+        29,
+        33,
+        "SEVERITY"
+      ],
+      [
+        34,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "runny nose and cough",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "no sweating but now joint pain",
+    "entities": [
+      [
+        3,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "mild chills and body aches",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        26,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe wheezing yesterday but mild tonight",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        25,
+        "DURATION"
+      ],
+      [
+        30,
+        34,
+        "SEVERITY"
+      ],
+      [
+        35,
+        42,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic stomach pain yesterday but acute today",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        30,
+        "DURATION"
+      ],
+      [
+        35,
+        40,
+        "SEVERITY"
+      ],
+      [
+        41,
+        46,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough with difficulty breathing",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        31,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i had shortness of breath today but now back pain",
+    "entities": [
+      [
+        6,
+        25,
+        "SYMPTOM"
+      ],
+      [
+        26,
+        31,
+        "DURATION"
+      ],
+      [
+        40,
+        49,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic back pain yesterday but acute today",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ],
+      [
+        32,
+        37,
+        "SEVERITY"
+      ],
+      [
+        38,
+        43,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "back pain with insomnia",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "watery eyes for 1 day",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        21,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild stomach pain since morning",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i had tingling today but now cough",
+    "entities": [
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ],
+      [
+        29,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "intense weakness and constipation",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "difficulty breathing and fatigue since tuesday",
+    "entities": [
+      [
+        0,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        25,
+        32,
+        "SYMPTOM"
+      ],
+      [
+        33,
+        46,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild cold for 2 weeks",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        21,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute toothache since yesterday",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "no joint pain but now sweating",
+    "entities": [
+      [
+        3,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        22,
+        30,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "very severe cold since yesterday",
+    "entities": [
+      [
+        0,
+        11,
+        "SEVERITY"
+      ],
+      [
+        12,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "watery eyes with numbness",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dealing with very severe insomnia",
+    "entities": [
+      [
+        13,
+        24,
+        "SEVERITY"
+      ],
+      [
+        25,
+        33,
+        "SYMPTOM"
+      ]
+    ]
+  }
+]

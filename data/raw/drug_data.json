@@ -1,0 +1,7163 @@
+[
+  {
+    "drug_name": "Acetazolamide",
+    "brand_name": "Diamox",
+    "drug_class": "Carbonic Anhydrase Inhibitor",
+    "manufacturer": "Teva",
+    "symptoms": [
+      "paresthesia"
+    ],
+    "indications": [
+      "edema",
+      "epilepsy",
+      "glaucoma"
+    ],
+    "side_effects": [
+      "hypokalemia",
+      "kidney stones",
+      "metabolic acidosis",
+      "paresthesia"
+    ],
+    "mechanism_of_action": "Inhibits carbonic anhydrase, reduces aqueous humor and bicarbonate",
+    "dosage_strength": "125mg, 250mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Acyclovir",
+    "brand_name": "Zovirax",
+    "drug_class": "Antiviral (Nucleoside Analogue)",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "chickenpox",
+      "herpes simplex",
+      "herpes zoster",
+      "varicella"
+    ],
+    "side_effects": [
+      "headache",
+      "nausea",
+      "neurotoxicity",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Inhibits viral DNA polymerase after phosphorylation by viral thymidine kinase",
+    "dosage_strength": "200mg, 400mg, 800mg, 5%",
+    "dosage_form": "Tablet, Capsule, Injection, Cream",
+    "route": "Oral, Iv, Topical"
+  },
+  {
+    "drug_name": "Albendazole",
+    "brand_name": "Albenza",
+    "drug_class": "Anthelmintic",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "hydatid disease",
+      "neurocysticercosis"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "bone marrow suppression",
+      "hepatotoxicity",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits tubulin polymerization, disrupts parasite microtubules",
+    "dosage_strength": "200mg, 400mg",
+    "dosage_form": "Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Albuterol Nebulizer",
+    "brand_name": "AccuNeb",
+    "drug_class": "Short-acting Beta-2 Agonist",
+    "manufacturer": "Mylan",
+    "symptoms": [
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "asthma",
+      "bronchospasm",
+      "chronic obstructive pulmonary disease"
+    ],
+    "side_effects": [
+      "headache",
+      "hypokalemia",
+      "tachycardia",
+      "tremor"
+    ],
+    "mechanism_of_action": "Selective beta-2 adrenergic receptor agonist, bronchodilation",
+    "dosage_strength": "0.63mg/3mL, 1.25mg/3mL, 2.5mg/3mL",
+    "dosage_form": "Nebulizer Solution",
+    "route": "Inhalation"
+  },
+  {
+    "drug_name": "Alendronate",
+    "brand_name": "Fosamax",
+    "drug_class": "Bisphosphonate",
+    "manufacturer": "Merck",
+    "symptoms": [],
+    "indications": [
+      "osteoporosis",
+      "paget's disease"
+    ],
+    "side_effects": [
+      "atypical femur fractures",
+      "esophageal irritation",
+      "gi upset",
+      "osteonecrosis of jaw"
+    ],
+    "mechanism_of_action": "Inhibits osteoclast-mediated bone resorption",
+    "dosage_strength": "5mg, 10mg, 35mg, 70mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Allopurinol",
+    "brand_name": "Zyloprim",
+    "drug_class": "Xanthine Oxidase Inhibitor",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "rash"
+    ],
+    "indications": [
+      "gout",
+      "hyperuricemia",
+      "kidney stones",
+      "uric acid nephrolithiasis"
+    ],
+    "side_effects": [
+      "gi upset",
+      "hepatotoxicity",
+      "rash",
+      "stevens-johnson syndrome"
+    ],
+    "mechanism_of_action": "Inhibits xanthine oxidase, reduces uric acid production",
+    "dosage_strength": "100mg, 300mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Alprazolam",
+    "brand_name": "Xanax",
+    "drug_class": "Benzodiazepine",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "anxiety disorder",
+      "insomnia disorder"
+    ],
+    "side_effects": [
+      "cognitive impairment",
+      "dependence",
+      "respiratory depression",
+      "sedation"
+    ],
+    "mechanism_of_action": "Enhances GABA-A receptor activity, CNS depressant",
+    "dosage_strength": "0.25mg, 0.5mg, 1mg, 2mg",
+    "dosage_form": "Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Amiodarone",
+    "brand_name": "Cordarone",
+    "drug_class": "Antiarrhythmic",
+    "manufacturer": "Sanofi",
+    "symptoms": [],
+    "indications": [
+      "atrial fibrillation",
+      "ventricular arrhythmias"
+    ],
+    "side_effects": [
+      "hepatotoxicity",
+      "photosensitivity",
+      "pulmonary toxicity",
+      "thyroid dysfunction"
+    ],
+    "mechanism_of_action": "Class III antiarrhythmic, blocks K+ channels, also Na+, Ca2+ channels",
+    "dosage_strength": "100mg, 200mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Amitriptyline",
+    "brand_name": "Elavil",
+    "drug_class": "Tricyclic Antidepressant",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "constipation",
+      "dry mouth",
+      "neuropathic pain"
+    ],
+    "indications": [
+      "insomnia disorder"
+    ],
+    "side_effects": [
+      "cardiac arrhythmias",
+      "constipation",
+      "dry mouth",
+      "sedation",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "Inhibits serotonin and norepinephrine reuptake, anticholinergic",
+    "dosage_strength": "10mg, 25mg, 50mg, 75mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Amlodipine",
+    "brand_name": "Norvasc",
+    "drug_class": "Calcium Channel Blocker",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "chest pain",
+      "dizziness",
+      "edema",
+      "flushing",
+      "headache",
+      "muscle pain",
+      "peripheral edema"
+    ],
+    "indications": [
+      "angina",
+      "hypertension"
+    ],
+    "side_effects": [
+      "dizziness",
+      "flushing",
+      "headache",
+      "peripheral edema"
+    ],
+    "mechanism_of_action": "Blocks L-type calcium channels, causes vasodilation",
+    "dosage_strength": "2.5mg, 5mg, 10mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Amoxicillin",
+    "brand_name": "Amoxil",
+    "drug_class": "Penicillin Antibiotic",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "bacterial infection",
+      "bacterial infections of ear",
+      "dental abscess",
+      "dental infection",
+      "dermatitis",
+      "otitis",
+      "periodontal infection",
+      "pharyngitis",
+      "pneumonia",
+      "rhinitis",
+      "strep throat",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "allergic reaction",
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits bacterial cell wall synthesis by binding PBPs",
+    "dosage_strength": "250mg, 500mg, 875mg",
+    "dosage_form": "Capsule, Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Amoxicillin-Clavulanate",
+    "brand_name": "Augmentin",
+    "drug_class": "Penicillin + Beta-lactamase Inhibitor",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "bacterial infection",
+      "pneumonia",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "hepatotoxicity",
+      "nausea",
+      "rash"
+    ],
+    "mechanism_of_action": "Amoxicillin inhibits cell wall; clavulanate inhibits beta-lactamase",
+    "dosage_strength": "250/125mg, 500/125mg, 875/125mg",
+    "dosage_form": "Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Amphotericin B",
+    "brand_name": "Fungizone",
+    "drug_class": "Polyene Antifungal",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [],
+    "indications": [
+      "aspergillosis",
+      "cryptococcal meningitis",
+      "severe systemic fungal infections"
+    ],
+    "side_effects": [
+      "anemia",
+      "hypokalemia",
+      "infusion reactions",
+      "nephrotoxicity"
+    ],
+    "mechanism_of_action": "Binds ergosterol in fungal cell membrane, forms pores",
+    "dosage_strength": "50mg",
+    "dosage_form": "Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Ampicillin",
+    "brand_name": "Principen",
+    "drug_class": "Penicillin Antibiotic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "bacterial infection",
+      "meningitis",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "allergic reaction",
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits bacterial cell wall synthesis by binding PBPs",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Capsule, Injection, Suspension",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Apixaban",
+    "brand_name": "Eliquis",
+    "drug_class": "Direct Oral Anticoagulant",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "bleeding"
+    ],
+    "indications": [
+      "atrial fibrillation",
+      "deep vein thrombosis"
+    ],
+    "side_effects": [
+      "anemia",
+      "bleeding",
+      "bruising",
+      "nausea"
+    ],
+    "mechanism_of_action": "Direct Factor Xa inhibitor",
+    "dosage_strength": "2.5mg, 5mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Artemether-Lumefantrine",
+    "brand_name": "Coartem",
+    "drug_class": "Antimalarial",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "chills",
+      "dizziness",
+      "fever",
+      "headache",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "malaria"
+    ],
+    "side_effects": [
+      "arthralgia",
+      "dizziness",
+      "headache",
+      "nausea",
+      "qt prolongation"
+    ],
+    "mechanism_of_action": "Artemether generates free radicals; lumefantrine inhibits heme polymerization",
+    "dosage_strength": "20/120mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Artificial Tears",
+    "brand_name": "Systane",
+    "drug_class": "Lubricant (Ophthalmic)",
+    "manufacturer": "Alcon",
+    "symptoms": [
+      "blurred vision"
+    ],
+    "indications": [
+      "dry eye syndrome",
+      "dry eyes",
+      "eye fatigue",
+      "eye irritation"
+    ],
+    "side_effects": [
+      "mild stinging",
+      "temporary blurred vision"
+    ],
+    "mechanism_of_action": "Lubricates and moisturizes ocular surface",
+    "dosage_strength": "0.4%, 0.3%",
+    "dosage_form": "Eye Drops, Gel",
+    "route": "Ophthalmic"
+  },
+  {
+    "drug_name": "Aspirin",
+    "brand_name": "Bayer Aspirin",
+    "drug_class": "NSAID/Antiplatelet",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "bleeding",
+      "chest pain",
+      "fever",
+      "inflammation",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [],
+    "side_effects": [
+      "gi bleeding",
+      "reye syndrome in children",
+      "tinnitus"
+    ],
+    "mechanism_of_action": "Irreversible COX inhibitor, inhibits thromboxane A2",
+    "dosage_strength": "75mg, 81mg, 325mg, 500mg",
+    "dosage_form": "Tablet, Enteric-Coated Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Atenolol",
+    "brand_name": "Tenormin",
+    "drug_class": "Beta-1 Blocker",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [],
+    "indications": [
+      "angina",
+      "arrhythmia",
+      "hypertension"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "cold extremities",
+      "depression",
+      "fatigue"
+    ],
+    "mechanism_of_action": "Selective beta-1 adrenergic receptor blocker",
+    "dosage_strength": "25mg, 50mg, 100mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Atorvastatin",
+    "brand_name": "Lipitor",
+    "drug_class": "Statin",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "cardiovascular risk",
+      "hypercholesterolemia"
+    ],
+    "side_effects": [
+      "gi upset",
+      "hepatotoxicity",
+      "myopathy",
+      "rhabdomyolysis"
+    ],
+    "mechanism_of_action": "Inhibits HMG-CoA reductase, reduces cholesterol synthesis",
+    "dosage_strength": "10mg, 20mg, 40mg, 80mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Azathioprine",
+    "brand_name": "Imuran",
+    "drug_class": "Antimetabolite / Immunosuppressant",
+    "manufacturer": "Prometheus Laboratories",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "arthritis",
+      "inflammatory bowel disease",
+      "lupus"
+    ],
+    "side_effects": [
+      "hepatotoxicity",
+      "increased infection risk",
+      "myelosuppression",
+      "nausea"
+    ],
+    "mechanism_of_action": "Converted to 6-mercaptopurine inhibiting purine synthesis and lymphocyte proliferation",
+    "dosage_strength": "25mg, 50mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Azithromycin",
+    "brand_name": "Zithromax",
+    "drug_class": "Macrolide Antibiotic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "diarrhea",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "chlamydia",
+      "pneumonia",
+      "sexually transmitted infection",
+      "skin infection"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "diarrhea",
+      "nausea",
+      "qt prolongation"
+    ],
+    "mechanism_of_action": "Inhibits bacterial protein synthesis by binding 50S ribosome",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Tablet, Suspension, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Baclofen",
+    "brand_name": "Lioresal",
+    "drug_class": "Muscle Relaxant",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "dizziness",
+      "drowsiness",
+      "seizure",
+      "weakness"
+    ],
+    "indications": [
+      "multiple sclerosis",
+      "muscle spasticity"
+    ],
+    "side_effects": [
+      "dizziness",
+      "drowsiness",
+      "weakness",
+      "withdrawal seizures"
+    ],
+    "mechanism_of_action": "GABA-B receptor agonist, reduces spinal motor neuron excitability",
+    "dosage_strength": "5mg, 10mg, 20mg",
+    "dosage_form": "Tablet, Injection (Intrathecal)",
+    "route": "Oral, Intrathecal"
+  },
+  {
+    "drug_name": "Basiliximab",
+    "brand_name": "Simulect",
+    "drug_class": "IL-2 Receptor Antagonist / Monoclonal Antibody",
+    "manufacturer": "Novartis",
+    "symptoms": [],
+    "indications": [],
+    "side_effects": [
+      "constipation",
+      "hypertension",
+      "infections",
+      "nausea",
+      "peripheral edema"
+    ],
+    "mechanism_of_action": "Chimeric monoclonal antibody blocking IL-2 receptor on activated T-lymphocytes",
+    "dosage_strength": "20mg",
+    "dosage_form": "Powder For Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Beclomethasone",
+    "brand_name": "Qvar",
+    "drug_class": "Inhaled Corticosteroid",
+    "manufacturer": "Teva",
+    "symptoms": [],
+    "indications": [
+      "asthma"
+    ],
+    "side_effects": [
+      "hoarseness",
+      "nasal irritation",
+      "oral candidiasis"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist, reduces airway inflammation",
+    "dosage_strength": "40mcg, 80mcg, 100mcg, 250mcg",
+    "dosage_form": "Inhaler, Nasal Spray",
+    "route": "Inhalation, Intranasal"
+  },
+  {
+    "drug_name": "Belimumab",
+    "brand_name": "Benlysta",
+    "drug_class": "BLyS-Specific Inhibitor / Monoclonal Antibody",
+    "manufacturer": "GlaxoSmithKline",
+    "symptoms": [],
+    "indications": [
+      "lupus"
+    ],
+    "side_effects": [
+      "depression",
+      "diarrhea",
+      "infections",
+      "infusion reactions",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits B-lymphocyte stimulator (BLyS) reducing B-cell survival and autoantibody production",
+    "dosage_strength": "120mg, 200mg, 400mg",
+    "dosage_form": "Injection, Powder For Infusion",
+    "route": "Iv, Sc"
+  },
+  {
+    "drug_name": "Benzocaine",
+    "brand_name": "Orajel",
+    "drug_class": "Local Anesthetic",
+    "manufacturer": "Church & Dwight",
+    "symptoms": [
+      "gum pain",
+      "toothache"
+    ],
+    "indications": [
+      "mouth ulcers",
+      "teething"
+    ],
+    "side_effects": [
+      "allergic reactions",
+      "local irritation",
+      "methemoglobinemia"
+    ],
+    "mechanism_of_action": "Blocks voltage-gated sodium channels preventing nerve impulse conduction",
+    "dosage_strength": "7.5%, 10%, 20%",
+    "dosage_form": "Gel, Liquid, Spray",
+    "route": "Topical (Oral Mucosa)"
+  },
+  {
+    "drug_name": "Benzoyl Peroxide",
+    "brand_name": "Benzac",
+    "drug_class": "Topical Antibacterial",
+    "manufacturer": "Galderma",
+    "symptoms": [],
+    "indications": [
+      "acne",
+      "acne vulgaris",
+      "blackheads",
+      "pimples"
+    ],
+    "side_effects": [
+      "bleaching of fabric",
+      "irritation",
+      "peeling",
+      "skin dryness"
+    ],
+    "mechanism_of_action": "Releases oxygen, kills P. acnes bacteria, keratolytic",
+    "dosage_strength": "2.5%, 5%, 10%",
+    "dosage_form": "Gel, Cream, Wash",
+    "route": "Topical"
+  },
+  {
+    "drug_name": "Betamethasone",
+    "brand_name": "Betnovate",
+    "drug_class": "Topical Corticosteroid",
+    "manufacturer": "GSK",
+    "symptoms": [],
+    "indications": [
+      "contact dermatitis",
+      "dermatitis",
+      "eczema",
+      "skin inflammation"
+    ],
+    "side_effects": [
+      "adrenal suppression",
+      "skin thinning",
+      "striae",
+      "telangiectasia"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist, reduces skin inflammation",
+    "dosage_strength": "0.025%, 0.05%, 0.1%",
+    "dosage_form": "Cream, Ointment, Lotion",
+    "route": "Topical"
+  },
+  {
+    "drug_name": "Bilastine",
+    "brand_name": "Bilaxten",
+    "drug_class": "Second-generation Antihistamine",
+    "manufacturer": "Menarini",
+    "symptoms": [
+      "fatigue",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "hay fever",
+      "urticaria"
+    ],
+    "side_effects": [
+      "fatigue",
+      "headache",
+      "somnolence"
+    ],
+    "mechanism_of_action": "Selective H1 receptor antagonist, non-sedating",
+    "dosage_strength": "20mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Bisacodyl",
+    "brand_name": "Dulcolax",
+    "drug_class": "Stimulant Laxative",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "constipation",
+      "diarrhea"
+    ],
+    "indications": [
+      "bowel preparation"
+    ],
+    "side_effects": [
+      "abdominal cramps",
+      "diarrhea",
+      "electrolyte imbalance"
+    ],
+    "mechanism_of_action": "Stimulates intestinal peristalsis, increases fluid secretion",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet, Suppository",
+    "route": "Oral, Rectal"
+  },
+  {
+    "drug_name": "Bisoprolol",
+    "brand_name": "Zebeta",
+    "drug_class": "Beta-1 Blocker",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "dizziness"
+    ],
+    "indications": [
+      "angina",
+      "heart failure",
+      "hypertension"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "cold extremities",
+      "dizziness",
+      "fatigue"
+    ],
+    "mechanism_of_action": "Selective beta-1 adrenergic receptor blocker",
+    "dosage_strength": "2.5mg, 5mg, 10mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Brimonidine Eye Drops",
+    "brand_name": "Alphagan",
+    "drug_class": "Alpha-2 Agonist (Ophthalmic)",
+    "manufacturer": "Allergan",
+    "symptoms": [
+      "drowsiness",
+      "dry mouth"
+    ],
+    "indications": [
+      "elevated intraocular pressure",
+      "glaucoma",
+      "ocular hypertension",
+      "open-angle glaucoma"
+    ],
+    "side_effects": [
+      "drowsiness",
+      "dry mouth",
+      "local stinging",
+      "ocular allergy"
+    ],
+    "mechanism_of_action": "Alpha-2 adrenergic agonist, reduces aqueous humor production",
+    "dosage_strength": "0.1%, 0.15%, 0.2%",
+    "dosage_form": "Eye Drops",
+    "route": "Ophthalmic"
+  },
+  {
+    "drug_name": "Bromocriptine",
+    "brand_name": "Parlodel",
+    "drug_class": "Dopamine Agonist",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "acromegaly",
+      "diabetes",
+      "hyperprolactinemia",
+      "parkinson's disease"
+    ],
+    "side_effects": [
+      "hallucinations",
+      "headache",
+      "nausea",
+      "orthostatic hypotension"
+    ],
+    "mechanism_of_action": "Dopamine D2 receptor agonist, inhibits prolactin secretion",
+    "dosage_strength": "1.25mg, 2.5mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Budesonide",
+    "brand_name": "Pulmicort",
+    "drug_class": "Inhaled Corticosteroid",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [],
+    "indications": [
+      "asthma",
+      "chronic obstructive pulmonary disease",
+      "crohn's disease"
+    ],
+    "side_effects": [
+      "growth suppression in children",
+      "hoarseness",
+      "oral candidiasis"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist, reduces airway inflammation",
+    "dosage_strength": "100mcg, 200mcg, 400mcg",
+    "dosage_form": "Inhaler, Nebulizer, Nasal Spray",
+    "route": "Inhalation, Intranasal"
+  },
+  {
+    "drug_name": "Calamine Lotion",
+    "brand_name": "Caladryl",
+    "drug_class": "Topical Antipruritic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "itching",
+      "rash"
+    ],
+    "indications": [
+      "chickenpox",
+      "insect bites",
+      "pruritus",
+      "sunburn"
+    ],
+    "side_effects": [
+      "mild irritation",
+      "skin dryness"
+    ],
+    "mechanism_of_action": "Zinc oxide provides astringent and antipruritic effect",
+    "dosage_strength": "8% calamine, 8% zinc oxide",
+    "dosage_form": "Lotion",
+    "route": "Topical"
+  },
+  {
+    "drug_name": "Calcium Carbonate",
+    "brand_name": "Tums",
+    "drug_class": "Calcium Supplement/Antacid",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "bloating",
+      "constipation"
+    ],
+    "indications": [
+      "calcium deficiency",
+      "hyperphosphatemia"
+    ],
+    "side_effects": [
+      "bloating",
+      "constipation",
+      "hypercalcemia",
+      "kidney stones"
+    ],
+    "mechanism_of_action": "Provides elemental calcium, neutralizes gastric acid",
+    "dosage_strength": "500mg, 600mg, 1000mg, 1250mg",
+    "dosage_form": "Tablet, Chewable Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Carbamazepine",
+    "brand_name": "Tegretol",
+    "drug_class": "Anticonvulsant",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "dizziness"
+    ],
+    "indications": [
+      "epilepsy",
+      "seizures",
+      "trigeminal neuralgia"
+    ],
+    "side_effects": [
+      "aplastic anemia",
+      "ataxia",
+      "dizziness",
+      "hyponatremia",
+      "stevens-johnson syndrome"
+    ],
+    "mechanism_of_action": "Blocks voltage-gated sodium channels",
+    "dosage_strength": "100mg, 200mg, 400mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Carbamide Peroxide Ear Drops",
+    "brand_name": "Debrox",
+    "drug_class": "Cerumenolytic",
+    "manufacturer": "GSK",
+    "symptoms": [],
+    "indications": [
+      "cerumen (earwax) removal",
+      "ear blockage",
+      "earwax buildup",
+      "hearing impairment from wax"
+    ],
+    "side_effects": [
+      "mild ear irritation",
+      "temporary hearing changes"
+    ],
+    "mechanism_of_action": "Releases oxygen, softens and loosens earwax",
+    "dosage_strength": "6.5%",
+    "dosage_form": "Ear Drops",
+    "route": "Otic"
+  },
+  {
+    "drug_name": "Carbimazole",
+    "brand_name": "Neo-Mercazole",
+    "drug_class": "Antithyroid Agent",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "graves' disease",
+      "hyperthyroidism",
+      "thyrotoxicosis"
+    ],
+    "side_effects": [
+      "agranulocytosis",
+      "hepatotoxicity",
+      "nausea",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits thyroid peroxidase, reduces thyroid hormone synthesis",
+    "dosage_strength": "5mg, 10mg, 20mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Carvedilol",
+    "brand_name": "Coreg",
+    "drug_class": "Alpha/Beta Blocker",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "dizziness"
+    ],
+    "indications": [
+      "heart failure",
+      "hypertension",
+      "myocardial infarction"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "dizziness",
+      "fatigue",
+      "hypotension"
+    ],
+    "mechanism_of_action": "Non-selective beta blocker and alpha-1 blocker",
+    "dosage_strength": "3.125mg, 6.25mg, 12.5mg, 25mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Ceftriaxone",
+    "brand_name": "Rocephin",
+    "drug_class": "Third-generation Cephalosporin",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "diarrhea",
+      "rash"
+    ],
+    "indications": [
+      "lyme disease",
+      "meningitis",
+      "pneumonia",
+      "sepsis",
+      "severe bacterial infections"
+    ],
+    "side_effects": [
+      "allergic reaction",
+      "biliary sludge",
+      "diarrhea",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits bacterial cell wall synthesis by binding PBPs",
+    "dosage_strength": "250mg, 500mg, 1g, 2g",
+    "dosage_form": "Injection",
+    "route": "Iv, Im"
+  },
+  {
+    "drug_name": "Celecoxib",
+    "brand_name": "Celebrex",
+    "drug_class": "COX-2 Inhibitor",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "edema",
+      "inflammation",
+      "joint pain"
+    ],
+    "indications": [
+      "arthritis"
+    ],
+    "side_effects": [
+      "cardiovascular risk",
+      "edema",
+      "gi upset"
+    ],
+    "mechanism_of_action": "Selective COX-2 inhibitor",
+    "dosage_strength": "100mg, 200mg, 400mg",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Cephalexin",
+    "brand_name": "Keflex",
+    "drug_class": "First-generation Cephalosporin",
+    "manufacturer": "Teva",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "bone infections",
+      "skin infection",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "allergic reaction",
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits bacterial cell wall synthesis by binding PBPs",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Capsule, Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Cetirizine",
+    "brand_name": "Zyrtec",
+    "drug_class": "Second-generation Antihistamine",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "drowsiness",
+      "dry mouth",
+      "fatigue",
+      "headache",
+      "itching",
+      "muscle pain"
+    ],
+    "indications": [
+      "hay fever",
+      "urticaria"
+    ],
+    "side_effects": [
+      "drowsiness",
+      "dry mouth",
+      "fatigue",
+      "headache"
+    ],
+    "mechanism_of_action": "Selective H1 receptor antagonist",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet, Syrup",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Chlorhexidine Gluconate",
+    "brand_name": "Peridex",
+    "drug_class": "Antiseptic / Antimicrobial",
+    "manufacturer": "3M",
+    "symptoms": [
+      "swelling"
+    ],
+    "indications": [
+      "plaque"
+    ],
+    "side_effects": [
+      "altered taste",
+      "oral irritation",
+      "parotid swelling",
+      "tooth staining"
+    ],
+    "mechanism_of_action": "Disrupts bacterial cell membrane integrity causing cell lysis",
+    "dosage_strength": "0.12%, 0.2%",
+    "dosage_form": "Oral Rinse, Gel",
+    "route": "Topical (Oral)"
+  },
+  {
+    "drug_name": "Chloroquine",
+    "brand_name": "Aralen",
+    "drug_class": "Antimalarial",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "chills",
+      "fever",
+      "itching",
+      "nausea"
+    ],
+    "indications": [
+      "arthritis",
+      "lupus",
+      "malaria"
+    ],
+    "side_effects": [
+      "nausea",
+      "pruritus",
+      "qt prolongation",
+      "retinopathy"
+    ],
+    "mechanism_of_action": "Accumulates in parasite food vacuole, inhibits heme polymerization",
+    "dosage_strength": "150mg, 250mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Chlorpheniramine",
+    "brand_name": "Chlor-Trimeton",
+    "drug_class": "First-generation Antihistamine",
+    "manufacturer": "Schering-Plough",
+    "symptoms": [
+      "blurred vision",
+      "dry mouth"
+    ],
+    "indications": [
+      "cold symptoms",
+      "common cold",
+      "urticaria"
+    ],
+    "side_effects": [
+      "blurred vision",
+      "dry mouth",
+      "sedation",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "H1 receptor antagonist, anticholinergic",
+    "dosage_strength": "2mg, 4mg, 8mg",
+    "dosage_form": "Tablet, Syrup",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Cholestyramine",
+    "brand_name": "Questran",
+    "drug_class": "Bile Acid Sequestrant",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "bloating",
+      "constipation"
+    ],
+    "indications": [
+      "bile acid diarrhea",
+      "diarrhea from bile acids",
+      "hypercholesterolemia",
+      "pruritus from cholestasis"
+    ],
+    "side_effects": [
+      "bloating",
+      "constipation",
+      "drug interactions",
+      "fat-soluble vitamin deficiency"
+    ],
+    "mechanism_of_action": "Binds bile acids in intestine, prevents reabsorption, increases LDL clearance",
+    "dosage_strength": "4g",
+    "dosage_form": "Powder For Oral Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Cinacalcet",
+    "brand_name": "Sensipar",
+    "drug_class": "Calcimimetic",
+    "manufacturer": "Amgen",
+    "symptoms": [
+      "dizziness",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "chronic kidney disease",
+      "hypercalcemia",
+      "secondary hyperparathyroidism"
+    ],
+    "side_effects": [
+      "dizziness",
+      "hypocalcemia",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Allosteric activator of calcium-sensing receptor reducing PTH secretion",
+    "dosage_strength": "30mg, 60mg, 90mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Ciprofloxacin",
+    "brand_name": "Cipro",
+    "drug_class": "Fluoroquinolone Antibiotic",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "anthrax",
+      "gastrointestinal infection",
+      "pneumonia",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "nausea",
+      "photosensitivity",
+      "qt prolongation",
+      "tendinopathy"
+    ],
+    "mechanism_of_action": "Inhibits bacterial DNA gyrase and topoisomerase IV",
+    "dosage_strength": "250mg, 500mg, 750mg",
+    "dosage_form": "Tablet, Suspension, Injection, Eye Drops",
+    "route": "Oral, Iv, Ophthalmic"
+  },
+  {
+    "drug_name": "Ciprofloxacin Ear Drops",
+    "brand_name": "Ciprodex",
+    "drug_class": "Fluoroquinolone Antibiotic (Otic)",
+    "manufacturer": "Alcon",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "itching",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "otitis"
+    ],
+    "side_effects": [
+      "ear pain",
+      "local irritation",
+      "pruritus"
+    ],
+    "mechanism_of_action": "Inhibits bacterial DNA gyrase and topoisomerase IV",
+    "dosage_strength": "0.3%",
+    "dosage_form": "Ear Drops",
+    "route": "Otic"
+  },
+  {
+    "drug_name": "Ciprofloxacin Eye Drops",
+    "brand_name": "Ciloxan",
+    "drug_class": "Fluoroquinolone Antibiotic (Ophthalmic)",
+    "manufacturer": "Alcon",
+    "symptoms": [],
+    "indications": [
+      "conjunctivitis"
+    ],
+    "side_effects": [
+      "local burning",
+      "stinging",
+      "white crystalline precipitate"
+    ],
+    "mechanism_of_action": "Inhibits bacterial DNA gyrase and topoisomerase IV",
+    "dosage_strength": "0.3%",
+    "dosage_form": "Eye Drops, Eye Ointment",
+    "route": "Ophthalmic"
+  },
+  {
+    "drug_name": "Clarithromycin",
+    "brand_name": "Biaxin",
+    "drug_class": "Macrolide Antibiotic",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "diarrhea",
+      "nausea"
+    ],
+    "indications": [
+      "mycobacterium avium complex",
+      "pneumonia",
+      "skin infection"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "metallic taste",
+      "nausea",
+      "qt prolongation"
+    ],
+    "mechanism_of_action": "Inhibits bacterial protein synthesis by binding 50S ribosome",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Clindamycin",
+    "brand_name": "Cleocin",
+    "drug_class": "Lincosamide Antibiotic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "anaerobic infections",
+      "dental infections",
+      "skin infection"
+    ],
+    "side_effects": [
+      "c. difficile colitis",
+      "diarrhea",
+      "nausea",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits bacterial protein synthesis by binding 50S ribosome",
+    "dosage_strength": "75mg, 150mg, 300mg",
+    "dosage_form": "Capsule, Injection, Gel, Cream",
+    "route": "Oral, Iv, Topical"
+  },
+  {
+    "drug_name": "Clobetasol",
+    "brand_name": "Temovate",
+    "drug_class": "Topical Corticosteroid (Super-potent)",
+    "manufacturer": "GSK",
+    "symptoms": [],
+    "indications": [
+      "lichen planus",
+      "severe dermatitis",
+      "severe eczema"
+    ],
+    "side_effects": [
+      "adrenal suppression",
+      "skin atrophy",
+      "striae",
+      "telangiectasia"
+    ],
+    "mechanism_of_action": "Potent glucocorticoid receptor agonist, reduces inflammation",
+    "dosage_strength": "0.05%",
+    "dosage_form": "Cream, Ointment, Gel, Shampoo",
+    "route": "Topical"
+  },
+  {
+    "drug_name": "Clomiphene",
+    "brand_name": "Clomid",
+    "drug_class": "SERM/Ovulation Inducer",
+    "manufacturer": "Sanofi",
+    "symptoms": [],
+    "indications": [
+      "anovulation",
+      "female infertility",
+      "infertility",
+      "pcos"
+    ],
+    "side_effects": [
+      "hot flashes",
+      "multiple pregnancy",
+      "ovarian hyperstimulation",
+      "visual disturbances"
+    ],
+    "mechanism_of_action": "Selective estrogen receptor modulator, stimulates FSH and LH release",
+    "dosage_strength": "50mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Clonazepam",
+    "brand_name": "Klonopin",
+    "drug_class": "Benzodiazepine",
+    "manufacturer": "Roche",
+    "symptoms": [],
+    "indications": [
+      "anxiety disorder",
+      "epilepsy",
+      "restless legs",
+      "seizures"
+    ],
+    "side_effects": [
+      "cognitive impairment",
+      "dependence",
+      "respiratory depression",
+      "sedation"
+    ],
+    "mechanism_of_action": "Enhances GABA-A receptor activity, CNS depressant",
+    "dosage_strength": "0.5mg, 1mg, 2mg",
+    "dosage_form": "Tablet, Orally Disintegrating Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Clonidine",
+    "brand_name": "Catapres",
+    "drug_class": "Alpha-2 Agonist",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [
+      "dry mouth"
+    ],
+    "indications": [
+      "attention deficit hyperactivity disorder",
+      "hypertension",
+      "opioid withdrawal"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "dry mouth",
+      "rebound hypertension",
+      "sedation"
+    ],
+    "mechanism_of_action": "Central alpha-2 adrenergic agonist, reduces sympathetic outflow",
+    "dosage_strength": "0.1mg, 0.2mg, 0.3mg",
+    "dosage_form": "Tablet, Patch",
+    "route": "Oral, Transdermal"
+  },
+  {
+    "drug_name": "Clopidogrel",
+    "brand_name": "Plavix",
+    "drug_class": "Antiplatelet",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "bleeding",
+      "bruising"
+    ],
+    "indications": [
+      "acute coronary syndrome",
+      "pci"
+    ],
+    "side_effects": [
+      "bleeding",
+      "bruising",
+      "gi upset",
+      "ttp"
+    ],
+    "mechanism_of_action": "Irreversible P2Y12 ADP receptor antagonist",
+    "dosage_strength": "75mg, 300mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Clotrimazole",
+    "brand_name": "Canesten",
+    "drug_class": "Antifungal",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "rash"
+    ],
+    "indications": [
+      "athlete's foot",
+      "fungal skin infections",
+      "tinea pedis",
+      "vaginal thrush"
+    ],
+    "side_effects": [
+      "burning",
+      "rash",
+      "redness",
+      "skin irritation"
+    ],
+    "mechanism_of_action": "Inhibits ergosterol synthesis, disrupts fungal cell membrane",
+    "dosage_strength": "1%, 2%",
+    "dosage_form": "Cream, Powder, Vaginal Tablet, Solution",
+    "route": "Topical, Vaginal"
+  },
+  {
+    "drug_name": "Codeine",
+    "brand_name": "Tylenol with Codeine",
+    "drug_class": "Opioid Analgesic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "constipation",
+      "cough",
+      "drowsiness",
+      "nausea"
+    ],
+    "indications": [],
+    "side_effects": [
+      "constipation",
+      "dependence",
+      "drowsiness",
+      "nausea"
+    ],
+    "mechanism_of_action": "Prodrug converted to morphine, mu-opioid agonist",
+    "dosage_strength": "15mg, 30mg, 60mg",
+    "dosage_form": "Tablet, Syrup",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Colchicine",
+    "brand_name": "Colcrys",
+    "drug_class": "Antigout Agent",
+    "manufacturer": "Takeda",
+    "symptoms": [
+      "diarrhea",
+      "joint pain",
+      "nausea",
+      "swelling",
+      "vomiting"
+    ],
+    "indications": [
+      "familial mediterranean fever",
+      "gout",
+      "gout attack"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "myopathy",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Inhibits microtubule polymerization, reduces neutrophil migration",
+    "dosage_strength": "0.5mg, 0.6mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Cyanocobalamin",
+    "brand_name": "Nascobal",
+    "drug_class": "Vitamin B12 Supplement",
+    "manufacturer": "Par Pharmaceutical",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "diarrhea",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "b12 deficiency",
+      "neuropathy",
+      "pernicious anemia"
+    ],
+    "side_effects": [
+      "acne",
+      "diarrhea",
+      "hypokalemia",
+      "injection site pain"
+    ],
+    "mechanism_of_action": "Essential cofactor for DNA synthesis, myelin formation, and RBC maturation",
+    "dosage_strength": "100mcg, 500mcg, 1000mcg",
+    "dosage_form": "Tablet, Injection, Nasal Spray",
+    "route": "Oral, Im, Intranasal"
+  },
+  {
+    "drug_name": "Cyclobenzaprine",
+    "brand_name": "Flexeril",
+    "drug_class": "Muscle Relaxant",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "back pain",
+      "constipation",
+      "dizziness",
+      "drowsiness",
+      "dry mouth",
+      "musculoskeletal pain",
+      "neck pain"
+    ],
+    "indications": [
+      "acute muscle spasm"
+    ],
+    "side_effects": [
+      "constipation",
+      "dizziness",
+      "drowsiness",
+      "dry mouth"
+    ],
+    "mechanism_of_action": "Central muscle relaxant, reduces tonic somatic motor activity",
+    "dosage_strength": "5mg, 7.5mg, 10mg",
+    "dosage_form": "Tablet, Extended-Release Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Cyclosporine",
+    "brand_name": "Sandimmune",
+    "drug_class": "Calcineurin Inhibitor / Immunosuppressant",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "tremor"
+    ],
+    "indications": [
+      "arthritis"
+    ],
+    "side_effects": [
+      "gingival hyperplasia",
+      "hirsutism",
+      "hypertension",
+      "nephrotoxicity",
+      "tremor"
+    ],
+    "mechanism_of_action": "Binds cyclophilin inhibiting calcineurin and suppressing T-lymphocyte activation",
+    "dosage_strength": "25mg, 50mg, 100mg",
+    "dosage_form": "Capsule, Oral Solution, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Danazol",
+    "brand_name": "Danocrine",
+    "drug_class": "Androgen/Antigonadotropin",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "weight gain"
+    ],
+    "indications": [
+      "endometriosis",
+      "fibrocystic breast disease",
+      "hereditary angioedema"
+    ],
+    "side_effects": [
+      "acne",
+      "hepatotoxicity",
+      "menstrual irregularities",
+      "virilization",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Inhibits gonadotropin secretion, androgenic effects",
+    "dosage_strength": "50mg, 100mg, 200mg",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Dapagliflozin",
+    "brand_name": "Farxiga",
+    "drug_class": "SGLT-2 Inhibitor",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [],
+    "indications": [
+      "chronic kidney disease",
+      "diabetes",
+      "heart failure",
+      "high blood sugar"
+    ],
+    "side_effects": [
+      "dka",
+      "genital infections",
+      "hypotension",
+      "uti"
+    ],
+    "mechanism_of_action": "Inhibits SGLT-2, promotes urinary glucose excretion",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Darbepoetin Alfa",
+    "brand_name": "Aranesp",
+    "drug_class": "Erythropoiesis-Stimulating Agent",
+    "manufacturer": "Amgen",
+    "symptoms": [],
+    "indications": [
+      "chronic kidney disease",
+      "renal anemia"
+    ],
+    "side_effects": [
+      "edema",
+      "hypertension",
+      "pure red cell aplasia",
+      "thromboembolism"
+    ],
+    "mechanism_of_action": "Long-acting erythropoietin receptor agonist stimulating RBC production",
+    "dosage_strength": "25mcg, 40mcg, 60mcg, 100mcg, 200mcg",
+    "dosage_form": "Injection",
+    "route": "Iv, Sc"
+  },
+  {
+    "drug_name": "Deferoxamine",
+    "brand_name": "Desferal",
+    "drug_class": "Iron Chelating Agent",
+    "manufacturer": "Novartis",
+    "symptoms": [],
+    "indications": [
+      "hemochromatosis",
+      "iron overload",
+      "thalassemia",
+      "transfusion-dependent anemia"
+    ],
+    "side_effects": [
+      "growth retardation",
+      "hypotension",
+      "injection site reactions",
+      "visual/hearing impairment"
+    ],
+    "mechanism_of_action": "Chelates free iron forming ferrioxamine complex excreted in urine and feces",
+    "dosage_strength": "500mg, 2000mg",
+    "dosage_form": "Powder For Injection",
+    "route": "Sc, Im, Iv"
+  },
+  {
+    "drug_name": "Desloratadine",
+    "brand_name": "Clarinex",
+    "drug_class": "Second-generation Antihistamine",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "dry mouth",
+      "fatigue",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "chronic urticaria",
+      "hay fever",
+      "urticaria"
+    ],
+    "side_effects": [
+      "dry mouth",
+      "fatigue",
+      "headache"
+    ],
+    "mechanism_of_action": "Selective H1 receptor antagonist, active metabolite of loratadine",
+    "dosage_strength": "2.5mg, 5mg",
+    "dosage_form": "Tablet, Syrup",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Desmopressin",
+    "brand_name": "DDAVP",
+    "drug_class": "Vasopressin Analogue",
+    "manufacturer": "Ferring",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "bedwetting",
+      "diabetes insipidus",
+      "hemophilia a",
+      "nocturia",
+      "nocturnal enuresis"
+    ],
+    "side_effects": [
+      "fluid retention",
+      "headache",
+      "hyponatremia",
+      "nausea"
+    ],
+    "mechanism_of_action": "V2 receptor agonist, increases water reabsorption in renal collecting duct",
+    "dosage_strength": "0.1mg, 0.2mg, 10mcg/spray",
+    "dosage_form": "Tablet, Nasal Spray, Injection",
+    "route": "Oral, Intranasal, Iv"
+  },
+  {
+    "drug_name": "Desmopressin Nasal",
+    "brand_name": "Stimate",
+    "drug_class": "Vasopressin Analogue",
+    "manufacturer": "Ferring",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "hemophilia a",
+      "nocturia",
+      "nocturnal enuresis"
+    ],
+    "side_effects": [
+      "headache",
+      "hyponatremia",
+      "nasal congestion",
+      "nausea"
+    ],
+    "mechanism_of_action": "V2 receptor agonist, releases vWF and Factor VIII",
+    "dosage_strength": "150mcg/spray",
+    "dosage_form": "Nasal Spray",
+    "route": "Intranasal"
+  },
+  {
+    "drug_name": "Dexamethasone",
+    "brand_name": "Decadron",
+    "drug_class": "Corticosteroid",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "inflammation"
+    ],
+    "indications": [
+      "allergic reactions",
+      "allergies",
+      "autoimmune conditions",
+      "cerebral edema",
+      "covid-19"
+    ],
+    "side_effects": [
+      "cushing syndrome",
+      "hyperglycemia",
+      "immunosuppression",
+      "osteoporosis"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist, suppresses inflammation",
+    "dosage_strength": "0.5mg, 4mg, 8mg",
+    "dosage_form": "Tablet, Injection, Eye Drops",
+    "route": "Oral, Iv, Im, Ophthalmic"
+  },
+  {
+    "drug_name": "Dexamethasone (Oncology)",
+    "brand_name": "Decadron Oncology",
+    "drug_class": "Corticosteroid (Oncology)",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "inflammation",
+      "nausea"
+    ],
+    "indications": [
+      "cerebral edema",
+      "multiple myeloma"
+    ],
+    "side_effects": [
+      "cushing syndrome",
+      "hyperglycemia",
+      "immunosuppression",
+      "osteoporosis"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist, anti-inflammatory and antineoplastic",
+    "dosage_strength": "0.5mg, 4mg, 8mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Dexmedetomidine",
+    "brand_name": "Precedex",
+    "drug_class": "Alpha-2 Adrenergic Agonist / Sedative",
+    "manufacturer": "Pfizer (Hospira)",
+    "symptoms": [
+      "dry mouth"
+    ],
+    "indications": [
+      "agitation"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "dry mouth",
+      "hypotension",
+      "respiratory depression"
+    ],
+    "mechanism_of_action": "Selective alpha-2 adrenergic agonist producing sedation and analgesia without respiratory depression",
+    "dosage_strength": "200mcg/2mL, 400mcg/4mL",
+    "dosage_form": "Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Dextromethorphan",
+    "brand_name": "Robitussin DM",
+    "drug_class": "Antitussive",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "dizziness",
+      "drowsiness",
+      "nausea"
+    ],
+    "indications": [
+      "non-productive cough"
+    ],
+    "side_effects": [
+      "abuse potential",
+      "dizziness",
+      "drowsiness",
+      "nausea"
+    ],
+    "mechanism_of_action": "NMDA receptor antagonist, sigma-1 receptor agonist, suppresses cough reflex",
+    "dosage_strength": "10mg, 15mg, 30mg",
+    "dosage_form": "Syrup, Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Dextrose 5% in Water (D5W)",
+    "brand_name": "5% Dextrose Injection",
+    "drug_class": "Carbohydrate / IV Fluid",
+    "manufacturer": "Baxter International",
+    "symptoms": [],
+    "indications": [
+      "dehydration",
+      "medication dilution"
+    ],
+    "side_effects": [
+      "fluid overload",
+      "hyperglycemia",
+      "hyponatremia",
+      "phlebitis"
+    ],
+    "mechanism_of_action": "Provides free water and glucose; metabolized to CO2 and water providing caloric support",
+    "dosage_strength": "5% (50g dextrose/L)",
+    "dosage_form": "Iv Solution",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Diazepam",
+    "brand_name": "Valium",
+    "drug_class": "Benzodiazepine",
+    "manufacturer": "Roche",
+    "symptoms": [],
+    "indications": [
+      "alcohol withdrawal",
+      "anxiety disorder",
+      "seizures"
+    ],
+    "side_effects": [
+      "cognitive impairment",
+      "dependence",
+      "respiratory depression",
+      "sedation"
+    ],
+    "mechanism_of_action": "Enhances GABA-A receptor activity, CNS depressant",
+    "dosage_strength": "2mg, 5mg, 10mg",
+    "dosage_form": "Tablet, Injection, Rectal Gel",
+    "route": "Oral, Iv, Im, Rectal"
+  },
+  {
+    "drug_name": "Diclofenac",
+    "brand_name": "Voltaren",
+    "drug_class": "NSAID",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "inflammation",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "arthritis"
+    ],
+    "side_effects": [
+      "cardiovascular risk",
+      "gi upset",
+      "liver toxicity"
+    ],
+    "mechanism_of_action": "Preferential COX-2 inhibitor",
+    "dosage_strength": "25mg, 50mg, 75mg, 100mg",
+    "dosage_form": "Tablet, Gel, Injection",
+    "route": "Oral, Topical, Im"
+  },
+  {
+    "drug_name": "Digoxin",
+    "brand_name": "Lanoxin",
+    "drug_class": "Cardiac Glycoside",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "atrial fibrillation",
+      "atrial flutter",
+      "heart failure"
+    ],
+    "side_effects": [
+      "arrhythmias",
+      "digoxin toxicity",
+      "nausea",
+      "visual disturbances"
+    ],
+    "mechanism_of_action": "Inhibits Na-K-ATPase, increases intracellular calcium",
+    "dosage_strength": "0.0625mg, 0.125mg, 0.25mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Diltiazem",
+    "brand_name": "Cardizem",
+    "drug_class": "Calcium Channel Blocker",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "dizziness"
+    ],
+    "indications": [
+      "angina",
+      "arrhythmia",
+      "atrial fibrillation",
+      "hypertension"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "constipation",
+      "dizziness",
+      "edema"
+    ],
+    "mechanism_of_action": "Blocks L-type calcium channels in heart and vasculature",
+    "dosage_strength": "30mg, 60mg, 90mg, 120mg, 180mg",
+    "dosage_form": "Tablet, Extended-Release Capsule, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Diphenhydramine",
+    "brand_name": "Benadryl",
+    "drug_class": "First-generation Antihistamine",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "constipation",
+      "dry mouth"
+    ],
+    "indications": [
+      "allergic reactions",
+      "anaphylaxis adjunct",
+      "insomnia disorder",
+      "urticaria"
+    ],
+    "side_effects": [
+      "constipation",
+      "dry mouth",
+      "sedation",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "H1 receptor antagonist, anticholinergic, CNS depressant",
+    "dosage_strength": "12.5mg, 25mg, 50mg",
+    "dosage_form": "Tablet, Capsule, Injection, Syrup",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Domperidone",
+    "brand_name": "Motilium",
+    "drug_class": "Prokinetic/Antiemetic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "gastroparesis"
+    ],
+    "side_effects": [
+      "galactorrhea",
+      "gynecomastia",
+      "headache",
+      "qt prolongation"
+    ],
+    "mechanism_of_action": "Peripheral dopamine D2 receptor antagonist",
+    "dosage_strength": "10mg",
+    "dosage_form": "Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Donepezil",
+    "brand_name": "Aricept",
+    "drug_class": "Acetylcholinesterase Inhibitor",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "memory loss",
+      "nausea"
+    ],
+    "indications": [
+      "alzheimer's disease",
+      "dementia"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "diarrhea",
+      "insomnia",
+      "muscle cramps",
+      "nausea"
+    ],
+    "mechanism_of_action": "Reversible acetylcholinesterase inhibitor, increases acetylcholine",
+    "dosage_strength": "5mg, 10mg, 23mg",
+    "dosage_form": "Tablet, Orally Disintegrating Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Doxazosin",
+    "brand_name": "Cardura",
+    "drug_class": "Alpha-1 Blocker",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "dizziness",
+      "edema",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "benign prostatic hyperplasia",
+      "bph",
+      "hypertension",
+      "urinary symptoms"
+    ],
+    "side_effects": [
+      "dizziness",
+      "edema",
+      "headache",
+      "orthostatic hypotension"
+    ],
+    "mechanism_of_action": "Selective alpha-1 adrenergic receptor blocker",
+    "dosage_strength": "1mg, 2mg, 4mg, 8mg",
+    "dosage_form": "Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Doxycycline",
+    "brand_name": "Vibramycin",
+    "drug_class": "Tetracycline Antibiotic",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "acne",
+      "bacterial infection",
+      "chlamydia",
+      "lyme disease",
+      "malaria",
+      "pneumonia"
+    ],
+    "side_effects": [
+      "esophageal irritation",
+      "gi upset",
+      "photosensitivity",
+      "tooth discoloration"
+    ],
+    "mechanism_of_action": "Inhibits bacterial protein synthesis by binding 30S ribosome",
+    "dosage_strength": "50mg, 100mg",
+    "dosage_form": "Tablet, Capsule, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Duloxetine",
+    "brand_name": "Cymbalta",
+    "drug_class": "SNRI",
+    "manufacturer": "Eli Lilly",
+    "symptoms": [
+      "constipation",
+      "dry mouth",
+      "nausea",
+      "sweating"
+    ],
+    "indications": [
+      "anxiety disorder",
+      "diabetic neuropathy",
+      "fibromyalgia",
+      "gad"
+    ],
+    "side_effects": [
+      "constipation",
+      "dry mouth",
+      "hepatotoxicity",
+      "nausea",
+      "sweating"
+    ],
+    "mechanism_of_action": "Serotonin-norepinephrine reuptake inhibitor",
+    "dosage_strength": "20mg, 30mg, 60mg",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Efavirenz",
+    "brand_name": "Sustiva",
+    "drug_class": "Antiviral (NNRTI)",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "rash"
+    ],
+    "indications": [
+      "hiv infection"
+    ],
+    "side_effects": [
+      "cns effects",
+      "hepatotoxicity",
+      "rash",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Non-nucleoside reverse transcriptase inhibitor",
+    "dosage_strength": "50mg, 200mg, 600mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Eltrombopag",
+    "brand_name": "Promacta",
+    "drug_class": "Thrombopoietin Receptor Agonist",
+    "manufacturer": "Novartis",
+    "symptoms": [],
+    "indications": [
+      "aplastic anemia",
+      "itp",
+      "low platelets",
+      "thrombocytopenia"
+    ],
+    "side_effects": [
+      "bone marrow fibrosis",
+      "cataracts",
+      "hepatotoxicity",
+      "thromboembolism"
+    ],
+    "mechanism_of_action": "Activates thrombopoietin receptor stimulating platelet production",
+    "dosage_strength": "12.5mg, 25mg, 50mg, 75mg",
+    "dosage_form": "Tablet, Powder For Oral Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Empagliflozin",
+    "brand_name": "Jardiance",
+    "drug_class": "SGLT-2 Inhibitor",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [],
+    "indications": [
+      "chronic kidney disease",
+      "diabetes",
+      "heart failure",
+      "high blood sugar"
+    ],
+    "side_effects": [
+      "dka",
+      "genital infections",
+      "polyuria",
+      "uti"
+    ],
+    "mechanism_of_action": "Inhibits SGLT-2, reduces renal glucose reabsorption",
+    "dosage_strength": "10mg, 25mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Enalapril",
+    "brand_name": "Vasotec",
+    "drug_class": "ACE Inhibitor",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "cough",
+      "edema"
+    ],
+    "indications": [
+      "diabetic nephropathy",
+      "heart failure",
+      "hypertension"
+    ],
+    "side_effects": [
+      "angioedema",
+      "dry cough",
+      "hyperkalemia",
+      "hypotension"
+    ],
+    "mechanism_of_action": "Inhibits ACE, reduces angiotensin II and aldosterone",
+    "dosage_strength": "2.5mg, 5mg, 10mg, 20mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Enoxaparin",
+    "brand_name": "Lovenox",
+    "drug_class": "Low Molecular Weight Heparin",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "bleeding"
+    ],
+    "indications": [
+      "acute coronary syndrome",
+      "deep vein thrombosis"
+    ],
+    "side_effects": [
+      "bleeding",
+      "hit",
+      "injection site reactions",
+      "thrombocytopenia"
+    ],
+    "mechanism_of_action": "Inhibits Factor Xa and thrombin via antithrombin III",
+    "dosage_strength": "20mg, 40mg, 60mg, 80mg, 100mg",
+    "dosage_form": "Injection (Prefilled Syringe)",
+    "route": "Subcutaneous"
+  },
+  {
+    "drug_name": "Entecavir",
+    "brand_name": "Baraclude",
+    "drug_class": "Nucleoside Analogue (Antiviral)",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "dizziness",
+      "fatigue",
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "chronic hepatitis b virus (hbv) infection",
+      "hepatitis b",
+      "jaundice",
+      "liver inflammation"
+    ],
+    "side_effects": [
+      "dizziness",
+      "fatigue",
+      "headache",
+      "lactic acidosis",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits HBV DNA polymerase blocking viral replication",
+    "dosage_strength": "0.5mg, 1mg",
+    "dosage_form": "Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Epinephrine",
+    "brand_name": "EpiPen",
+    "drug_class": "Sympathomimetic",
+    "manufacturer": "Mylan",
+    "symptoms": [],
+    "indications": [
+      "anaphylaxis",
+      "cardiac arrest",
+      "severe allergic reaction",
+      "severe asthma"
+    ],
+    "side_effects": [
+      "anxiety",
+      "arrhythmias",
+      "hypertension",
+      "tachycardia",
+      "tremor"
+    ],
+    "mechanism_of_action": "Alpha and beta adrenergic receptor agonist",
+    "dosage_strength": "0.15mg, 0.3mg, 1mg/mL",
+    "dosage_form": "Auto-Injector, Injection",
+    "route": "Im, Iv, Sc"
+  },
+  {
+    "drug_name": "Epoetin Alfa",
+    "brand_name": "Epogen",
+    "drug_class": "Erythropoiesis-Stimulating Agent",
+    "manufacturer": "Amgen",
+    "symptoms": [
+      "fatigue",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "anemia",
+      "anemia due to ckd",
+      "chronic kidney disease"
+    ],
+    "side_effects": [
+      "flu-like symptoms",
+      "headache",
+      "hypertension",
+      "thrombosis"
+    ],
+    "mechanism_of_action": "Stimulates erythropoietin receptors to increase RBC production",
+    "dosage_strength": "2000 IU, 4000 IU, 10000 IU",
+    "dosage_form": "Injection",
+    "route": "Iv, Sc"
+  },
+  {
+    "drug_name": "Erythromycin",
+    "brand_name": "Erythrocin",
+    "drug_class": "Macrolide Antibiotic",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "acne",
+      "chlamydia",
+      "pertussis",
+      "skin infection"
+    ],
+    "side_effects": [
+      "gi upset",
+      "hepatotoxicity",
+      "nausea",
+      "qt prolongation"
+    ],
+    "mechanism_of_action": "Inhibits bacterial protein synthesis by binding 50S ribosome",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Tablet, Capsule, Suspension, Gel",
+    "route": "Oral, Topical"
+  },
+  {
+    "drug_name": "Escitalopram",
+    "brand_name": "Lexapro",
+    "drug_class": "SSRI",
+    "manufacturer": "Lundbeck",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "depression",
+      "insomnia disorder"
+    ],
+    "side_effects": [
+      "insomnia",
+      "nausea",
+      "qt prolongation",
+      "sexual dysfunction"
+    ],
+    "mechanism_of_action": "Selective serotonin reuptake inhibitor",
+    "dosage_strength": "5mg, 10mg, 20mg",
+    "dosage_form": "Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Esomeprazole",
+    "brand_name": "Nexium",
+    "drug_class": "Proton Pump Inhibitor",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "diarrhea",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "gerd",
+      "peptic ulcer"
+    ],
+    "side_effects": [
+      "c. diff risk",
+      "diarrhea",
+      "headache",
+      "hypomagnesemia"
+    ],
+    "mechanism_of_action": "Irreversibly inhibits H+/K+-ATPase in gastric parietal cells",
+    "dosage_strength": "20mg, 40mg",
+    "dosage_form": "Capsule, Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Estradiol",
+    "brand_name": "Estrace",
+    "drug_class": "Estrogen",
+    "manufacturer": "Warner Chilcott",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "hot flashes",
+      "hrt",
+      "hypogonadism",
+      "menopause",
+      "menopause symptoms"
+    ],
+    "side_effects": [
+      "breast tenderness",
+      "dvt",
+      "endometrial cancer",
+      "headache",
+      "nausea"
+    ],
+    "mechanism_of_action": "Estrogen receptor agonist, regulates female reproductive system",
+    "dosage_strength": "0.5mg, 1mg, 2mg, 0.01%",
+    "dosage_form": "Tablet, Patch, Cream, Vaginal Ring",
+    "route": "Oral, Transdermal, Vaginal"
+  },
+  {
+    "drug_name": "Etanercept",
+    "brand_name": "Enbrel",
+    "drug_class": "TNF Inhibitor (Biologic DMARD)",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "arthritis"
+    ],
+    "side_effects": [
+      "infections",
+      "injection site reactions",
+      "lymphoma risk",
+      "reactivation of tb"
+    ],
+    "mechanism_of_action": "Soluble TNF receptor fusion protein, neutralizes TNF-alpha",
+    "dosage_strength": "25mg, 50mg",
+    "dosage_form": "Injection",
+    "route": "Subcutaneous"
+  },
+  {
+    "drug_name": "Ethinyl Estradiol-Levonorgestrel",
+    "brand_name": "Microgynon",
+    "drug_class": "Combined Oral Contraceptive",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "contraception",
+      "endometriosis",
+      "menstrual irregularities"
+    ],
+    "side_effects": [
+      "breast tenderness",
+      "dvt",
+      "hypertension",
+      "mood changes",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits ovulation, thickens cervical mucus, alters endometrium",
+    "dosage_strength": "30mcg/150mcg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Etoricoxib",
+    "brand_name": "Arcoxia",
+    "drug_class": "COX-2 Inhibitor",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "inflammation"
+    ],
+    "indications": [
+      "arthritis",
+      "gout"
+    ],
+    "side_effects": [
+      "cardiovascular risk",
+      "edema",
+      "hypertension"
+    ],
+    "mechanism_of_action": "Selective COX-2 inhibitor",
+    "dosage_strength": "60mg, 90mg, 120mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Ezetimibe",
+    "brand_name": "Zetia",
+    "drug_class": "Cholesterol Absorption Inhibitor",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "diarrhea",
+      "joint pain"
+    ],
+    "indications": [
+      "cardiovascular risk",
+      "hypercholesterolemia"
+    ],
+    "side_effects": [
+      "arthralgia",
+      "diarrhea",
+      "hepatotoxicity",
+      "myopathy"
+    ],
+    "mechanism_of_action": "Inhibits NPC1L1 transporter, reduces intestinal cholesterol absorption",
+    "dosage_strength": "10mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Famotidine",
+    "brand_name": "Pepcid",
+    "drug_class": "H2 Receptor Antagonist",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "constipation",
+      "dizziness",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "gerd",
+      "peptic ulcer",
+      "zollinger-ellison syndrome"
+    ],
+    "side_effects": [
+      "constipation",
+      "dizziness",
+      "headache",
+      "qt prolongation"
+    ],
+    "mechanism_of_action": "Blocks H2 receptors on gastric parietal cells",
+    "dosage_strength": "10mg, 20mg, 40mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Ferric Carboxymaltose",
+    "brand_name": "Injectafer",
+    "drug_class": "Iron Supplement (IV)",
+    "manufacturer": "American Regent",
+    "symptoms": [],
+    "indications": [
+      "chronic kidney disease",
+      "iron deficiency anemia"
+    ],
+    "side_effects": [
+      "hypertension",
+      "hypophosphatemia",
+      "injection site reactions",
+      "nausea"
+    ],
+    "mechanism_of_action": "Provides elemental iron for erythropoiesis and hemoglobin synthesis",
+    "dosage_strength": "750mg/15mL",
+    "dosage_form": "Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Ferrous Sulfate",
+    "brand_name": "Feosol",
+    "drug_class": "Iron Supplement",
+    "manufacturer": "Meda Pharmaceuticals",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "constipation",
+      "fatigue",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "iron deficiency anemia"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "constipation",
+      "dark stools",
+      "nausea"
+    ],
+    "mechanism_of_action": "Provides elemental iron for hemoglobin and myoglobin synthesis",
+    "dosage_strength": "325mg (65mg elemental iron)",
+    "dosage_form": "Tablet, Liquid",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Fexofenadine",
+    "brand_name": "Allegra",
+    "drug_class": "Second-generation Antihistamine",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "dizziness",
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "chronic urticaria",
+      "hay fever",
+      "urticaria"
+    ],
+    "side_effects": [
+      "dizziness",
+      "headache",
+      "nausea"
+    ],
+    "mechanism_of_action": "Selective H1 receptor antagonist, non-sedating",
+    "dosage_strength": "60mg, 120mg, 180mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Filgrastim",
+    "brand_name": "Neupogen",
+    "drug_class": "Colony-Stimulating Factor",
+    "manufacturer": "Amgen",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "bone pain",
+      "chest pain",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "bone marrow suppression",
+      "febrile neutropenia",
+      "neutropenia",
+      "stem cell mobilization"
+    ],
+    "side_effects": [
+      "ards",
+      "bone pain",
+      "capillary leak syndrome",
+      "splenomegaly"
+    ],
+    "mechanism_of_action": "G-CSF receptor agonist, stimulates neutrophil production",
+    "dosage_strength": "300mcg, 480mcg",
+    "dosage_form": "Injection",
+    "route": "Subcutaneous, Iv"
+  },
+  {
+    "drug_name": "Finasteride",
+    "brand_name": "Proscar",
+    "drug_class": "5-Alpha Reductase Inhibitor",
+    "manufacturer": "Merck",
+    "symptoms": [],
+    "indications": [
+      "benign prostatic hyperplasia",
+      "bph",
+      "enlarged prostate"
+    ],
+    "side_effects": [
+      "decreased libido",
+      "depression",
+      "gynecomastia",
+      "sexual dysfunction"
+    ],
+    "mechanism_of_action": "Inhibits 5-alpha reductase, reduces DHT production",
+    "dosage_strength": "1mg, 5mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Fluconazole",
+    "brand_name": "Diflucan",
+    "drug_class": "Azole Antifungal",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "cryptococcal meningitis",
+      "fungal infections",
+      "tinea infections",
+      "vaginal thrush"
+    ],
+    "side_effects": [
+      "drug interactions",
+      "headache",
+      "hepatotoxicity",
+      "nausea",
+      "qt prolongation"
+    ],
+    "mechanism_of_action": "Inhibits fungal CYP51 (lanosterol 14-alpha-demethylase), reduces ergosterol",
+    "dosage_strength": "50mg, 100mg, 150mg, 200mg",
+    "dosage_form": "Tablet, Capsule, Injection, Suspension",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Fluoxetine",
+    "brand_name": "Prozac",
+    "drug_class": "SSRI",
+    "manufacturer": "Eli Lilly",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "bulimia",
+      "bulimia nervosa",
+      "depression",
+      "insomnia disorder",
+      "ocd"
+    ],
+    "side_effects": [
+      "insomnia",
+      "nausea",
+      "serotonin syndrome",
+      "sexual dysfunction",
+      "weight loss"
+    ],
+    "mechanism_of_action": "Selective serotonin reuptake inhibitor",
+    "dosage_strength": "10mg, 20mg, 40mg, 60mg",
+    "dosage_form": "Capsule, Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Fluticasone",
+    "brand_name": "Flonase",
+    "drug_class": "Inhaled Corticosteroid",
+    "manufacturer": "GSK",
+    "symptoms": [],
+    "indications": [
+      "asthma"
+    ],
+    "side_effects": [
+      "adrenal suppression",
+      "hoarseness",
+      "nasal irritation",
+      "oral candidiasis"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist, reduces airway inflammation",
+    "dosage_strength": "50mcg, 100mcg, 250mcg, 500mcg",
+    "dosage_form": "Inhaler, Nasal Spray",
+    "route": "Inhalation, Intranasal"
+  },
+  {
+    "drug_name": "Folic Acid",
+    "brand_name": "Folacin",
+    "drug_class": "Vitamin/Supplement",
+    "manufacturer": "Various",
+    "symptoms": [
+      "fatigue",
+      "weakness"
+    ],
+    "indications": [
+      "folate deficiency",
+      "megaloblastic anemia",
+      "pale skin"
+    ],
+    "side_effects": [
+      "allergic reactions",
+      "generally well tolerated"
+    ],
+    "mechanism_of_action": "Essential cofactor for DNA synthesis and amino acid metabolism",
+    "dosage_strength": "400mcg, 800mcg, 5mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Formoterol",
+    "brand_name": "Foradil",
+    "drug_class": "Long-acting Beta-2 Agonist",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "asthma",
+      "asthma maintenance",
+      "chronic bronchospasm",
+      "chronic obstructive pulmonary disease"
+    ],
+    "side_effects": [
+      "headache",
+      "hypokalemia",
+      "tachycardia",
+      "tremor"
+    ],
+    "mechanism_of_action": "Long-acting selective beta-2 adrenergic receptor agonist",
+    "dosage_strength": "6mcg, 12mcg",
+    "dosage_form": "Inhaler, Nebulizer",
+    "route": "Inhalation"
+  },
+  {
+    "drug_name": "Furosemide",
+    "brand_name": "Lasix",
+    "drug_class": "Loop Diuretic",
+    "manufacturer": "Sanofi",
+    "symptoms": [],
+    "indications": [
+      "edema",
+      "fluid overload",
+      "heart failure",
+      "hypertension",
+      "renal failure"
+    ],
+    "side_effects": [
+      "dehydration",
+      "hyperuricemia",
+      "hypokalemia",
+      "ototoxicity"
+    ],
+    "mechanism_of_action": "Inhibits Na-K-2Cl cotransporter in loop of Henle",
+    "dosage_strength": "20mg, 40mg, 80mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Gabapentin",
+    "brand_name": "Neurontin",
+    "drug_class": "Anticonvulsant/Analgesic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "dizziness",
+      "edema",
+      "neuropathic pain",
+      "peripheral edema",
+      "weight gain"
+    ],
+    "indications": [
+      "epilepsy",
+      "fibromyalgia",
+      "postherpetic neuralgia",
+      "restless legs",
+      "seizures"
+    ],
+    "side_effects": [
+      "ataxia",
+      "dizziness",
+      "peripheral edema",
+      "somnolence",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Binds alpha-2-delta subunit of voltage-gated calcium channels",
+    "dosage_strength": "100mg, 300mg, 400mg, 600mg, 800mg",
+    "dosage_form": "Capsule, Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Glibenclamide",
+    "brand_name": "Daonil",
+    "drug_class": "Sulfonylurea",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "nausea",
+      "weight gain"
+    ],
+    "indications": [
+      "diabetes",
+      "high blood sugar",
+      "type 2 diabetes mellitus"
+    ],
+    "side_effects": [
+      "hypoglycemia",
+      "nausea",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Stimulates insulin secretion from pancreatic beta cells",
+    "dosage_strength": "2.5mg, 5mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Glimepiride",
+    "brand_name": "Amaryl",
+    "drug_class": "Sulfonylurea",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "dizziness",
+      "weight gain"
+    ],
+    "indications": [
+      "diabetes",
+      "high blood sugar",
+      "type 2 diabetes mellitus"
+    ],
+    "side_effects": [
+      "dizziness",
+      "hypoglycemia",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Stimulates insulin secretion from pancreatic beta cells",
+    "dosage_strength": "1mg, 2mg, 4mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Guaifenesin",
+    "brand_name": "Mucinex",
+    "drug_class": "Expectorant",
+    "manufacturer": "Reckitt",
+    "symptoms": [
+      "dizziness",
+      "headache",
+      "muscle pain",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [],
+    "side_effects": [
+      "dizziness",
+      "headache",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Increases respiratory tract secretions, reduces mucus viscosity",
+    "dosage_strength": "200mg, 400mg, 600mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Syrup",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Heparin",
+    "brand_name": "Heparin Sodium",
+    "drug_class": "Anticoagulant",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "bleeding"
+    ],
+    "indications": [
+      "acute coronary syndrome",
+      "blood clots",
+      "deep vein thrombosis"
+    ],
+    "side_effects": [
+      "bleeding",
+      "hit",
+      "osteoporosis"
+    ],
+    "mechanism_of_action": "Activates antithrombin III, inhibits thrombin and Factor Xa",
+    "dosage_strength": "1000 units/mL, 5000 units/mL, 10000 units/mL",
+    "dosage_form": "Injection",
+    "route": "Iv, Sc"
+  },
+  {
+    "drug_name": "Hydrochlorothiazide",
+    "brand_name": "Microzide",
+    "drug_class": "Thiazide Diuretic",
+    "manufacturer": "Novartis",
+    "symptoms": [],
+    "indications": [
+      "edema",
+      "hypertension"
+    ],
+    "side_effects": [
+      "hyperglycemia",
+      "hyperuricemia",
+      "hypokalemia",
+      "hyponatremia"
+    ],
+    "mechanism_of_action": "Inhibits NaCl reabsorption in distal tubule",
+    "dosage_strength": "12.5mg, 25mg, 50mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Hydrocortisone",
+    "brand_name": "Cortef",
+    "drug_class": "Corticosteroid",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "inflammation"
+    ],
+    "indications": [
+      "adrenal insufficiency",
+      "skin conditions"
+    ],
+    "side_effects": [
+      "fluid retention",
+      "hyperglycemia",
+      "skin thinning"
+    ],
+    "mechanism_of_action": "Glucocorticoid and mineralocorticoid receptor agonist",
+    "dosage_strength": "5mg, 10mg, 20mg, 1% cream",
+    "dosage_form": "Tablet, Cream, Injection",
+    "route": "Oral, Topical, Iv"
+  },
+  {
+    "drug_name": "Hydroxychloroquine",
+    "brand_name": "Plaquenil",
+    "drug_class": "DMARD/Antimalarial",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "fever",
+      "joint pain",
+      "rash"
+    ],
+    "indications": [
+      "arthritis",
+      "lupus",
+      "malaria",
+      "skin rash"
+    ],
+    "side_effects": [
+      "gi upset",
+      "qt prolongation",
+      "rash",
+      "retinopathy"
+    ],
+    "mechanism_of_action": "Inhibits lysosomal function, reduces antigen presentation and cytokine production",
+    "dosage_strength": "200mg, 400mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Hydroxyurea",
+    "brand_name": "Droxia",
+    "drug_class": "Antineoplastic / Antisickling Agent",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "chronic myeloid leukemia",
+      "polycythemia vera",
+      "sickle cell disease"
+    ],
+    "side_effects": [
+      "myelosuppression",
+      "nausea",
+      "skin ulcers",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Inhibits ribonucleotide reductase; increases fetal hemoglobin production",
+    "dosage_strength": "200mg, 300mg, 400mg, 500mg",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Hyoscine Butylbromide",
+    "brand_name": "Buscopan",
+    "drug_class": "Anticholinergic/Antispasmodic",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [
+      "blurred vision"
+    ],
+    "indications": [
+      "abdominal cramps",
+      "ibs",
+      "renal colic"
+    ],
+    "side_effects": [
+      "blurred vision",
+      "dry mouth",
+      "tachycardia",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "Muscarinic receptor antagonist, reduces smooth muscle spasm",
+    "dosage_strength": "10mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Ibuprofen",
+    "brand_name": "Advil",
+    "drug_class": "NSAID",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "fever",
+      "headache",
+      "inflammation",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "arthritis"
+    ],
+    "side_effects": [
+      "gi upset",
+      "hypertension",
+      "renal impairment",
+      "ulcers"
+    ],
+    "mechanism_of_action": "Non-selective COX-1 and COX-2 inhibitor",
+    "dosage_strength": "200mg, 400mg, 600mg, 800mg",
+    "dosage_form": "Tablet, Capsule, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Imatinib",
+    "brand_name": "Gleevec",
+    "drug_class": "Tyrosine Kinase Inhibitor",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "edema",
+      "nausea"
+    ],
+    "indications": [
+      "acute lymphoblastic leukemia",
+      "chronic myeloid leukemia",
+      "cml",
+      "gist",
+      "leukemia"
+    ],
+    "side_effects": [
+      "edema",
+      "hepatotoxicity",
+      "muscle cramps",
+      "myelosuppression",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits BCR-ABL, c-KIT, and PDGFR tyrosine kinases",
+    "dosage_strength": "100mg, 400mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Indomethacin",
+    "brand_name": "Indocin",
+    "drug_class": "NSAID",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "bleeding",
+      "dizziness",
+      "headache",
+      "inflammation",
+      "muscle pain"
+    ],
+    "indications": [
+      "arthritis",
+      "gout",
+      "patent ductus arteriosus"
+    ],
+    "side_effects": [
+      "dizziness",
+      "gi bleeding",
+      "headache",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Non-selective COX inhibitor",
+    "dosage_strength": "25mg, 50mg, 75mg",
+    "dosage_form": "Capsule, Suppository, Injection",
+    "route": "Oral, Rectal, Iv"
+  },
+  {
+    "drug_name": "Insulin Glargine",
+    "brand_name": "Lantus",
+    "drug_class": "Long-acting Insulin",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "weight gain"
+    ],
+    "indications": [
+      "high blood sugar"
+    ],
+    "side_effects": [
+      "hypoglycemia",
+      "injection site reactions",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Insulin receptor agonist, promotes glucose uptake",
+    "dosage_strength": "100 units/mL, 300 units/mL",
+    "dosage_form": "Injection (Pen, Vial)",
+    "route": "Subcutaneous"
+  },
+  {
+    "drug_name": "Insulin Regular",
+    "brand_name": "Humulin R",
+    "drug_class": "Short-acting Insulin",
+    "manufacturer": "Eli Lilly",
+    "symptoms": [
+      "weight gain"
+    ],
+    "indications": [
+      "diabetic ketoacidosis",
+      "dka",
+      "high blood sugar"
+    ],
+    "side_effects": [
+      "hypoglycemia",
+      "hypokalemia",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Insulin receptor agonist, promotes glucose uptake and utilization",
+    "dosage_strength": "100 units/mL",
+    "dosage_form": "Injection (Vial, Pen)",
+    "route": "Subcutaneous, Iv"
+  },
+  {
+    "drug_name": "Ipratropium",
+    "brand_name": "Atrovent",
+    "drug_class": "Short-acting Anticholinergic",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [
+      "blurred vision",
+      "constipation",
+      "dry mouth"
+    ],
+    "indications": [
+      "asthma",
+      "bronchospasm",
+      "chronic obstructive pulmonary disease"
+    ],
+    "side_effects": [
+      "blurred vision",
+      "constipation",
+      "dry mouth",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "Muscarinic receptor antagonist, bronchodilation",
+    "dosage_strength": "20mcg/dose, 0.02%",
+    "dosage_form": "Inhaler, Nebulizer Solution, Nasal Spray",
+    "route": "Inhalation, Intranasal"
+  },
+  {
+    "drug_name": "Iron Sulfate",
+    "brand_name": "Feosol",
+    "drug_class": "Iron Supplement",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "constipation",
+      "fatigue",
+      "nausea",
+      "weakness"
+    ],
+    "indications": [
+      "iron deficiency anemia"
+    ],
+    "side_effects": [
+      "constipation",
+      "dark stools",
+      "gi upset",
+      "nausea"
+    ],
+    "mechanism_of_action": "Provides elemental iron for hemoglobin synthesis",
+    "dosage_strength": "65mg, 200mg, 325mg",
+    "dosage_form": "Tablet, Capsule, Liquid",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Isosorbide Mononitrate",
+    "brand_name": "Imdur",
+    "drug_class": "Nitrate",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "chest pain",
+      "dizziness",
+      "flushing",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "angina"
+    ],
+    "side_effects": [
+      "dizziness",
+      "flushing",
+      "headache",
+      "hypotension"
+    ],
+    "mechanism_of_action": "Releases nitric oxide, causes vasodilation",
+    "dosage_strength": "10mg, 20mg, 30mg, 60mg",
+    "dosage_form": "Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Isotretinoin",
+    "brand_name": "Accutane",
+    "drug_class": "Systemic Retinoid",
+    "manufacturer": "Roche",
+    "symptoms": [],
+    "indications": [
+      "cystic acne",
+      "nodular acne",
+      "severe acne",
+      "severe recalcitrant acne"
+    ],
+    "side_effects": [
+      "cheilitis",
+      "depression",
+      "dry skin",
+      "hepatotoxicity",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Retinoic acid receptor agonist, reduces sebum production",
+    "dosage_strength": "10mg, 20mg, 40mg",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Itraconazole",
+    "brand_name": "Sporanox",
+    "drug_class": "Azole Antifungal",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "aspergillosis",
+      "fungal infections",
+      "histoplasmosis",
+      "onychomycosis"
+    ],
+    "side_effects": [
+      "drug interactions",
+      "heart failure",
+      "hepatotoxicity",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits fungal CYP51, reduces ergosterol synthesis",
+    "dosage_strength": "100mg",
+    "dosage_form": "Capsule, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Ivabradine",
+    "brand_name": "Corlanor",
+    "drug_class": "If Channel Blocker",
+    "manufacturer": "Servier",
+    "symptoms": [],
+    "indications": [
+      "elevated heart rate",
+      "heart failure",
+      "stable angina"
+    ],
+    "side_effects": [
+      "atrial fibrillation",
+      "bradycardia",
+      "hypertension",
+      "visual disturbances"
+    ],
+    "mechanism_of_action": "Inhibits If current in sinoatrial node, reduces heart rate",
+    "dosage_strength": "5mg, 7.5mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Ivermectin",
+    "brand_name": "Stromectol",
+    "drug_class": "Antiparasitic",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "dizziness",
+      "itching",
+      "nausea"
+    ],
+    "indications": [
+      "head lice",
+      "onchocerciasis",
+      "strongyloidiasis"
+    ],
+    "side_effects": [
+      "dizziness",
+      "mazzotti reaction",
+      "nausea",
+      "pruritus"
+    ],
+    "mechanism_of_action": "Enhances GABA-mediated neurotransmission in parasites, causing paralysis",
+    "dosage_strength": "3mg, 6mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Ketamine",
+    "brand_name": "Ketalar",
+    "drug_class": "Dissociative Anesthetic / NMDA Antagonist",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "analgesia"
+    ],
+    "side_effects": [
+      "emergence reactions",
+      "hallucinations",
+      "hypertension",
+      "tachycardia"
+    ],
+    "mechanism_of_action": "Non-competitive NMDA receptor antagonist producing dissociative anesthesia",
+    "dosage_strength": "10mg/mL, 50mg/mL, 100mg/mL",
+    "dosage_form": "Injection",
+    "route": "Iv, Im"
+  },
+  {
+    "drug_name": "Ketoconazole",
+    "brand_name": "Nizoral",
+    "drug_class": "Azole Antifungal",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "fungal skin infections",
+      "tinea infections"
+    ],
+    "side_effects": [
+      "adrenal suppression",
+      "drug interactions",
+      "hepatotoxicity",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits fungal CYP51, reduces ergosterol synthesis",
+    "dosage_strength": "200mg, 2%",
+    "dosage_form": "Tablet, Cream, Shampoo",
+    "route": "Oral, Topical"
+  },
+  {
+    "drug_name": "Ketorolac",
+    "brand_name": "Toradol",
+    "drug_class": "NSAID",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "bleeding",
+      "chest pain",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [],
+    "side_effects": [
+      "gi bleeding",
+      "hypertension",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Non-selective COX inhibitor",
+    "dosage_strength": "10mg, 15mg, 30mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Im, Iv"
+  },
+  {
+    "drug_name": "Lactated Ringer's Solution",
+    "brand_name": "Hartmann's Solution",
+    "drug_class": "Balanced Crystalloid / IV Fluid",
+    "manufacturer": "Baxter International",
+    "symptoms": [],
+    "indications": [
+      "burns",
+      "dehydration"
+    ],
+    "side_effects": [
+      "fluid overload",
+      "hyponatremia",
+      "metabolic alkalosis"
+    ],
+    "mechanism_of_action": "Balanced electrolyte solution mimicking plasma composition restoring intravascular volume",
+    "dosage_strength": "Na 130 mEq/L, K 4 mEq/L, Ca 3 mEq/L, Lactate 28 mEq/L",
+    "dosage_form": "Iv Solution",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Lactulose",
+    "brand_name": "Duphalac",
+    "drug_class": "Osmotic Laxative",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "bloating",
+      "confusion",
+      "constipation",
+      "diarrhea"
+    ],
+    "indications": [
+      "altered mental status",
+      "hepatic encephalopathy"
+    ],
+    "side_effects": [
+      "abdominal cramps",
+      "bloating",
+      "diarrhea",
+      "flatulence"
+    ],
+    "mechanism_of_action": "Osmotic laxative, acidifies colon, traps ammonia",
+    "dosage_strength": "3.35g/5mL",
+    "dosage_form": "Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Lamivudine",
+    "brand_name": "Epivir",
+    "drug_class": "Antiviral (NRTI)",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "chronic hepatitis b",
+      "hepatitis b",
+      "hiv infection"
+    ],
+    "side_effects": [
+      "headache",
+      "hepatomegaly",
+      "lactic acidosis",
+      "nausea"
+    ],
+    "mechanism_of_action": "Nucleoside reverse transcriptase inhibitor",
+    "dosage_strength": "100mg, 150mg, 300mg",
+    "dosage_form": "Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Lamotrigine",
+    "brand_name": "Lamictal",
+    "drug_class": "Anticonvulsant",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "rash"
+    ],
+    "indications": [
+      "epilepsy",
+      "seizures"
+    ],
+    "side_effects": [
+      "diplopia",
+      "dizziness",
+      "headache",
+      "rash",
+      "stevens-johnson syndrome"
+    ],
+    "mechanism_of_action": "Blocks voltage-gated sodium channels, reduces glutamate release",
+    "dosage_strength": "25mg, 50mg, 100mg, 200mg",
+    "dosage_form": "Tablet, Chewable Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Lanthanum Carbonate",
+    "brand_name": "Fosrenol",
+    "drug_class": "Phosphate Binder",
+    "manufacturer": "Shire",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "constipation",
+      "joint pain",
+      "muscle pain",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "end-stage renal disease",
+      "hyperphosphatemia",
+      "hyperphosphatemia in patients with esrd"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "constipation",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Binds dietary phosphate in GI tract to form insoluble lanthanum phosphate",
+    "dosage_strength": "500mg, 750mg, 1000mg",
+    "dosage_form": "Chewable Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Latanoprost",
+    "brand_name": "Xalatan",
+    "drug_class": "Prostaglandin Analogue (Ophthalmic)",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "elevated intraocular pressure",
+      "glaucoma",
+      "ocular hypertension",
+      "open-angle glaucoma"
+    ],
+    "side_effects": [
+      "conjunctival hyperemia",
+      "eyelash growth",
+      "iris pigmentation"
+    ],
+    "mechanism_of_action": "FP prostaglandin receptor agonist, increases uveoscleral outflow",
+    "dosage_strength": "0.005%",
+    "dosage_form": "Eye Drops",
+    "route": "Ophthalmic"
+  },
+  {
+    "drug_name": "Ledipasvir/Sofosbuvir",
+    "brand_name": "Harvoni",
+    "drug_class": "NS5A/NS5B Inhibitor Combination (Antiviral)",
+    "manufacturer": "Gilead Sciences",
+    "symptoms": [
+      "diarrhea",
+      "fatigue",
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "chronic hcv genotype 1",
+      "cirrhosis",
+      "hepatitis c",
+      "liver fibrosis"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "fatigue",
+      "headache",
+      "nausea"
+    ],
+    "mechanism_of_action": "Ledipasvir inhibits NS5A; sofosbuvir inhibits NS5B polymerase",
+    "dosage_strength": "90mg/400mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Letrozole",
+    "brand_name": "Femara",
+    "drug_class": "Aromatase Inhibitor",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "fatigue",
+      "joint pain",
+      "nausea"
+    ],
+    "indications": [
+      "breast cancer"
+    ],
+    "side_effects": [
+      "arthralgia",
+      "fatigue",
+      "hot flashes",
+      "nausea",
+      "osteoporosis"
+    ],
+    "mechanism_of_action": "Inhibits aromatase enzyme, reduces estrogen synthesis",
+    "dosage_strength": "2.5mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Leuprolide",
+    "brand_name": "Lupron",
+    "drug_class": "GnRH Agonist",
+    "manufacturer": "AbbVie",
+    "symptoms": [],
+    "indications": [
+      "endometriosis",
+      "precocious puberty",
+      "prostate cancer",
+      "uterine fibroids"
+    ],
+    "side_effects": [
+      "bone density loss",
+      "hot flashes",
+      "injection site reactions",
+      "mood changes"
+    ],
+    "mechanism_of_action": "GnRH receptor agonist, causes downregulation and reduces sex hormones",
+    "dosage_strength": "3.75mg, 7.5mg, 11.25mg",
+    "dosage_form": "Injection",
+    "route": "Im, Sc"
+  },
+  {
+    "drug_name": "Levetiracetam",
+    "brand_name": "Keppra",
+    "drug_class": "Anticonvulsant",
+    "manufacturer": "UCB",
+    "symptoms": [
+      "dizziness",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "epilepsy",
+      "myoclonic seizures",
+      "partial onset seizures",
+      "seizures",
+      "tonic-clonic seizures"
+    ],
+    "side_effects": [
+      "behavioral changes",
+      "dizziness",
+      "headache",
+      "somnolence"
+    ],
+    "mechanism_of_action": "Binds SV2A synaptic vesicle protein, modulates neurotransmitter release",
+    "dosage_strength": "250mg, 500mg, 750mg, 1000mg",
+    "dosage_form": "Tablet, Oral Solution, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Levodopa-Carbidopa",
+    "brand_name": "Sinemet",
+    "drug_class": "Antiparkinsonian",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "nausea",
+      "tremor"
+    ],
+    "indications": [
+      "bradykinesia",
+      "parkinson's disease"
+    ],
+    "side_effects": [
+      "dyskinesia",
+      "hallucinations",
+      "nausea",
+      "orthostatic hypotension"
+    ],
+    "mechanism_of_action": "Levodopa converts to dopamine in CNS; carbidopa inhibits peripheral conversion",
+    "dosage_strength": "100/25mg, 250/25mg",
+    "dosage_form": "Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Levofloxacin",
+    "brand_name": "Levaquin",
+    "drug_class": "Fluoroquinolone Antibiotic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "dizziness",
+      "nausea"
+    ],
+    "indications": [
+      "pneumonia",
+      "skin infection",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "dizziness",
+      "nausea",
+      "qt prolongation",
+      "tendinopathy"
+    ],
+    "mechanism_of_action": "Inhibits bacterial DNA gyrase and topoisomerase IV",
+    "dosage_strength": "250mg, 500mg, 750mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Levothyroxine",
+    "brand_name": "Synthroid",
+    "drug_class": "Thyroid Hormone",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "fatigue",
+      "weight loss"
+    ],
+    "indications": [
+      "cold intolerance",
+      "goiter",
+      "hypothyroidism",
+      "thyroid cancer",
+      "weight gain"
+    ],
+    "side_effects": [
+      "insomnia",
+      "osteoporosis",
+      "tachycardia",
+      "weight loss"
+    ],
+    "mechanism_of_action": "Synthetic T4, converted to T3, regulates metabolism",
+    "dosage_strength": "25mcg, 50mcg, 75mcg, 100mcg, 125mcg, 150mcg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Linezolid",
+    "brand_name": "Zyvox",
+    "drug_class": "Oxazolidinone Antibiotic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "neuropathy"
+    ],
+    "indications": [
+      "hospital-acquired pneumonia",
+      "mrsa",
+      "mrsa infections",
+      "pneumonia",
+      "vre",
+      "vre infections"
+    ],
+    "side_effects": [
+      "optic neuropathy",
+      "peripheral neuropathy",
+      "serotonin syndrome",
+      "thrombocytopenia"
+    ],
+    "mechanism_of_action": "Inhibits bacterial protein synthesis by binding 50S ribosome",
+    "dosage_strength": "400mg, 600mg",
+    "dosage_form": "Tablet, Injection, Suspension",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Liothyronine",
+    "brand_name": "Cytomel",
+    "drug_class": "Thyroid Hormone (T3)",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "weight loss"
+    ],
+    "indications": [
+      "hypothyroidism",
+      "insomnia disorder",
+      "myxedema coma"
+    ],
+    "side_effects": [
+      "angina",
+      "insomnia",
+      "tachycardia",
+      "weight loss"
+    ],
+    "mechanism_of_action": "Synthetic T3, directly activates thyroid hormone receptors",
+    "dosage_strength": "5mcg, 25mcg, 50mcg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Liraglutide",
+    "brand_name": "Victoza",
+    "drug_class": "GLP-1 Receptor Agonist",
+    "manufacturer": "Novo Nordisk",
+    "symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "diabetes",
+      "high blood sugar",
+      "obesity"
+    ],
+    "side_effects": [
+      "nausea",
+      "pancreatitis",
+      "thyroid tumors",
+      "vomiting"
+    ],
+    "mechanism_of_action": "GLP-1 receptor agonist, stimulates insulin secretion",
+    "dosage_strength": "0.6mg, 1.2mg, 1.8mg",
+    "dosage_form": "Injection (Pen)",
+    "route": "Subcutaneous"
+  },
+  {
+    "drug_name": "Lisinopril",
+    "brand_name": "Zestril",
+    "drug_class": "ACE Inhibitor",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "cough",
+      "dizziness",
+      "edema"
+    ],
+    "indications": [
+      "diabetic nephropathy",
+      "heart failure",
+      "hypertension",
+      "myocardial infarction"
+    ],
+    "side_effects": [
+      "angioedema",
+      "dizziness",
+      "dry cough",
+      "hyperkalemia"
+    ],
+    "mechanism_of_action": "Inhibits ACE enzyme, reduces angiotensin II",
+    "dosage_strength": "2.5mg, 5mg, 10mg, 20mg, 40mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Lithium",
+    "brand_name": "Eskalith",
+    "drug_class": "Mood Stabilizer",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "tremor"
+    ],
+    "indications": [
+      "depression",
+      "depression augmentation"
+    ],
+    "side_effects": [
+      "hypothyroidism",
+      "polyuria",
+      "renal impairment",
+      "toxicity",
+      "tremor"
+    ],
+    "mechanism_of_action": "Modulates neurotransmitter systems, inhibits inositol monophosphatase",
+    "dosage_strength": "150mg, 300mg, 450mg, 600mg",
+    "dosage_form": "Tablet, Capsule, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Loperamide",
+    "brand_name": "Imodium",
+    "drug_class": "Antidiarrheal",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "constipation",
+      "diarrhea",
+      "dizziness",
+      "nausea"
+    ],
+    "indications": [
+      "loose stools",
+      "traveler's diarrhea"
+    ],
+    "side_effects": [
+      "abdominal cramps",
+      "constipation",
+      "dizziness",
+      "nausea"
+    ],
+    "mechanism_of_action": "Peripheral mu-opioid receptor agonist, reduces GI motility",
+    "dosage_strength": "2mg",
+    "dosage_form": "Tablet, Capsule, Liquid",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Loratadine",
+    "brand_name": "Claritin",
+    "drug_class": "Second-generation Antihistamine",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "dry mouth",
+      "fatigue",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "hay fever",
+      "urticaria"
+    ],
+    "side_effects": [
+      "dry mouth",
+      "fatigue",
+      "headache"
+    ],
+    "mechanism_of_action": "Selective H1 receptor antagonist, non-sedating",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet, Syrup",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Losartan",
+    "brand_name": "Cozaar",
+    "drug_class": "ARB",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "dizziness"
+    ],
+    "indications": [
+      "diabetic nephropathy",
+      "heart failure",
+      "hypertension"
+    ],
+    "side_effects": [
+      "dizziness",
+      "hyperkalemia",
+      "hypotension",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Angiotensin II receptor blocker (AT1)",
+    "dosage_strength": "25mg, 50mg, 100mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Magnesium Oxide",
+    "brand_name": "Mag-Ox",
+    "drug_class": "Mineral Supplement/Antacid",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "constipation",
+      "diarrhea",
+      "nausea"
+    ],
+    "indications": [
+      "magnesium deficiency",
+      "muscle cramps"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "hypermagnesemia",
+      "nausea"
+    ],
+    "mechanism_of_action": "Provides elemental magnesium, osmotic laxative, antacid",
+    "dosage_strength": "400mg, 500mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Magnesium Sulfate",
+    "brand_name": "Epsom Salt",
+    "drug_class": "Electrolyte / Anticonvulsant",
+    "manufacturer": "American Regent",
+    "symptoms": [
+      "flushing"
+    ],
+    "indications": [
+      "eclampsia",
+      "hypomagnesemia",
+      "pre-eclampsia"
+    ],
+    "side_effects": [
+      "flushing",
+      "hypotension",
+      "loss of deep tendon reflexes",
+      "respiratory depression"
+    ],
+    "mechanism_of_action": "Blocks NMDA receptors and calcium channels; replenishes magnesium for enzymatic functions",
+    "dosage_strength": "500mg/mL (50%), 100mg/mL (10%)",
+    "dosage_form": "Injection",
+    "route": "Iv, Im"
+  },
+  {
+    "drug_name": "Mebendazole",
+    "brand_name": "Vermox",
+    "drug_class": "Anthelmintic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "diarrhea",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [],
+    "side_effects": [
+      "abdominal pain",
+      "diarrhea",
+      "hepatotoxicity",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits tubulin polymerization, disrupts parasite glucose uptake",
+    "dosage_strength": "100mg, 500mg",
+    "dosage_form": "Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Medroxyprogesterone",
+    "brand_name": "Depo-Provera",
+    "drug_class": "Progestogen",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "bleeding",
+      "weight gain"
+    ],
+    "indications": [
+      "contraception",
+      "endometriosis"
+    ],
+    "side_effects": [
+      "bone density loss",
+      "irregular bleeding",
+      "mood changes",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Progestogen receptor agonist, inhibits ovulation",
+    "dosage_strength": "2.5mg, 5mg, 10mg, 150mg/mL",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Im"
+  },
+  {
+    "drug_name": "Mefenamic Acid",
+    "brand_name": "Ponstan",
+    "drug_class": "NSAID",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "fever",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [],
+    "side_effects": [
+      "diarrhea",
+      "gi upset",
+      "hemolytic anemia"
+    ],
+    "mechanism_of_action": "COX inhibitor, prostaglandin antagonist",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Megestrol",
+    "brand_name": "Megace",
+    "drug_class": "Progestogen",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "cachexia",
+      "weight gain"
+    ],
+    "indications": [
+      "breast cancer",
+      "endometrial cancer"
+    ],
+    "side_effects": [
+      "adrenal suppression",
+      "dvt",
+      "hyperglycemia",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Progestogen receptor agonist, stimulates appetite",
+    "dosage_strength": "20mg, 40mg, 160mg",
+    "dosage_form": "Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Memantine",
+    "brand_name": "Namenda",
+    "drug_class": "NMDA Receptor Antagonist",
+    "manufacturer": "Forest Laboratories",
+    "symptoms": [
+      "confusion",
+      "constipation",
+      "dizziness",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "alzheimer's disease",
+      "moderate to severe alzheimer disease",
+      "moderate to severe dementia"
+    ],
+    "side_effects": [
+      "confusion",
+      "constipation",
+      "dizziness",
+      "headache"
+    ],
+    "mechanism_of_action": "NMDA receptor antagonist, reduces glutamate excitotoxicity",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Meropenem",
+    "brand_name": "Merrem",
+    "drug_class": "Carbapenem Antibiotic",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "rash",
+      "seizure"
+    ],
+    "indications": [
+      "febrile neutropenia",
+      "meningitis",
+      "sepsis",
+      "severe bacterial infections",
+      "severe infections"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "nausea",
+      "rash",
+      "seizures"
+    ],
+    "mechanism_of_action": "Inhibits bacterial cell wall synthesis by binding PBPs",
+    "dosage_strength": "500mg, 1g",
+    "dosage_form": "Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Mesalazine",
+    "brand_name": "Asacol",
+    "drug_class": "Aminosalicylate",
+    "manufacturer": "Warner Chilcott",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "headache",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "crohn's disease",
+      "ulcerative colitis"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "headache",
+      "nausea",
+      "nephrotoxicity"
+    ],
+    "mechanism_of_action": "Inhibits prostaglandin synthesis in colonic mucosa",
+    "dosage_strength": "400mg, 800mg, 1.2g",
+    "dosage_form": "Tablet, Suppository, Enema",
+    "route": "Oral, Rectal"
+  },
+  {
+    "drug_name": "Metformin",
+    "brand_name": "Glucophage",
+    "drug_class": "Biguanide",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "diarrhea",
+      "nausea"
+    ],
+    "indications": [
+      "high blood sugar",
+      "type 2 diabetes mellitus"
+    ],
+    "side_effects": [
+      "b12 deficiency",
+      "diarrhea",
+      "lactic acidosis",
+      "nausea"
+    ],
+    "mechanism_of_action": "Decreases hepatic glucose production, improves insulin sensitivity",
+    "dosage_strength": "500mg, 850mg, 1000mg",
+    "dosage_form": "Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Methotrexate",
+    "brand_name": "Rheumatrex",
+    "drug_class": "DMARD/Antimetabolite",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "arthritis",
+      "cancer",
+      "ectopic pregnancy"
+    ],
+    "side_effects": [
+      "hepatotoxicity",
+      "mucositis",
+      "myelosuppression",
+      "pulmonary toxicity",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Inhibits dihydrofolate reductase, reduces folate-dependent synthesis",
+    "dosage_strength": "2.5mg, 5mg, 7.5mg, 10mg, 15mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Im, Sc, Iv"
+  },
+  {
+    "drug_name": "Methylphenidate",
+    "brand_name": "Ritalin",
+    "drug_class": "CNS Stimulant",
+    "manufacturer": "Novartis",
+    "symptoms": [],
+    "indications": [
+      "attention deficit hyperactivity disorder",
+      "inattention",
+      "insomnia disorder",
+      "narcolepsy"
+    ],
+    "side_effects": [
+      "decreased appetite",
+      "growth suppression",
+      "insomnia",
+      "tachycardia"
+    ],
+    "mechanism_of_action": "Blocks dopamine and norepinephrine reuptake transporters",
+    "dosage_strength": "5mg, 10mg, 20mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Methylprednisolone",
+    "brand_name": "Medrol",
+    "drug_class": "Corticosteroid",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "allergic reactions",
+      "ms exacerbations",
+      "severe inflammation",
+      "transplant rejection"
+    ],
+    "side_effects": [
+      "fluid retention",
+      "hyperglycemia",
+      "immunosuppression",
+      "mood changes"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist",
+    "dosage_strength": "4mg, 8mg, 16mg, 32mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Metoclopramide",
+    "brand_name": "Reglan",
+    "drug_class": "Prokinetic/Antiemetic",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "drowsiness",
+      "nausea",
+      "restlessness",
+      "vomiting"
+    ],
+    "indications": [
+      "gastroparesis",
+      "gerd"
+    ],
+    "side_effects": [
+      "drowsiness",
+      "eps",
+      "restlessness",
+      "tardive dyskinesia"
+    ],
+    "mechanism_of_action": "Dopamine D2 receptor antagonist, enhances GI motility",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet, Injection, Syrup",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Metoprolol",
+    "brand_name": "Lopressor",
+    "drug_class": "Beta-1 Blocker",
+    "manufacturer": "Novartis",
+    "symptoms": [],
+    "indications": [
+      "angina",
+      "arrhythmia",
+      "heart failure",
+      "hypertension"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "bronchospasm",
+      "cold extremities",
+      "fatigue"
+    ],
+    "mechanism_of_action": "Selective beta-1 adrenergic receptor blocker",
+    "dosage_strength": "25mg, 50mg, 100mg, 200mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Metronidazole",
+    "brand_name": "Flagyl",
+    "drug_class": "Nitroimidazole Antibiotic",
+    "manufacturer": "Sanofi",
+    "symptoms": [
+      "nausea",
+      "neuropathy"
+    ],
+    "indications": [
+      "anaerobic infections",
+      "bacterial vaginosis",
+      "c. diff",
+      "trichomoniasis"
+    ],
+    "side_effects": [
+      "disulfiram-like reaction with alcohol",
+      "metallic taste",
+      "nausea",
+      "peripheral neuropathy"
+    ],
+    "mechanism_of_action": "Forms toxic free radicals that damage bacterial DNA",
+    "dosage_strength": "200mg, 400mg, 500mg",
+    "dosage_form": "Tablet, Injection, Gel, Cream",
+    "route": "Oral, Iv, Topical, Vaginal"
+  },
+  {
+    "drug_name": "Metronidazole (Antiparasitic)",
+    "brand_name": "Flagyl Antiparasitic",
+    "drug_class": "Antiprotozoal",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "nausea",
+      "neuropathy"
+    ],
+    "indications": [
+      "amoebiasis",
+      "bacterial vaginosis",
+      "giardiasis",
+      "trichomoniasis"
+    ],
+    "side_effects": [
+      "disulfiram-like reaction",
+      "metallic taste",
+      "nausea",
+      "peripheral neuropathy"
+    ],
+    "mechanism_of_action": "Forms toxic free radicals that damage protozoal DNA",
+    "dosage_strength": "200mg, 400mg, 500mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Miconazole",
+    "brand_name": "Monistat",
+    "drug_class": "Azole Antifungal",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "itching",
+      "rash"
+    ],
+    "indications": [
+      "athlete's foot",
+      "tinea infections"
+    ],
+    "side_effects": [
+      "irritation",
+      "itching",
+      "local burning",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits fungal CYP51, disrupts cell membrane",
+    "dosage_strength": "2%, 4%, 100mg, 200mg",
+    "dosage_form": "Cream, Vaginal Suppository, Oral Gel",
+    "route": "Topical, Vaginal, Oral"
+  },
+  {
+    "drug_name": "Midazolam",
+    "brand_name": "Versed",
+    "drug_class": "Benzodiazepine / Sedative",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "agitation"
+    ],
+    "indications": [
+      "seizures"
+    ],
+    "side_effects": [
+      "amnesia",
+      "hypotension",
+      "paradoxical agitation",
+      "respiratory depression"
+    ],
+    "mechanism_of_action": "Enhances GABA-A receptor activity producing anxiolysis, sedation, and amnesia",
+    "dosage_strength": "1mg/mL, 5mg/mL",
+    "dosage_form": "Injection, Oral Syrup, Nasal Spray",
+    "route": "Iv, Im, Oral, Intranasal"
+  },
+  {
+    "drug_name": "Misoprostol",
+    "brand_name": "Cytotec",
+    "drug_class": "Prostaglandin E1 Analogue",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "fever"
+    ],
+    "indications": [
+      "peptic ulcer"
+    ],
+    "side_effects": [
+      "abdominal cramps",
+      "diarrhea",
+      "fever",
+      "uterine hyperstimulation"
+    ],
+    "mechanism_of_action": "Prostaglandin E1 receptor agonist, stimulates uterine contractions and reduces gastric acid",
+    "dosage_strength": "100mcg, 200mcg",
+    "dosage_form": "Tablet",
+    "route": "Oral, Sublingual, Vaginal"
+  },
+  {
+    "drug_name": "Montelukast",
+    "brand_name": "Singulair",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "rash"
+    ],
+    "indications": [
+      "asthma"
+    ],
+    "side_effects": [
+      "gi upset",
+      "headache",
+      "neuropsychiatric effects",
+      "rash"
+    ],
+    "mechanism_of_action": "Blocks cysteinyl leukotriene receptors, reduces inflammation",
+    "dosage_strength": "4mg, 5mg, 10mg",
+    "dosage_form": "Tablet, Chewable Tablet, Granules",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Morphine",
+    "brand_name": "MS Contin",
+    "drug_class": "Opioid Analgesic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "constipation",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "palliative care"
+    ],
+    "side_effects": [
+      "constipation",
+      "dependence",
+      "respiratory depression",
+      "sedation"
+    ],
+    "mechanism_of_action": "Mu-opioid receptor agonist",
+    "dosage_strength": "10mg, 15mg, 30mg, 60mg",
+    "dosage_form": "Tablet, Injection, Oral Solution",
+    "route": "Oral, Iv, Im, Sc"
+  },
+  {
+    "drug_name": "Moxifloxacin",
+    "brand_name": "Avelox",
+    "drug_class": "Fluoroquinolone Antibiotic",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "dizziness",
+      "nausea"
+    ],
+    "indications": [
+      "pneumonia",
+      "skin infection"
+    ],
+    "side_effects": [
+      "dizziness",
+      "nausea",
+      "qt prolongation",
+      "tendinopathy"
+    ],
+    "mechanism_of_action": "Inhibits bacterial DNA gyrase and topoisomerase IV",
+    "dosage_strength": "400mg",
+    "dosage_form": "Tablet, Injection, Eye Drops",
+    "route": "Oral, Iv, Ophthalmic"
+  },
+  {
+    "drug_name": "Mupirocin",
+    "brand_name": "Bactroban",
+    "drug_class": "Topical Antibiotic",
+    "manufacturer": "GSK",
+    "symptoms": [],
+    "indications": [
+      "impetigo",
+      "mrsa decolonization",
+      "mrsa nasal decolonization",
+      "skin infection"
+    ],
+    "side_effects": [
+      "burning",
+      "skin irritation",
+      "stinging"
+    ],
+    "mechanism_of_action": "Inhibits bacterial isoleucyl-tRNA synthetase",
+    "dosage_strength": "2%",
+    "dosage_form": "Ointment, Cream, Nasal Ointment",
+    "route": "Topical, Intranasal"
+  },
+  {
+    "drug_name": "Mycophenolate Mofetil",
+    "brand_name": "CellCept",
+    "drug_class": "Antimetabolite / Immunosuppressant",
+    "manufacturer": "Genentech (Roche)",
+    "symptoms": [],
+    "indications": [
+      "autoimmune conditions",
+      "lupus"
+    ],
+    "side_effects": [
+      "gi upset",
+      "infections",
+      "leukopenia",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Inhibits inosine monophosphate dehydrogenase blocking purine synthesis in lymphocytes",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Capsule, Tablet, Oral Suspension, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Naloxone",
+    "brand_name": "Narcan",
+    "drug_class": "Opioid Antagonist",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "opioid overdose",
+      "opioid overdose reversal"
+    ],
+    "side_effects": [
+      "hypertension",
+      "nausea",
+      "opioid withdrawal",
+      "tachycardia"
+    ],
+    "mechanism_of_action": "Competitive mu-opioid receptor antagonist",
+    "dosage_strength": "0.4mg/mL, 2mg/2mL, 4mg/0.1mL",
+    "dosage_form": "Injection, Nasal Spray",
+    "route": "Iv, Im, Sc, Intranasal"
+  },
+  {
+    "drug_name": "Naproxen",
+    "brand_name": "Aleve",
+    "drug_class": "NSAID",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "bleeding",
+      "chest pain",
+      "dizziness",
+      "edema",
+      "fever",
+      "headache",
+      "inflammation",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "arthritis",
+      "gout"
+    ],
+    "side_effects": [
+      "dizziness",
+      "edema",
+      "gi bleeding",
+      "headache"
+    ],
+    "mechanism_of_action": "Non-selective COX inhibitor",
+    "dosage_strength": "220mg, 250mg, 375mg, 500mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Neomycin-Polymyxin-HC Ear Drops",
+    "brand_name": "Cortisporin",
+    "drug_class": "Antibiotic + Corticosteroid (Otic)",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "bacterial ear infections",
+      "ear inflammation",
+      "otitis"
+    ],
+    "side_effects": [
+      "local irritation",
+      "ototoxicity",
+      "sensitization"
+    ],
+    "mechanism_of_action": "Neomycin inhibits protein synthesis; polymyxin disrupts cell membrane; HC reduces inflammation",
+    "dosage_strength": "3.5mg/10000U/10mg per mL",
+    "dosage_form": "Ear Drops",
+    "route": "Otic"
+  },
+  {
+    "drug_name": "Nifedipine",
+    "brand_name": "Procardia",
+    "drug_class": "Calcium Channel Blocker",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "flushing",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "angina",
+      "hypertension",
+      "raynaud phenomenon"
+    ],
+    "side_effects": [
+      "flushing",
+      "headache",
+      "peripheral edema",
+      "reflex tachycardia"
+    ],
+    "mechanism_of_action": "Blocks L-type calcium channels in vascular smooth muscle",
+    "dosage_strength": "10mg, 20mg, 30mg, 60mg",
+    "dosage_form": "Capsule, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Nitrofurantoin",
+    "brand_name": "Macrobid",
+    "drug_class": "Nitrofuran Antibiotic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "nausea",
+      "neuropathy"
+    ],
+    "indications": [
+      "bladder infection",
+      "uncomplicated uti",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "hepatotoxicity",
+      "nausea",
+      "peripheral neuropathy",
+      "pulmonary toxicity"
+    ],
+    "mechanism_of_action": "Damages bacterial DNA and inhibits multiple enzyme systems",
+    "dosage_strength": "50mg, 100mg",
+    "dosage_form": "Capsule, Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Nitroglycerin",
+    "brand_name": "Nitrostat",
+    "drug_class": "Nitrate",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "chest pain",
+      "dizziness",
+      "flushing",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "acute angina",
+      "heart failure",
+      "hypertensive emergency"
+    ],
+    "side_effects": [
+      "dizziness",
+      "flushing",
+      "headache",
+      "hypotension"
+    ],
+    "mechanism_of_action": "Releases nitric oxide, causes vasodilation of coronary arteries",
+    "dosage_strength": "0.3mg, 0.4mg, 0.6mg",
+    "dosage_form": "Sublingual Tablet, Spray, Patch, Injection",
+    "route": "Sublingual, Transdermal, Iv"
+  },
+  {
+    "drug_name": "Norethisterone",
+    "brand_name": "Primolut N",
+    "drug_class": "Progestogen",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "nausea",
+      "weight gain"
+    ],
+    "indications": [
+      "contraception",
+      "endometriosis",
+      "hrt"
+    ],
+    "side_effects": [
+      "breast tenderness",
+      "mood changes",
+      "nausea",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Progestogen receptor agonist, inhibits endometrial proliferation",
+    "dosage_strength": "5mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Normal Saline (0.9% NaCl)",
+    "brand_name": "0.9% Sodium Chloride Injection",
+    "drug_class": "Isotonic Crystalloid / IV Fluid",
+    "manufacturer": "Baxter International",
+    "symptoms": [],
+    "indications": [
+      "dehydration",
+      "electrolyte imbalance",
+      "shock"
+    ],
+    "side_effects": [
+      "fluid overload",
+      "hyperchloremic acidosis",
+      "hypernatremia"
+    ],
+    "mechanism_of_action": "Isotonic solution restoring extracellular fluid volume and sodium balance",
+    "dosage_strength": "0.9% (154 mEq/L Na+)",
+    "dosage_form": "Iv Solution",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Nystatin",
+    "brand_name": "Mycostatin",
+    "drug_class": "Polyene Antifungal",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "diarrhea",
+      "nausea"
+    ],
+    "indications": [],
+    "side_effects": [
+      "diarrhea",
+      "gi upset",
+      "local irritation",
+      "nausea"
+    ],
+    "mechanism_of_action": "Binds ergosterol in fungal cell membrane, causes cell lysis",
+    "dosage_strength": "100000 units/mL, 500000 units",
+    "dosage_form": "Oral Suspension, Tablet, Cream, Powder",
+    "route": "Oral, Topical, Vaginal"
+  },
+  {
+    "drug_name": "Obeticholic Acid",
+    "brand_name": "Ocaliva",
+    "drug_class": "Farnesoid X Receptor Agonist",
+    "manufacturer": "Intercept Pharmaceuticals",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "fatigue",
+      "itching",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "liver fibrosis",
+      "nash"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "fatigue",
+      "liver decompensation",
+      "pruritus"
+    ],
+    "mechanism_of_action": "Activates farnesoid X receptor reducing bile acid synthesis and liver inflammation",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Olanzapine",
+    "brand_name": "Zyprexa",
+    "drug_class": "Atypical Antipsychotic",
+    "manufacturer": "Eli Lilly",
+    "symptoms": [],
+    "indications": [
+      "acute agitation",
+      "schizophrenia"
+    ],
+    "side_effects": [
+      "metabolic syndrome",
+      "sedation",
+      "tardive dyskinesia",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Dopamine D2 and serotonin 5-HT2A receptor antagonist",
+    "dosage_strength": "2.5mg, 5mg, 10mg, 15mg, 20mg",
+    "dosage_form": "Tablet, Orally Disintegrating Tablet, Injection",
+    "route": "Oral, Im"
+  },
+  {
+    "drug_name": "Omega-3 Fatty Acids",
+    "brand_name": "Lovaza",
+    "drug_class": "Lipid-lowering Supplement",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "bleeding",
+      "nausea"
+    ],
+    "indications": [
+      "cardiovascular risk",
+      "high triglycerides",
+      "hypertriglyceridemia"
+    ],
+    "side_effects": [
+      "bleeding risk",
+      "fishy taste",
+      "gi upset",
+      "nausea"
+    ],
+    "mechanism_of_action": "Reduces hepatic triglyceride synthesis, increases lipoprotein lipase",
+    "dosage_strength": "1g, 4g",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Omeprazole",
+    "brand_name": "Prilosec",
+    "drug_class": "Proton Pump Inhibitor",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "diarrhea",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "gerd",
+      "peptic ulcer",
+      "zollinger-ellison syndrome"
+    ],
+    "side_effects": [
+      "b12 deficiency",
+      "c. diff risk",
+      "diarrhea",
+      "headache",
+      "hypomagnesemia"
+    ],
+    "mechanism_of_action": "Irreversibly inhibits H+/K+-ATPase in gastric parietal cells",
+    "dosage_strength": "10mg, 20mg, 40mg",
+    "dosage_form": "Capsule, Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Ondansetron",
+    "brand_name": "Zofran",
+    "drug_class": "5-HT3 Antagonist",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "constipation",
+      "headache",
+      "muscle pain",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "post-operative nausea"
+    ],
+    "side_effects": [
+      "constipation",
+      "headache",
+      "qt prolongation",
+      "serotonin syndrome"
+    ],
+    "mechanism_of_action": "Blocks 5-HT3 serotonin receptors in GI tract and CNS",
+    "dosage_strength": "4mg, 8mg",
+    "dosage_form": "Tablet, Orally Disintegrating Tablet, Injection",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Ondansetron (Oncology)",
+    "brand_name": "Zofran Oncology",
+    "drug_class": "5-HT3 Antagonist (Antiemetic)",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "constipation",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [],
+    "side_effects": [
+      "constipation",
+      "headache",
+      "qt prolongation",
+      "serotonin syndrome"
+    ],
+    "mechanism_of_action": "Blocks 5-HT3 serotonin receptors in GI tract and CNS",
+    "dosage_strength": "4mg, 8mg, 24mg",
+    "dosage_form": "Tablet, Injection, Odt",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Oseltamivir",
+    "brand_name": "Tamiflu",
+    "drug_class": "Antiviral (Neuraminidase Inhibitor)",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "fever",
+      "headache",
+      "muscle pain",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "flu symptoms",
+      "influenza"
+    ],
+    "side_effects": [
+      "headache",
+      "nausea",
+      "neuropsychiatric effects",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Inhibits influenza neuraminidase, prevents viral release",
+    "dosage_strength": "30mg, 45mg, 75mg",
+    "dosage_form": "Capsule, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Oxybutynin",
+    "brand_name": "Ditropan",
+    "drug_class": "Anticholinergic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "blurred vision",
+      "constipation",
+      "dry mouth"
+    ],
+    "indications": [
+      "neurogenic bladder",
+      "overactive bladder",
+      "urinary incontinence",
+      "urinary urgency"
+    ],
+    "side_effects": [
+      "blurred vision",
+      "cognitive impairment",
+      "constipation",
+      "dry mouth",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "Muscarinic receptor antagonist, reduces bladder contractions",
+    "dosage_strength": "2.5mg, 5mg, 10mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Patch, Gel",
+    "route": "Oral, Transdermal"
+  },
+  {
+    "drug_name": "Oxytocin",
+    "brand_name": "Pitocin",
+    "drug_class": "Uterotonic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "uterine atony"
+    ],
+    "side_effects": [
+      "fetal distress",
+      "hyponatremia",
+      "nausea",
+      "uterine hyperstimulation"
+    ],
+    "mechanism_of_action": "Oxytocin receptor agonist, stimulates uterine contractions",
+    "dosage_strength": "10 units/mL",
+    "dosage_form": "Injection",
+    "route": "Iv, Im"
+  },
+  {
+    "drug_name": "Pantoprazole",
+    "brand_name": "Protonix",
+    "drug_class": "Proton Pump Inhibitor",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "gerd",
+      "peptic ulcer",
+      "zollinger-ellison syndrome"
+    ],
+    "side_effects": [
+      "c. diff risk",
+      "diarrhea",
+      "headache",
+      "hypomagnesemia"
+    ],
+    "mechanism_of_action": "Irreversibly inhibits H+/K+-ATPase in gastric parietal cells",
+    "dosage_strength": "20mg, 40mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Paracetamol",
+    "brand_name": "Tylenol",
+    "drug_class": "Analgesic/Antipyretic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "fever",
+      "headache",
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "fever reduction"
+    ],
+    "side_effects": [
+      "liver damage",
+      "nausea",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits prostaglandin synthesis in CNS",
+    "dosage_strength": "325mg, 500mg, 650mg, 1000mg",
+    "dosage_form": "Tablet, Syrup, Suppository",
+    "route": "Oral, Rectal"
+  },
+  {
+    "drug_name": "Patiromer",
+    "brand_name": "Veltassa",
+    "drug_class": "Potassium Binder",
+    "manufacturer": "Vifor Pharma",
+    "symptoms": [
+      "constipation"
+    ],
+    "indications": [
+      "chronic kidney disease",
+      "heart failure",
+      "hyperkalemia",
+      "hyperkalemia in ckd patients"
+    ],
+    "side_effects": [
+      "abdominal discomfort",
+      "constipation",
+      "hypomagnesemia"
+    ],
+    "mechanism_of_action": "Exchanges calcium for potassium in the colon reducing serum potassium",
+    "dosage_strength": "8.4g, 16.8g, 25.2g per packet",
+    "dosage_form": "Powder For Oral Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Permethrin",
+    "brand_name": "Elimite",
+    "drug_class": "Antiparasitic",
+    "manufacturer": "Allergan",
+    "symptoms": [],
+    "indications": [
+      "body lice",
+      "head lice",
+      "pediculosis (lice)"
+    ],
+    "side_effects": [
+      "burning",
+      "numbness",
+      "skin irritation",
+      "stinging"
+    ],
+    "mechanism_of_action": "Disrupts sodium channel function in parasites, causing paralysis",
+    "dosage_strength": "1%, 5%",
+    "dosage_form": "Cream, Lotion",
+    "route": "Topical"
+  },
+  {
+    "drug_name": "Phenazopyridine",
+    "brand_name": "Pyridium",
+    "drug_class": "Urinary Analgesic",
+    "manufacturer": "Warner Chilcott",
+    "symptoms": [
+      "urinary pain"
+    ],
+    "indications": [
+      "urgency",
+      "uti symptoms"
+    ],
+    "side_effects": [
+      "gi upset",
+      "hemolytic anemia",
+      "methemoglobinemia",
+      "orange urine"
+    ],
+    "mechanism_of_action": "Local analgesic effect on urinary tract mucosa",
+    "dosage_strength": "95mg, 100mg, 200mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Phenytoin",
+    "brand_name": "Dilantin",
+    "drug_class": "Anticonvulsant",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "epilepsy",
+      "seizures",
+      "status epilepticus",
+      "trigeminal neuralgia"
+    ],
+    "side_effects": [
+      "ataxia",
+      "gingival hyperplasia",
+      "nystagmus",
+      "stevens-johnson syndrome",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Blocks voltage-gated sodium channels, stabilizes neuronal membranes",
+    "dosage_strength": "30mg, 100mg",
+    "dosage_form": "Capsule, Tablet, Injection, Suspension",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Pioglitazone",
+    "brand_name": "Actos",
+    "drug_class": "Thiazolidinedione",
+    "manufacturer": "Takeda",
+    "symptoms": [
+      "edema",
+      "weight gain"
+    ],
+    "indications": [
+      "high blood sugar",
+      "insulin resistance",
+      "type 2 diabetes mellitus"
+    ],
+    "side_effects": [
+      "bladder cancer risk",
+      "edema",
+      "heart failure",
+      "weight gain"
+    ],
+    "mechanism_of_action": "PPAR-gamma agonist, improves insulin sensitivity",
+    "dosage_strength": "15mg, 30mg, 45mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Piperacillin-Tazobactam",
+    "brand_name": "Zosyn",
+    "drug_class": "Penicillin + Beta-lactamase Inhibitor",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "rash"
+    ],
+    "indications": [
+      "hospital-acquired infections",
+      "hospital-acquired pneumonia",
+      "intra-abdominal infections",
+      "sepsis",
+      "severe bacterial infections"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "hepatotoxicity",
+      "hypokalemia",
+      "rash"
+    ],
+    "mechanism_of_action": "Piperacillin inhibits cell wall; tazobactam inhibits beta-lactamase",
+    "dosage_strength": "2.25g, 3.375g, 4.5g",
+    "dosage_form": "Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Piroxicam",
+    "brand_name": "Feldene",
+    "drug_class": "NSAID",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "dizziness",
+      "edema",
+      "inflammation"
+    ],
+    "indications": [
+      "arthritis"
+    ],
+    "side_effects": [
+      "dizziness",
+      "edema",
+      "gi ulcers"
+    ],
+    "mechanism_of_action": "Non-selective COX inhibitor",
+    "dosage_strength": "10mg, 20mg",
+    "dosage_form": "Capsule, Gel",
+    "route": "Oral, Topical"
+  },
+  {
+    "drug_name": "Potassium Chloride",
+    "brand_name": "K-Dur",
+    "drug_class": "Electrolyte Supplement",
+    "manufacturer": "Key Pharmaceuticals (Schering-Plough)",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "cardiac arrhythmia",
+      "diuretic use"
+    ],
+    "side_effects": [
+      "cardiac arrest",
+      "gi irritation",
+      "hyperkalemia",
+      "nausea"
+    ],
+    "mechanism_of_action": "Replenishes intracellular potassium essential for nerve conduction and muscle function",
+    "dosage_strength": "8 mEq, 10 mEq, 20 mEq",
+    "dosage_form": "Extended-Release Tablet, Iv Solution",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Potassium Iodide",
+    "brand_name": "SSKI",
+    "drug_class": "Antithyroid Agent",
+    "manufacturer": "Ricola",
+    "symptoms": [],
+    "indications": [
+      "hyperthyroidism",
+      "preoperative thyroid preparation"
+    ],
+    "side_effects": [
+      "gi upset",
+      "hypothyroidism",
+      "iodism",
+      "metallic taste"
+    ],
+    "mechanism_of_action": "Wolff-Chaikoff effect, inhibits thyroid hormone release",
+    "dosage_strength": "65mg, 130mg",
+    "dosage_form": "Tablet, Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Pramipexole",
+    "brand_name": "Mirapex",
+    "drug_class": "Dopamine Agonist",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "parkinson's disease",
+      "restless legs syndrome"
+    ],
+    "side_effects": [
+      "impulse control disorders",
+      "nausea",
+      "orthostatic hypotension",
+      "somnolence"
+    ],
+    "mechanism_of_action": "Dopamine D2/D3 receptor agonist",
+    "dosage_strength": "0.125mg, 0.25mg, 0.5mg, 1mg, 1.5mg",
+    "dosage_form": "Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Praziquantel",
+    "brand_name": "Biltricide",
+    "drug_class": "Anthelmintic",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "dizziness",
+      "headache",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "liver flukes",
+      "schistosomiasis"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "dizziness",
+      "headache",
+      "nausea"
+    ],
+    "mechanism_of_action": "Increases cell membrane permeability to calcium, causes paralysis",
+    "dosage_strength": "600mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Prednisolone",
+    "brand_name": "Prelone",
+    "drug_class": "Corticosteroid",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "inflammation",
+      "weight gain"
+    ],
+    "indications": [
+      "allergies",
+      "asthma",
+      "autoimmune disorder"
+    ],
+    "side_effects": [
+      "hyperglycemia",
+      "immunosuppression",
+      "osteoporosis",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist",
+    "dosage_strength": "5mg, 10mg, 20mg, 40mg",
+    "dosage_form": "Tablet, Syrup, Injection",
+    "route": "Oral, Iv, Im"
+  },
+  {
+    "drug_name": "Prednisolone Eye Drops",
+    "brand_name": "Pred Forte",
+    "drug_class": "Corticosteroid (Ophthalmic)",
+    "manufacturer": "Allergan",
+    "symptoms": [],
+    "indications": [
+      "eye inflammation",
+      "ocular inflammation",
+      "post-surgical inflammation"
+    ],
+    "side_effects": [
+      "cataract",
+      "increased iop",
+      "secondary infections"
+    ],
+    "mechanism_of_action": "Glucocorticoid receptor agonist, reduces ocular inflammation",
+    "dosage_strength": "0.12%, 1%",
+    "dosage_form": "Eye Drops, Eye Ointment",
+    "route": "Ophthalmic"
+  },
+  {
+    "drug_name": "Pregabalin",
+    "brand_name": "Lyrica",
+    "drug_class": "Anticonvulsant/Analgesic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "blurred vision",
+      "dizziness",
+      "edema",
+      "neuropathic pain",
+      "peripheral edema",
+      "weight gain"
+    ],
+    "indications": [
+      "anxiety disorder",
+      "epilepsy",
+      "fibromyalgia",
+      "gad",
+      "seizures"
+    ],
+    "side_effects": [
+      "blurred vision",
+      "dizziness",
+      "peripheral edema",
+      "somnolence",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Binds alpha-2-delta subunit of voltage-gated calcium channels",
+    "dosage_strength": "25mg, 50mg, 75mg, 100mg, 150mg, 300mg",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Prochlorperazine",
+    "brand_name": "Compazine",
+    "drug_class": "Phenothiazine Antiemetic",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [],
+    "side_effects": [
+      "eps",
+      "hypotension",
+      "sedation",
+      "tardive dyskinesia"
+    ],
+    "mechanism_of_action": "Dopamine D2 receptor antagonist in chemoreceptor trigger zone",
+    "dosage_strength": "5mg, 10mg, 25mg",
+    "dosage_form": "Tablet, Suppository, Injection",
+    "route": "Oral, Rectal, Im"
+  },
+  {
+    "drug_name": "Progesterone",
+    "brand_name": "Prometrium",
+    "drug_class": "Progestogen",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "bloating",
+      "dizziness",
+      "drowsiness"
+    ],
+    "indications": [
+      "hrt",
+      "infertility",
+      "luteal phase defect",
+      "menstrual irregularities"
+    ],
+    "side_effects": [
+      "bloating",
+      "breast tenderness",
+      "dizziness",
+      "drowsiness"
+    ],
+    "mechanism_of_action": "Progestogen receptor agonist, prepares endometrium for implantation",
+    "dosage_strength": "100mg, 200mg",
+    "dosage_form": "Capsule, Vaginal Gel, Injection",
+    "route": "Oral, Vaginal, Im"
+  },
+  {
+    "drug_name": "Propofol",
+    "brand_name": "Diprivan",
+    "drug_class": "General Anesthetic / Sedative",
+    "manufacturer": "Fresenius Kabi",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [],
+    "side_effects": [
+      "apnea",
+      "hypotension",
+      "pain on injection",
+      "propofol infusion syndrome"
+    ],
+    "mechanism_of_action": "Potentiates GABA-A receptor activity causing CNS depression",
+    "dosage_strength": "10mg/mL",
+    "dosage_form": "Emulsion For Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Propylthiouracil",
+    "brand_name": "PTU",
+    "drug_class": "Antithyroid Agent",
+    "manufacturer": "Teva",
+    "symptoms": [
+      "joint pain",
+      "rash"
+    ],
+    "indications": [
+      "graves' disease",
+      "hyperthyroidism",
+      "pregnancy (first trimester)"
+    ],
+    "side_effects": [
+      "agranulocytosis",
+      "arthralgia",
+      "hepatotoxicity",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits thyroid peroxidase and peripheral T4 to T3 conversion",
+    "dosage_strength": "50mg, 100mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Quetiapine",
+    "brand_name": "Seroquel",
+    "drug_class": "Atypical Antipsychotic",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [],
+    "indications": [
+      "adjunct in depression",
+      "insomnia disorder",
+      "schizophrenia"
+    ],
+    "side_effects": [
+      "metabolic syndrome",
+      "qt prolongation",
+      "sedation",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Dopamine D2 and serotonin 5-HT2A receptor antagonist",
+    "dosage_strength": "25mg, 50mg, 100mg, 200mg, 300mg",
+    "dosage_form": "Tablet, Extended-Release Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Raloxifene",
+    "brand_name": "Evista",
+    "drug_class": "SERM",
+    "manufacturer": "Eli Lilly",
+    "symptoms": [
+      "edema",
+      "peripheral edema"
+    ],
+    "indications": [
+      "breast cancer risk reduction",
+      "menopause"
+    ],
+    "side_effects": [
+      "dvt",
+      "hot flashes",
+      "leg cramps",
+      "peripheral edema"
+    ],
+    "mechanism_of_action": "Selective estrogen receptor modulator, agonist in bone, antagonist in breast",
+    "dosage_strength": "60mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Ranitidine",
+    "brand_name": "Zantac",
+    "drug_class": "H2 Receptor Antagonist",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "constipation",
+      "dizziness",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "gerd",
+      "peptic ulcer",
+      "zollinger-ellison syndrome"
+    ],
+    "side_effects": [
+      "constipation",
+      "dizziness",
+      "gynecomastia",
+      "headache"
+    ],
+    "mechanism_of_action": "Blocks H2 receptors on gastric parietal cells, reduces acid secretion",
+    "dosage_strength": "75mg, 150mg, 300mg",
+    "dosage_form": "Tablet, Syrup, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Remdesivir",
+    "brand_name": "Veklury",
+    "drug_class": "Antiviral (Nucleotide Analogue)",
+    "manufacturer": "Gilead",
+    "symptoms": [],
+    "indications": [
+      "covid-19",
+      "covid-19 requiring hospitalization"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "hepatotoxicity",
+      "infusion reactions",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits viral RNA-dependent RNA polymerase",
+    "dosage_strength": "100mg",
+    "dosage_form": "Injection",
+    "route": "Iv"
+  },
+  {
+    "drug_name": "Ribavirin",
+    "brand_name": "Copegus",
+    "drug_class": "Antiviral (Nucleoside Analogue)",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "fatigue"
+    ],
+    "indications": [
+      "hepatitis c",
+      "hepatitis c (with interferon)",
+      "rsv",
+      "rsv infection"
+    ],
+    "side_effects": [
+      "depression",
+      "fatigue",
+      "hemolytic anemia",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Inhibits viral RNA-dependent RNA polymerase, depletes GTP",
+    "dosage_strength": "200mg",
+    "dosage_form": "Tablet, Capsule, Inhalation Solution",
+    "route": "Oral, Inhalation"
+  },
+  {
+    "drug_name": "Rifaximin",
+    "brand_name": "Xifaxan",
+    "drug_class": "Rifamycin Antibiotic",
+    "manufacturer": "Salix Pharmaceuticals",
+    "symptoms": [
+      "dizziness",
+      "edema",
+      "fatigue",
+      "nausea",
+      "peripheral edema"
+    ],
+    "indications": [
+      "hepatic encephalopathy",
+      "ibs-d",
+      "traveler's diarrhea"
+    ],
+    "side_effects": [
+      "dizziness",
+      "fatigue",
+      "nausea",
+      "peripheral edema"
+    ],
+    "mechanism_of_action": "Inhibits bacterial RNA synthesis reducing gut ammonia-producing bacteria",
+    "dosage_strength": "200mg, 550mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Risperidone",
+    "brand_name": "Risperdal",
+    "drug_class": "Atypical Antipsychotic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "weight gain"
+    ],
+    "indications": [
+      "autism irritability",
+      "schizophrenia"
+    ],
+    "side_effects": [
+      "eps",
+      "hyperprolactinemia",
+      "sedation",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Dopamine D2 and serotonin 5-HT2A receptor antagonist",
+    "dosage_strength": "0.5mg, 1mg, 2mg, 3mg, 4mg",
+    "dosage_form": "Tablet, Oral Solution, Injection",
+    "route": "Oral, Im"
+  },
+  {
+    "drug_name": "Rivaroxaban",
+    "brand_name": "Xarelto",
+    "drug_class": "Direct Oral Anticoagulant",
+    "manufacturer": "Bayer",
+    "symptoms": [
+      "bleeding"
+    ],
+    "indications": [
+      "atrial fibrillation",
+      "deep vein thrombosis"
+    ],
+    "side_effects": [
+      "anemia",
+      "bleeding",
+      "bruising",
+      "nausea"
+    ],
+    "mechanism_of_action": "Direct Factor Xa inhibitor",
+    "dosage_strength": "2.5mg, 10mg, 15mg, 20mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Roflumilast",
+    "brand_name": "Daliresp",
+    "drug_class": "PDE-4 Inhibitor",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "weight loss"
+    ],
+    "indications": [
+      "chronic bronchitis",
+      "copd exacerbations",
+      "copd with chronic bronchitis",
+      "reduce exacerbations"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "nausea",
+      "psychiatric effects",
+      "weight loss"
+    ],
+    "mechanism_of_action": "Inhibits phosphodiesterase-4, reduces inflammation",
+    "dosage_strength": "250mcg, 500mcg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Rosuvastatin",
+    "brand_name": "Crestor",
+    "drug_class": "Statin",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "cardiovascular risk",
+      "hypercholesterolemia"
+    ],
+    "side_effects": [
+      "headache",
+      "myopathy",
+      "nausea",
+      "proteinuria"
+    ],
+    "mechanism_of_action": "Inhibits HMG-CoA reductase, reduces LDL cholesterol",
+    "dosage_strength": "5mg, 10mg, 20mg, 40mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sacubitril-Valsartan",
+    "brand_name": "Entresto",
+    "drug_class": "ARNI",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "edema"
+    ],
+    "indications": [
+      "heart failure with reduced ejection fraction"
+    ],
+    "side_effects": [
+      "angioedema",
+      "hyperkalemia",
+      "hypotension",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Neprilysin inhibitor + ARB, reduces cardiac remodeling",
+    "dosage_strength": "24/26mg, 49/51mg, 97/103mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Salbutamol",
+    "brand_name": "Ventolin",
+    "drug_class": "Short-acting Beta-2 Agonist",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "shortness of breath",
+      "wheezing"
+    ],
+    "indications": [
+      "asthma",
+      "asthma attack",
+      "bronchospasm",
+      "chronic obstructive pulmonary disease"
+    ],
+    "side_effects": [
+      "headache",
+      "hypokalemia",
+      "tachycardia",
+      "tremor"
+    ],
+    "mechanism_of_action": "Selective beta-2 adrenergic receptor agonist, bronchodilation",
+    "dosage_strength": "100mcg/dose, 2mg, 4mg",
+    "dosage_form": "Inhaler, Tablet, Syrup, Nebulizer Solution",
+    "route": "Inhalation, Oral"
+  },
+  {
+    "drug_name": "Salmeterol",
+    "brand_name": "Serevent",
+    "drug_class": "Long-acting Beta-2 Agonist",
+    "manufacturer": "GSK",
+    "symptoms": [],
+    "indications": [
+      "asthma",
+      "asthma maintenance",
+      "chronic bronchospasm",
+      "chronic obstructive pulmonary disease"
+    ],
+    "side_effects": [
+      "headache",
+      "paradoxical bronchospasm",
+      "tachycardia",
+      "tremor"
+    ],
+    "mechanism_of_action": "Long-acting selective beta-2 adrenergic receptor agonist",
+    "dosage_strength": "25mcg/dose, 50mcg/dose",
+    "dosage_form": "Inhaler",
+    "route": "Inhalation"
+  },
+  {
+    "drug_name": "Sertraline",
+    "brand_name": "Zoloft",
+    "drug_class": "SSRI",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "anxiety disorder",
+      "insomnia disorder",
+      "ocd",
+      "ptsd",
+      "social anxiety"
+    ],
+    "side_effects": [
+      "insomnia",
+      "nausea",
+      "serotonin syndrome",
+      "sexual dysfunction",
+      "weight changes"
+    ],
+    "mechanism_of_action": "Selective serotonin reuptake inhibitor",
+    "dosage_strength": "25mg, 50mg, 100mg",
+    "dosage_form": "Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sevelamer",
+    "brand_name": "Renagel",
+    "drug_class": "Phosphate Binder",
+    "manufacturer": "Genzyme (Sanofi)",
+    "symptoms": [
+      "constipation",
+      "diarrhea",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "chronic kidney disease"
+    ],
+    "side_effects": [
+      "constipation",
+      "diarrhea",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Binds dietary phosphate in GI tract preventing absorption",
+    "dosage_strength": "400mg, 800mg",
+    "dosage_form": "Tablet, Powder For Oral Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sevoflurane",
+    "brand_name": "Ultane",
+    "drug_class": "Volatile Halogenated Anesthetic",
+    "manufacturer": "AbbVie",
+    "symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [],
+    "side_effects": [
+      "hepatotoxicity",
+      "hypotension",
+      "malignant hyperthermia",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Enhances inhibitory GABA and glycine receptors; inhibits excitatory NMDA receptors",
+    "dosage_strength": "100% liquid for vaporization",
+    "dosage_form": "Inhalation Liquid",
+    "route": "Inhalation"
+  },
+  {
+    "drug_name": "Sildenafil",
+    "brand_name": "Viagra",
+    "drug_class": "PDE-5 Inhibitor",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "flushing",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "erectile dysfunction",
+      "pulmonary arterial hypertension"
+    ],
+    "side_effects": [
+      "flushing",
+      "headache",
+      "hypotension",
+      "priapism",
+      "visual disturbances"
+    ],
+    "mechanism_of_action": "Inhibits PDE-5, increases cGMP, causes smooth muscle relaxation",
+    "dosage_strength": "20mg, 25mg, 50mg, 100mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Simvastatin",
+    "brand_name": "Zocor",
+    "drug_class": "Statin",
+    "manufacturer": "Merck",
+    "symptoms": [],
+    "indications": [
+      "cardiovascular risk",
+      "hypercholesterolemia"
+    ],
+    "side_effects": [
+      "hepatotoxicity",
+      "myopathy",
+      "rhabdomyolysis"
+    ],
+    "mechanism_of_action": "Inhibits HMG-CoA reductase, reduces cholesterol synthesis",
+    "dosage_strength": "5mg, 10mg, 20mg, 40mg, 80mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sirolimus",
+    "brand_name": "Rapamune",
+    "drug_class": "mTOR Inhibitor / Immunosuppressant",
+    "manufacturer": "Pfizer (Wyeth)",
+    "symptoms": [],
+    "indications": [
+      "lymphangioleiomyomatosis"
+    ],
+    "side_effects": [
+      "hyperlipidemia",
+      "impaired wound healing",
+      "pneumonitis",
+      "thrombocytopenia"
+    ],
+    "mechanism_of_action": "Binds FKBP12 inhibiting mTOR complex blocking T-cell proliferation",
+    "dosage_strength": "0.5mg, 1mg, 2mg",
+    "dosage_form": "Tablet, Oral Solution",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sitagliptin",
+    "brand_name": "Januvia",
+    "drug_class": "DPP-4 Inhibitor",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "diabetes",
+      "high blood sugar",
+      "type 2 diabetes mellitus"
+    ],
+    "side_effects": [
+      "headache",
+      "nasopharyngitis",
+      "pancreatitis"
+    ],
+    "mechanism_of_action": "Inhibits DPP-4 enzyme, increases incretin levels",
+    "dosage_strength": "25mg, 50mg, 100mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sodium Bicarbonate",
+    "brand_name": "Neut",
+    "drug_class": "Alkalinizing Agent",
+    "manufacturer": "Hospira (Pfizer)",
+    "symptoms": [],
+    "indications": [
+      "chronic kidney disease",
+      "metabolic acidosis",
+      "metabolic acidosis in ckd",
+      "renal tubular acidosis",
+      "urinary alkalinization"
+    ],
+    "side_effects": [
+      "fluid overload",
+      "hypernatremia",
+      "metabolic alkalosis"
+    ],
+    "mechanism_of_action": "Provides bicarbonate ions to buffer excess acid and raise blood pH",
+    "dosage_strength": "325mg, 650mg, 8.4% solution",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Sodium Fluoride",
+    "brand_name": "Prevident",
+    "drug_class": "Dental Caries Prophylactic",
+    "manufacturer": "Colgate-Palmolive",
+    "symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "dental caries",
+      "tooth decay"
+    ],
+    "side_effects": [
+      "dental fluorosis",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Incorporates into hydroxyapatite forming fluorapatite strengthening enamel and inhibiting bacterial enzymes",
+    "dosage_strength": "0.25mg, 0.5mg, 1mg; 1.1% gel",
+    "dosage_form": "Tablet, Gel, Rinse",
+    "route": "Oral, Topical (Dental)"
+  },
+  {
+    "drug_name": "Sofosbuvir",
+    "brand_name": "Sovaldi",
+    "drug_class": "Antiviral (NS5B Inhibitor)",
+    "manufacturer": "Gilead",
+    "symptoms": [
+      "abdominal pain",
+      "fatigue",
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "chronic hepatitis c",
+      "jaundice"
+    ],
+    "side_effects": [
+      "anemia",
+      "fatigue",
+      "headache",
+      "insomnia",
+      "nausea"
+    ],
+    "mechanism_of_action": "Inhibits HCV NS5B RNA-dependent RNA polymerase",
+    "dosage_strength": "400mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Solifenacin",
+    "brand_name": "Vesicare",
+    "drug_class": "Anticholinergic",
+    "manufacturer": "Astellas",
+    "symptoms": [
+      "blurred vision",
+      "constipation",
+      "dry mouth"
+    ],
+    "indications": [
+      "overactive bladder",
+      "urinary frequency",
+      "urinary urgency"
+    ],
+    "side_effects": [
+      "blurred vision",
+      "constipation",
+      "dry mouth",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "Selective M3 muscarinic receptor antagonist",
+    "dosage_strength": "5mg, 10mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Spironolactone",
+    "brand_name": "Aldactone",
+    "drug_class": "Potassium-sparing Diuretic",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "edema",
+      "heart failure",
+      "hyperaldosteronism",
+      "hypertension"
+    ],
+    "side_effects": [
+      "gynecomastia",
+      "hyperkalemia",
+      "menstrual irregularities"
+    ],
+    "mechanism_of_action": "Aldosterone receptor antagonist",
+    "dosage_strength": "25mg, 50mg, 100mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Succinylcholine",
+    "brand_name": "Anectine",
+    "drug_class": "Depolarizing Neuromuscular Blocking Agent",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "rapid sequence intubation"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "hyperkalemia",
+      "malignant hyperthermia",
+      "myalgia"
+    ],
+    "mechanism_of_action": "Depolarizes neuromuscular junction by mimicking acetylcholine causing sustained depolarization",
+    "dosage_strength": "20mg/mL, 50mg/mL, 100mg/mL",
+    "dosage_form": "Injection",
+    "route": "Iv, Im"
+  },
+  {
+    "drug_name": "Sucralfate",
+    "brand_name": "Carafate",
+    "drug_class": "Mucosal Protectant",
+    "manufacturer": "Allergan",
+    "symptoms": [
+      "constipation",
+      "dry mouth",
+      "nausea"
+    ],
+    "indications": [
+      "gerd",
+      "peptic ulcer",
+      "stress ulcer"
+    ],
+    "side_effects": [
+      "aluminum toxicity",
+      "constipation",
+      "dry mouth",
+      "nausea"
+    ],
+    "mechanism_of_action": "Forms protective barrier over ulcer, binds bile acids",
+    "dosage_strength": "1g",
+    "dosage_form": "Tablet, Suspension",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sulfasalazine",
+    "brand_name": "Azulfidine",
+    "drug_class": "DMARD/Aminosalicylate",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "nausea",
+      "rash"
+    ],
+    "indications": [
+      "arthritis",
+      "crohn's disease",
+      "ulcerative colitis"
+    ],
+    "side_effects": [
+      "bone marrow suppression",
+      "hepatotoxicity",
+      "nausea",
+      "oligospermia",
+      "rash"
+    ],
+    "mechanism_of_action": "Inhibits prostaglandin synthesis and folate metabolism",
+    "dosage_strength": "500mg",
+    "dosage_form": "Tablet, Enteric-Coated Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Sumatriptan",
+    "brand_name": "Imitrex",
+    "drug_class": "Triptan",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "dizziness",
+      "flushing"
+    ],
+    "indications": [
+      "acute migraine",
+      "cluster headache"
+    ],
+    "side_effects": [
+      "chest tightness",
+      "dizziness",
+      "flushing",
+      "paresthesia",
+      "serotonin syndrome"
+    ],
+    "mechanism_of_action": "5-HT1B/1D receptor agonist, causes vasoconstriction and inhibits neuropeptide release",
+    "dosage_strength": "25mg, 50mg, 100mg",
+    "dosage_form": "Tablet, Nasal Spray, Injection",
+    "route": "Oral, Intranasal, Sc"
+  },
+  {
+    "drug_name": "Tacrolimus",
+    "brand_name": "Prograf",
+    "drug_class": "Immunosuppressant",
+    "manufacturer": "Astellas",
+    "symptoms": [],
+    "indications": [
+      "atopic dermatitis",
+      "severe eczema"
+    ],
+    "side_effects": [
+      "hyperkalemia",
+      "hypertension",
+      "nephrotoxicity",
+      "neurotoxicity"
+    ],
+    "mechanism_of_action": "Calcineurin inhibitor, suppresses T-cell activation",
+    "dosage_strength": "0.5mg, 1mg, 5mg, 0.03%, 0.1%",
+    "dosage_form": "Capsule, Injection, Ointment",
+    "route": "Oral, IV, Topical"
+  },
+  {
+    "drug_name": "Tadalafil",
+    "brand_name": "Cialis",
+    "drug_class": "PDE-5 Inhibitor",
+    "manufacturer": "Eli Lilly",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "flushing",
+      "headache",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "bph",
+      "erectile dysfunction",
+      "pulmonary arterial hypertension"
+    ],
+    "side_effects": [
+      "back pain",
+      "flushing",
+      "headache",
+      "hypotension",
+      "myalgia"
+    ],
+    "mechanism_of_action": "Inhibits PDE-5, increases cGMP, causes smooth muscle relaxation",
+    "dosage_strength": "2.5mg, 5mg, 10mg, 20mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Tamoxifen",
+    "brand_name": "Nolvadex",
+    "drug_class": "SERM",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [],
+    "indications": [
+      "breast cancer"
+    ],
+    "side_effects": [
+      "cataracts",
+      "dvt",
+      "endometrial cancer",
+      "hot flashes",
+      "mood changes"
+    ],
+    "mechanism_of_action": "Selective estrogen receptor modulator, blocks ER in breast tissue",
+    "dosage_strength": "10mg, 20mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Tamsulosin",
+    "brand_name": "Flomax",
+    "drug_class": "Alpha-1 Blocker",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [
+      "dizziness"
+    ],
+    "indications": [
+      "benign prostatic hyperplasia",
+      "bph",
+      "nocturia",
+      "ureteral stones",
+      "urinary hesitancy",
+      "weak urine stream"
+    ],
+    "side_effects": [
+      "dizziness",
+      "orthostatic hypotension",
+      "retrograde ejaculation",
+      "rhinitis"
+    ],
+    "mechanism_of_action": "Selective alpha-1A adrenergic receptor blocker, relaxes prostate smooth muscle",
+    "dosage_strength": "0.4mg",
+    "dosage_form": "Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Telmisartan",
+    "brand_name": "Micardis",
+    "drug_class": "ARB",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "diarrhea",
+      "dizziness",
+      "joint pain",
+      "muscle pain"
+    ],
+    "indications": [
+      "cardiovascular risk reduction",
+      "hypertension"
+    ],
+    "side_effects": [
+      "back pain",
+      "diarrhea",
+      "dizziness",
+      "hyperkalemia"
+    ],
+    "mechanism_of_action": "Angiotensin II receptor blocker (AT1)",
+    "dosage_strength": "20mg, 40mg, 80mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Tenofovir",
+    "brand_name": "Viread",
+    "drug_class": "Antiviral (NRTI)",
+    "manufacturer": "Gilead",
+    "symptoms": [
+      "nausea"
+    ],
+    "indications": [
+      "chronic hepatitis b",
+      "hepatitis b",
+      "hiv infection"
+    ],
+    "side_effects": [
+      "bone density loss",
+      "lactic acidosis",
+      "nausea",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Nucleotide reverse transcriptase inhibitor, inhibits viral DNA synthesis",
+    "dosage_strength": "150mg, 200mg, 250mg, 300mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Tenofovir Disoproxil Fumarate",
+    "brand_name": "Viread",
+    "drug_class": "Nucleotide Reverse Transcriptase Inhibitor",
+    "manufacturer": "Gilead Sciences",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "hepatitis b",
+      "hiv",
+      "liver disease"
+    ],
+    "side_effects": [
+      "bone density loss",
+      "headache",
+      "nausea",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Inhibits viral reverse transcriptase and HBV DNA polymerase",
+    "dosage_strength": "300mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Terbinafine",
+    "brand_name": "Lamisil",
+    "drug_class": "Allylamine Antifungal",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "rash"
+    ],
+    "indications": [
+      "athlete's foot",
+      "onychomycosis",
+      "tinea infections",
+      "tinea pedis"
+    ],
+    "side_effects": [
+      "gi upset",
+      "hepatotoxicity",
+      "rash",
+      "taste disturbance"
+    ],
+    "mechanism_of_action": "Inhibits squalene epoxidase, disrupts fungal cell membrane",
+    "dosage_strength": "125mg, 250mg, 1%",
+    "dosage_form": "Tablet, Cream, Gel",
+    "route": "Oral, Topical"
+  },
+  {
+    "drug_name": "Testosterone",
+    "brand_name": "AndroGel",
+    "drug_class": "Androgen",
+    "manufacturer": "AbbVie",
+    "symptoms": [],
+    "indications": [
+      "delayed puberty",
+      "hypogonadism",
+      "male hypogonadism"
+    ],
+    "side_effects": [
+      "acne",
+      "infertility",
+      "polycythemia",
+      "prostate enlargement",
+      "sleep apnea"
+    ],
+    "mechanism_of_action": "Androgen receptor agonist, promotes male secondary sex characteristics",
+    "dosage_strength": "1%, 1.62%, 2.5%, 5%",
+    "dosage_form": "Gel, Patch, Injection",
+    "route": "Transdermal, Im"
+  },
+  {
+    "drug_name": "Theophylline",
+    "brand_name": "Theo-Dur",
+    "drug_class": "Methylxanthine",
+    "manufacturer": "Abbott",
+    "symptoms": [],
+    "indications": [
+      "apnea of prematurity",
+      "asthma",
+      "chronic obstructive pulmonary disease",
+      "insomnia disorder"
+    ],
+    "side_effects": [
+      "insomnia",
+      "nausea",
+      "seizures",
+      "tachycardia"
+    ],
+    "mechanism_of_action": "Inhibits phosphodiesterase, increases cAMP, bronchodilation",
+    "dosage_strength": "100mg, 200mg, 300mg, 400mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Timolol Eye Drops",
+    "brand_name": "Timoptic",
+    "drug_class": "Beta Blocker (Ophthalmic)",
+    "manufacturer": "Merck",
+    "symptoms": [],
+    "indications": [
+      "elevated intraocular pressure",
+      "glaucoma",
+      "ocular hypertension",
+      "open-angle glaucoma"
+    ],
+    "side_effects": [
+      "bradycardia",
+      "bronchospasm",
+      "corneal anesthesia",
+      "local stinging"
+    ],
+    "mechanism_of_action": "Beta-adrenergic blocker, reduces aqueous humor production",
+    "dosage_strength": "0.25%, 0.5%",
+    "dosage_form": "Eye Drops",
+    "route": "Ophthalmic"
+  },
+  {
+    "drug_name": "Tiotropium",
+    "brand_name": "Spiriva",
+    "drug_class": "Long-acting Anticholinergic",
+    "manufacturer": "Boehringer Ingelheim",
+    "symptoms": [
+      "blurred vision",
+      "constipation",
+      "dry mouth"
+    ],
+    "indications": [
+      "chronic bronchitis",
+      "chronic obstructive pulmonary disease",
+      "emphysema"
+    ],
+    "side_effects": [
+      "blurred vision",
+      "constipation",
+      "dry mouth",
+      "urinary retention"
+    ],
+    "mechanism_of_action": "Long-acting muscarinic receptor antagonist, bronchodilation",
+    "dosage_strength": "18mcg, 2.5mcg",
+    "dosage_form": "Inhaler (Handihaler, Respimat)",
+    "route": "Inhalation"
+  },
+  {
+    "drug_name": "Tizanidine",
+    "brand_name": "Zanaflex",
+    "drug_class": "Muscle Relaxant",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "drowsiness",
+      "dry mouth"
+    ],
+    "indications": [
+      "multiple sclerosis",
+      "muscle spasticity"
+    ],
+    "side_effects": [
+      "drowsiness",
+      "dry mouth",
+      "hepatotoxicity",
+      "hypotension"
+    ],
+    "mechanism_of_action": "Central alpha-2 adrenergic agonist, reduces spinal motor neuron excitability",
+    "dosage_strength": "2mg, 4mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Tobramycin Eye Drops",
+    "brand_name": "Tobrex",
+    "drug_class": "Aminoglycoside Antibiotic (Ophthalmic)",
+    "manufacturer": "Alcon",
+    "symptoms": [],
+    "indications": [
+      "bacterial eye infections"
+    ],
+    "side_effects": [
+      "burning",
+      "hypersensitivity",
+      "local irritation",
+      "stinging"
+    ],
+    "mechanism_of_action": "Inhibits bacterial protein synthesis by binding 30S ribosome",
+    "dosage_strength": "0.3%",
+    "dosage_form": "Eye Drops, Eye Ointment",
+    "route": "Ophthalmic"
+  },
+  {
+    "drug_name": "Tolvaptan",
+    "brand_name": "Jynarque",
+    "drug_class": "Vasopressin V2 Receptor Antagonist",
+    "manufacturer": "Otsuka Pharmaceutical",
+    "symptoms": [],
+    "indications": [
+      "fluid retention",
+      "polycystic kidney disease"
+    ],
+    "side_effects": [
+      "hypernatremia",
+      "liver toxicity",
+      "polyuria",
+      "thirst"
+    ],
+    "mechanism_of_action": "Blocks vasopressin V2 receptors in renal collecting ducts reducing cyst growth",
+    "dosage_strength": "45mg, 60mg, 90mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Topiramate",
+    "brand_name": "Topamax",
+    "drug_class": "Anticonvulsant",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "weight loss"
+    ],
+    "indications": [
+      "epilepsy",
+      "obesity",
+      "seizures"
+    ],
+    "side_effects": [
+      "cognitive impairment",
+      "glaucoma",
+      "kidney stones",
+      "metabolic acidosis",
+      "weight loss"
+    ],
+    "mechanism_of_action": "Blocks sodium channels, enhances GABA, inhibits glutamate, inhibits carbonic anhydrase",
+    "dosage_strength": "25mg, 50mg, 100mg, 200mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Tramadol",
+    "brand_name": "Ultram",
+    "drug_class": "Opioid Analgesic",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "constipation",
+      "dizziness",
+      "joint pain",
+      "muscle pain",
+      "nausea",
+      "seizure"
+    ],
+    "indications": [],
+    "side_effects": [
+      "constipation",
+      "dependence",
+      "dizziness",
+      "nausea",
+      "seizures"
+    ],
+    "mechanism_of_action": "Mu-opioid receptor agonist, serotonin-norepinephrine reuptake inhibitor",
+    "dosage_strength": "50mg, 100mg, 200mg",
+    "dosage_form": "Tablet, Capsule, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Tranexamic Acid",
+    "brand_name": "Cyklokapron",
+    "drug_class": "Antifibrinolytic",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "nausea"
+    ],
+    "indications": [
+      "heavy menstrual bleeding",
+      "hemophilia",
+      "surgical bleeding"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "nausea",
+      "thromboembolism",
+      "visual disturbances"
+    ],
+    "mechanism_of_action": "Competitively inhibits plasminogen activation preventing fibrin clot breakdown",
+    "dosage_strength": "500mg, 650mg, 1000mg",
+    "dosage_form": "Tablet, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Tretinoin",
+    "brand_name": "Retin-A",
+    "drug_class": "Retinoid",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [],
+    "indications": [
+      "acne",
+      "acne vulgaris",
+      "photoaging",
+      "wrinkles"
+    ],
+    "side_effects": [
+      "erythema",
+      "peeling",
+      "photosensitivity",
+      "skin dryness"
+    ],
+    "mechanism_of_action": "Retinoic acid receptor agonist, promotes cell turnover",
+    "dosage_strength": "0.025%, 0.05%, 0.1%",
+    "dosage_form": "Cream, Gel",
+    "route": "Topical"
+  },
+  {
+    "drug_name": "Triamcinolone Acetonide (Oral)",
+    "brand_name": "Kenalog in Orabase",
+    "drug_class": "Corticosteroid",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "mouth sores"
+    ],
+    "indications": [
+      "aphthous ulcers"
+    ],
+    "side_effects": [
+      "adrenal suppression",
+      "local atrophy",
+      "oral candidiasis"
+    ],
+    "mechanism_of_action": "Suppresses local inflammatory response by inhibiting prostaglandin and cytokine synthesis",
+    "dosage_strength": "0.1%",
+    "dosage_form": "Oral Paste",
+    "route": "Topical (Oral Mucosa)"
+  },
+  {
+    "drug_name": "Trimethoprim-Sulfamethoxazole",
+    "brand_name": "Bactrim",
+    "drug_class": "Sulfonamide Antibiotic",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "rash"
+    ],
+    "indications": [
+      "mrsa skin infections",
+      "pneumocystis pneumonia",
+      "skin infection",
+      "urinary tract infection"
+    ],
+    "side_effects": [
+      "bone marrow suppression",
+      "hyperkalemia",
+      "rash",
+      "stevens-johnson syndrome"
+    ],
+    "mechanism_of_action": "Inhibits folate synthesis in bacteria",
+    "dosage_strength": "80/400mg, 160/800mg",
+    "dosage_form": "Tablet, Suspension, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Ursodeoxycholic Acid",
+    "brand_name": "Actigall",
+    "drug_class": "Bile Acid",
+    "manufacturer": "Allergan",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "chest pain",
+      "diarrhea",
+      "itching",
+      "joint pain",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "gallstone dissolution"
+    ],
+    "side_effects": [
+      "abdominal pain",
+      "diarrhea",
+      "hair thinning",
+      "nausea"
+    ],
+    "mechanism_of_action": "Reduces cholesterol saturation in bile, immunomodulatory effects",
+    "dosage_strength": "250mg, 500mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Valacyclovir",
+    "brand_name": "Valtrex",
+    "drug_class": "Antiviral (Prodrug)",
+    "manufacturer": "GSK",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea"
+    ],
+    "indications": [
+      "herpes simplex",
+      "herpes zoster"
+    ],
+    "side_effects": [
+      "headache",
+      "nausea",
+      "renal impairment",
+      "ttp/hus"
+    ],
+    "mechanism_of_action": "Prodrug of acyclovir, inhibits viral DNA polymerase",
+    "dosage_strength": "500mg, 1000mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Valproate",
+    "brand_name": "Depakote",
+    "drug_class": "Mood Stabilizer/Anticonvulsant",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "tremor",
+      "weight gain"
+    ],
+    "indications": [
+      "epilepsy"
+    ],
+    "side_effects": [
+      "hepatotoxicity",
+      "teratogenicity",
+      "thrombocytopenia",
+      "tremor",
+      "weight gain"
+    ],
+    "mechanism_of_action": "Increases GABA, blocks sodium channels, inhibits histone deacetylase",
+    "dosage_strength": "125mg, 250mg, 500mg",
+    "dosage_form": "Tablet, Extended-Release Tablet, Capsule, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Valsartan",
+    "brand_name": "Diovan",
+    "drug_class": "ARB",
+    "manufacturer": "Novartis",
+    "symptoms": [
+      "dizziness"
+    ],
+    "indications": [
+      "heart failure",
+      "hypertension",
+      "myocardial infarction"
+    ],
+    "side_effects": [
+      "dizziness",
+      "hyperkalemia",
+      "hypotension",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Angiotensin II receptor blocker (AT1)",
+    "dosage_strength": "40mg, 80mg, 160mg, 320mg",
+    "dosage_form": "Tablet, Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Vancomycin",
+    "brand_name": "Vancocin",
+    "drug_class": "Glycopeptide Antibiotic",
+    "manufacturer": "Eli Lilly",
+    "symptoms": [],
+    "indications": [
+      "c. difficile",
+      "c. difficile colitis",
+      "mrsa",
+      "mrsa infections",
+      "severe gram-positive infections"
+    ],
+    "side_effects": [
+      "nephrotoxicity",
+      "ototoxicity",
+      "red man syndrome",
+      "thrombophlebitis"
+    ],
+    "mechanism_of_action": "Inhibits bacterial cell wall synthesis by binding D-Ala-D-Ala",
+    "dosage_strength": "125mg, 250mg, 500mg, 1g",
+    "dosage_form": "Capsule, Injection",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Venlafaxine",
+    "brand_name": "Effexor",
+    "drug_class": "SNRI",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "neuropathic pain",
+      "sweating"
+    ],
+    "indications": [
+      "anxiety disorder",
+      "fibromyalgia",
+      "gad",
+      "social anxiety"
+    ],
+    "side_effects": [
+      "discontinuation syndrome",
+      "hypertension",
+      "nausea",
+      "sexual dysfunction",
+      "sweating"
+    ],
+    "mechanism_of_action": "Serotonin-norepinephrine reuptake inhibitor",
+    "dosage_strength": "37.5mg, 75mg, 150mg",
+    "dosage_form": "Tablet, Extended-Release Capsule",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Vitamin A",
+    "brand_name": "Retinol",
+    "drug_class": "Vitamin/Supplement",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "headache",
+      "muscle pain"
+    ],
+    "indications": [
+      "measles",
+      "vitamin a deficiency",
+      "xerophthalmia"
+    ],
+    "side_effects": [
+      "dry skin",
+      "headache",
+      "hepatotoxicity",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Essential for vision, immune function, cell differentiation",
+    "dosage_strength": "5000IU, 10000IU",
+    "dosage_form": "Tablet, Capsule, Injection",
+    "route": "Oral, Im"
+  },
+  {
+    "drug_name": "Vitamin B12",
+    "brand_name": "Cyanocobalamin",
+    "drug_class": "Vitamin/Supplement",
+    "manufacturer": "Merck",
+    "symptoms": [
+      "diarrhea",
+      "fatigue",
+      "itching",
+      "rash"
+    ],
+    "indications": [
+      "neuropathy",
+      "pernicious anemia",
+      "vitamin b12 deficiency"
+    ],
+    "side_effects": [
+      "hypokalemia",
+      "itching",
+      "mild diarrhea",
+      "rash"
+    ],
+    "mechanism_of_action": "Essential cofactor for DNA synthesis and myelin formation",
+    "dosage_strength": "100mcg, 500mcg, 1000mcg",
+    "dosage_form": "Tablet, Injection, Nasal Spray",
+    "route": "Oral, Im, Intranasal"
+  },
+  {
+    "drug_name": "Vitamin C",
+    "brand_name": "Ascorbic Acid",
+    "drug_class": "Vitamin/Supplement",
+    "manufacturer": "Roche",
+    "symptoms": [
+      "diarrhea"
+    ],
+    "indications": [
+      "scurvy",
+      "vitamin c deficiency",
+      "wound healing"
+    ],
+    "side_effects": [
+      "diarrhea",
+      "gi upset",
+      "kidney stones"
+    ],
+    "mechanism_of_action": "Antioxidant, cofactor for collagen synthesis and immune function",
+    "dosage_strength": "100mg, 250mg, 500mg, 1000mg",
+    "dosage_form": "Tablet, Capsule, Effervescent Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Vitamin D3",
+    "brand_name": "Cholecalciferol",
+    "drug_class": "Vitamin/Supplement",
+    "manufacturer": "Abbott",
+    "symptoms": [
+      "bone pain",
+      "constipation",
+      "nausea"
+    ],
+    "indications": [
+      "hypoparathyroidism",
+      "rickets"
+    ],
+    "side_effects": [
+      "constipation",
+      "hypercalcemia",
+      "kidney stones",
+      "nausea"
+    ],
+    "mechanism_of_action": "Promotes calcium and phosphate absorption, bone mineralization",
+    "dosage_strength": "400IU, 1000IU, 2000IU, 5000IU",
+    "dosage_form": "Tablet, Capsule, Drops",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Voriconazole",
+    "brand_name": "Vfend",
+    "drug_class": "Azole Antifungal",
+    "manufacturer": "Pfizer",
+    "symptoms": [],
+    "indications": [
+      "fusariosis",
+      "invasive aspergillosis",
+      "serious fungal infections"
+    ],
+    "side_effects": [
+      "hepatotoxicity",
+      "photosensitivity",
+      "qt prolongation",
+      "visual disturbances"
+    ],
+    "mechanism_of_action": "Inhibits fungal CYP51, reduces ergosterol synthesis",
+    "dosage_strength": "50mg, 200mg",
+    "dosage_form": "Tablet, Injection, Suspension",
+    "route": "Oral, Iv"
+  },
+  {
+    "drug_name": "Warfarin",
+    "brand_name": "Coumadin",
+    "drug_class": "Anticoagulant",
+    "manufacturer": "Bristol-Myers Squibb",
+    "symptoms": [
+      "abdominal pain",
+      "back pain",
+      "bleeding",
+      "bruising",
+      "chest pain",
+      "joint pain",
+      "muscle pain",
+      "swelling"
+    ],
+    "indications": [
+      "atrial fibrillation",
+      "blood clots",
+      "deep vein thrombosis",
+      "mechanical heart valves"
+    ],
+    "side_effects": [
+      "bleeding",
+      "bruising",
+      "skin necrosis",
+      "teratogenicity"
+    ],
+    "mechanism_of_action": "Inhibits vitamin K epoxide reductase, reduces clotting factors",
+    "dosage_strength": "1mg, 2mg, 2.5mg, 5mg, 10mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Zafirlukast",
+    "brand_name": "Accolate",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "manufacturer": "AstraZeneca",
+    "symptoms": [
+      "headache",
+      "muscle pain",
+      "nausea",
+      "shortness of breath",
+      "wheezing"
+    ],
+    "indications": [
+      "asthma"
+    ],
+    "side_effects": [
+      "churg-strauss syndrome",
+      "headache",
+      "hepatotoxicity",
+      "nausea"
+    ],
+    "mechanism_of_action": "Blocks cysteinyl leukotriene receptors",
+    "dosage_strength": "10mg, 20mg",
+    "dosage_form": "Tablet",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Zinc Oxide",
+    "brand_name": "Desitin",
+    "drug_class": "Topical Protectant",
+    "manufacturer": "Johnson & Johnson",
+    "symptoms": [],
+    "indications": [
+      "diaper rash",
+      "sunburn",
+      "sunscreen"
+    ],
+    "side_effects": [
+      "mild skin irritation",
+      "white residue"
+    ],
+    "mechanism_of_action": "Physical barrier, astringent, mild antiseptic, UV blocker",
+    "dosage_strength": "10%, 20%, 40%",
+    "dosage_form": "Cream, Ointment, Paste",
+    "route": "Topical"
+  },
+  {
+    "drug_name": "Zinc Sulfate",
+    "brand_name": "Zincate",
+    "drug_class": "Mineral Supplement",
+    "manufacturer": "Pfizer",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "vomiting"
+    ],
+    "indications": [
+      "wound healing"
+    ],
+    "side_effects": [
+      "copper deficiency",
+      "metallic taste",
+      "nausea",
+      "vomiting"
+    ],
+    "mechanism_of_action": "Essential cofactor for enzymes, immune function, wound healing",
+    "dosage_strength": "10mg, 20mg, 50mg",
+    "dosage_form": "Tablet, Capsule, Syrup",
+    "route": "Oral"
+  },
+  {
+    "drug_name": "Zoledronic Acid",
+    "brand_name": "Zometa",
+    "drug_class": "Bisphosphonate",
+    "manufacturer": "Novartis",
+    "symptoms": [],
+    "indications": [
+      "bone metastases",
+      "hypercalcemia of malignancy"
+    ],
+    "side_effects": [
+      "flu-like symptoms",
+      "hypocalcemia",
+      "osteonecrosis of jaw",
+      "renal impairment"
+    ],
+    "mechanism_of_action": "Inhibits osteoclast-mediated bone resorption",
+    "dosage_strength": "4mg, 5mg",
+    "dosage_form": "Injection",
+    "route": "Iv"
+  }
+]

@@ -1,0 +1,138 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model files (large binary files)
+models/medical_ner_model/ner/model
+models/medical_ner_model/parser/model
+models/medical_ner_model/senter/model
+models/medical_ner_model/tagger/model
+models/medical_ner_model/tok2vec/model
+models/medical_ner_model/lemmatizer/lookups/lookups.bin
+models/medical_ner_model/vocab/lookups.bin
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+
+# Test files
+test_*.py
+*_test.py
+verify_*.py
+
+# Backup files
+*_before_*.json
+*_old_*.json
+*_backup.json
+data/raw/*_before_*.json
+data/raw/*_old_*.json
+
+# CSV exports (can be regenerated)
+drugs_for_mongodb.csv
+
+# Documentation (optional - remove if you want to track these)
+# FIXES_APPLIED.md
+# API_RESPONSE_FORMAT.md
+# MONGODB_IMPORT_GUIDE.md
+# CSV_GENERATION_SUMMARY.md
+# DRUG_MATCHING_QUERIES.md
+
+# Utility scripts (optional - remove if you want to track these)
+convert_to_csv.py
+import_to_mongodb.py
+test_fixes.py
+test_drug_matching_queries.py
+cleanup_files.py
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Misc
+.cache/
+.temp/
+temp/
+tmp/

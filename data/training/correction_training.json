@@ -1,0 +1,2757 @@
+[
+  {
+    "text": "headache getting better",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms improved",
+    "entities": []
+  },
+  {
+    "text": "i used to have fatigue",
+    "entities": [
+      [
+        15,
+        22,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms worse today",
+    "entities": [
+      [
+        15,
+        20,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea since the past 1 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea better today",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "used to have chills",
+    "entities": [
+      [
+        13,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling worse",
+    "entities": []
+  },
+  {
+    "text": "cough started for the past 2 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue much worse",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting cough",
+    "entities": [
+      [
+        8,
+        13,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fever getting better",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting much better",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain started for the past 5 weeks",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue getting better",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting headache",
+    "entities": [
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain worse today",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms good",
+    "entities": []
+  },
+  {
+    "text": "fatigue began last week",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache worse since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have fever",
+    "entities": [
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain started over the past 5 days",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        21,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath getting worse",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling cough",
+    "entities": [
+      [
+        8,
+        13,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting fever",
+    "entities": [
+      [
+        8,
+        13,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "body aches started for the past week",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "getting improved",
+    "entities": []
+  },
+  {
+    "text": "sweating started for the past 7 months",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having sweating for the past 5 days",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "feeling unwell",
+    "entities": []
+  },
+  {
+    "text": "feeling sore throat",
+    "entities": [
+      [
+        8,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have stomach pain",
+    "entities": [
+      [
+        15,
+        27,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting sore throat",
+    "entities": [
+      [
+        8,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having fatigue for the past month",
+    "entities": [
+      [
+        7,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having shortness of breath for the past 2 weeks",
+    "entities": [
+      [
+        7,
+        26,
+        "SYMPTOM"
+      ],
+      [
+        27,
+        47,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue getting worse",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "fever started for the past month",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath getting better",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting better",
+    "entities": []
+  },
+  {
+    "text": "fever started for the past week",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms bad",
+    "entities": []
+  },
+  {
+    "text": "chest pain for the past month",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting getting worse",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "nausea getting better",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "improved today",
+    "entities": []
+  },
+  {
+    "text": "having vomiting for the past month",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "worse today",
+    "entities": []
+  },
+  {
+    "text": "chills over the past 2 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "getting good",
+    "entities": []
+  },
+  {
+    "text": "i used to have sweating",
+    "entities": [
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic sweating for the past week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting started yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "severe headache over the past 2 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "condition improved",
+    "entities": []
+  },
+  {
+    "text": "weakness started for the past 3 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea for the past month",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea getting worse",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having sore throat for the past week",
+    "entities": [
+      [
+        7,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue much better",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "used to have sore throat",
+    "entities": [
+      [
+        13,
+        24,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having body aches since the past 1 days",
+    "entities": [
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "getting sick",
+    "entities": []
+  },
+  {
+    "text": "moderate chills for the past 1 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fatigue for the past month",
+    "entities": [
+      [
+        0,
+        7,
+        "SYMPTOM"
+      ],
+      [
+        8,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea started for the past 3 weeks",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "body aches for the past 7 weeks",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        11,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "better today",
+    "entities": []
+  },
+  {
+    "text": "chronic fever for the past week",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever started yesterday",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        23,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having chest pain over the past 3 days",
+    "entities": [
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea started since the past 5 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills getting worse",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms worse",
+    "entities": []
+  },
+  {
+    "text": "i used to have cough",
+    "entities": [
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough started over the past 7 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute weakness for the past 2 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough started for the past week",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have chest pain",
+    "entities": [
+      [
+        15,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "body aches getting worse",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough getting better",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having shortness of breath for the past month",
+    "entities": [
+      [
+        7,
+        26,
+        "SYMPTOM"
+      ],
+      [
+        27,
+        45,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath worse since yesterday",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        26,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain began last week",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic body aches over the past 5 days",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough began last week",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        21,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having chest pain for the past 7 days",
+    "entities": [
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath better today",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        27,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have fever but now sweating",
+    "entities": [
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        29,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chills getting better",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have vomiting but now cough",
+    "entities": [
+      [
+        15,
+        23,
+        "SYMPTOM"
+      ],
+      [
+        32,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have chills",
+    "entities": [
+      [
+        15,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat for the past 5 weeks",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath started since the past 3 days",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        49,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild sweating over the past 5 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain much better",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "much better now",
+    "entities": []
+  },
+  {
+    "text": "shortness of breath better since yesterday",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        27,
+        42,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild weakness since the past 3 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "weakness better since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chest pain started yesterday",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath since the past 1 days",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain getting better",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "body aches started yesterday",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        28,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache started over the past 7 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate weakness for the past month",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having headache over the past 3 days",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough much worse",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sweating started since the past 5 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "nausea much worse",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having back pain over the past 3 days",
+    "entities": [
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills better since yesterday",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "sweating worse today",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        20,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting better since yesterday",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain getting worse",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting worse",
+    "entities": []
+  },
+  {
+    "text": "i used to have cough but now vomiting",
+    "entities": [
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        29,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having body aches for the past month",
+    "entities": [
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute fatigue for the past 7 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "acute chills for the past month",
+    "entities": [
+      [
+        0,
+        5,
+        "SEVERITY"
+      ],
+      [
+        6,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having fatigue for the past 3 months",
+    "entities": [
+      [
+        7,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting getting better",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having fever over the past 3 days",
+    "entities": [
+      [
+        7,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "stomach pain better today",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "weakness getting worse",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "getting back pain",
+    "entities": [
+      [
+        8,
+        17,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "dizziness getting worse",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having nausea for the past month",
+    "entities": [
+      [
+        7,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate dizziness for the past 2 weeks",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        18,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "feeling good",
+    "entities": []
+  },
+  {
+    "text": "severe body aches since the past 1 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        17,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic sore throat for the past month",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills over the past 5 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough started for the past 2 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills started for the past 5 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath for the past 7 months",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate fatigue for the past 2 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic headache for the past 2 days",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "weakness started over the past 2 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dizziness better today",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        22,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat began last week",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "weakness much worse",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chronic sweating for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "dizziness worse since yesterday",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills much worse",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "body aches started for the past 7 weeks",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic shortness of breath over the past 1 days",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        27,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        48,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "weakness getting better",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "headache much worse",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have fatigue but now shortness of breath",
+    "entities": [
+      [
+        15,
+        22,
+        "SYMPTOM"
+      ],
+      [
+        31,
+        50,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe stomach pain for the past 3 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having weakness for the past 7 days",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills began last week",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        22,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "back pain over the past 3 days",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        10,
+        30,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough getting worse",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "severe dizziness for the past 3 months",
+    "entities": [
+      [
+        0,
+        6,
+        "SEVERITY"
+      ],
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "feeling improved",
+    "entities": []
+  },
+  {
+    "text": "mild body aches for the past month",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "good today",
+    "entities": []
+  },
+  {
+    "text": "used to have shortness of breath",
+    "entities": [
+      [
+        13,
+        32,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting much worse",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath started for the past week",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        45,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever for the past 2 months",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "feeling bad",
+    "entities": []
+  },
+  {
+    "text": "nausea over the past 1 days",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        27,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "headache started for the past month",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having fever for the past month",
+    "entities": [
+      [
+        7,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        31,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have back pain but now vomiting",
+    "entities": [
+      [
+        15,
+        24,
+        "SYMPTOM"
+      ],
+      [
+        33,
+        41,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath since the past 2 days",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "mild vomiting over the past 2 days",
+    "entities": [
+      [
+        0,
+        4,
+        "SEVERITY"
+      ],
+      [
+        5,
+        13,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "body aches started for the past 5 days",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        19,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "bad today",
+    "entities": []
+  },
+  {
+    "text": "dizziness started over the past 7 days",
+    "entities": [
+      [
+        0,
+        9,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        38,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "getting stomach pain",
+    "entities": [
+      [
+        8,
+        20,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have body aches",
+    "entities": [
+      [
+        15,
+        25,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "not feeling well",
+    "entities": []
+  },
+  {
+    "text": "having sweating since the past 3 days",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "getting bad",
+    "entities": []
+  },
+  {
+    "text": "stomach pain much better",
+    "entities": [
+      [
+        0,
+        12,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having vomiting for the past 7 months",
+    "entities": [
+      [
+        7,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        37,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chills better today",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        19,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have cough but now weakness",
+    "entities": [
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        29,
+        37,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "moderate nausea for the past week",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        15,
+        "SYMPTOM"
+      ],
+      [
+        16,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having back pain for the past 2 days",
+    "entities": [
+      [
+        7,
+        16,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        36,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "feeling nausea",
+    "entities": [
+      [
+        8,
+        14,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough over the past 1 days",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "body aches began last week",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "feeling chest pain",
+    "entities": [
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "chills for the past month",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        7,
+        25,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "used to have weakness",
+    "entities": [
+      [
+        13,
+        21,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "body aches getting better",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "having cough since the past 7 days",
+    "entities": [
+      [
+        7,
+        12,
+        "SYMPTOM"
+      ],
+      [
+        13,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "chronic sore throat for the past 5 months",
+    "entities": [
+      [
+        0,
+        7,
+        "SEVERITY"
+      ],
+      [
+        8,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        41,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "feeling weakness",
+    "entities": [
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling sweating",
+    "entities": [
+      [
+        8,
+        16,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "not good",
+    "entities": []
+  },
+  {
+    "text": "chills started for the past week",
+    "entities": [
+      [
+        0,
+        6,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        32,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "fever began last week",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        21,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "weakness began last week",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        24,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have cough but now fever",
+    "entities": [
+      [
+        15,
+        20,
+        "SYMPTOM"
+      ],
+      [
+        29,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "feeling fatigue",
+    "entities": [
+      [
+        8,
+        15,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "vomiting over the past 3 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SYMPTOM"
+      ],
+      [
+        9,
+        29,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "symptoms better",
+    "entities": []
+  },
+  {
+    "text": "chest pain getting better",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat started for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        40,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "having stomach pain for the past 3 days",
+    "entities": [
+      [
+        7,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        20,
+        39,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "body aches better since yesterday",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        18,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "moderate fever over the past 5 days",
+    "entities": [
+      [
+        0,
+        8,
+        "SEVERITY"
+      ],
+      [
+        9,
+        14,
+        "SYMPTOM"
+      ],
+      [
+        15,
+        35,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "sore throat since the past 5 days",
+    "entities": [
+      [
+        0,
+        11,
+        "SYMPTOM"
+      ],
+      [
+        12,
+        33,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "cough for the past 5 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        6,
+        26,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "body aches worse today",
+    "entities": [
+      [
+        0,
+        10,
+        "SYMPTOM"
+      ],
+      [
+        17,
+        22,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "getting body aches",
+    "entities": [
+      [
+        8,
+        18,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "i used to have shortness of breath",
+    "entities": [
+      [
+        15,
+        34,
+        "SYMPTOM"
+      ]
+    ]
+  },
+  {
+    "text": "cough started for the past 1 weeks",
+    "entities": [
+      [
+        0,
+        5,
+        "SYMPTOM"
+      ],
+      [
+        14,
+        34,
+        "DURATION"
+      ]
+    ]
+  },
+  {
+    "text": "shortness of breath started for the past 7 months",
+    "entities": [
+      [
+        0,
+        19,
+        "SYMPTOM"
+      ],
+      [
+        28,
+        49,
+        "DURATION"
+      ]
+    ]
+  }
+]
