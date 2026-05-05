@@ -34,6 +34,12 @@ STOPWORDS_TO_FILTER = {
     "really", "extremely", "highly", "too", "so", "such",
     "almost", "nearly", "mostly", "partly", "partially",
     "aftr", "aft", "bfr", "bf",  # Common typos
+    "alot", "a lot",  # Common typos for "a lot"
+    
+    # Question words and phrases
+    "which", "what", "when", "where", "why", "how",
+    "which drug", "what medicine", "what drug",
+    "need", "need to", "want", "want to", "use", "take",
     
     # Medical context words (not symptoms by themselves)
     "temperature", "feeling", "normal", "abnormal",

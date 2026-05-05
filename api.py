@@ -13,6 +13,7 @@ Features:
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, ConfigDict
 from typing import List, Optional
+from pathlib import Path
 import spacy
 from spacy.language import Language
 import json
@@ -41,6 +42,12 @@ STOPWORDS_TO_FILTER = {
     "really", "extremely", "highly", "too", "so", "such",
     "almost", "nearly", "mostly", "partly", "partially",
     "aftr", "aft", "bfr", "bf",  # Common typos
+    "alot", "a lot",  # Common typos for "a lot"
+    
+    # Question words and phrases
+    "which", "what", "when", "where", "why", "how",
+    "which drug", "what medicine", "what drug",
+    "need", "need to", "want", "want to", "use", "take",
     
     # Medical context words (not symptoms by themselves)
     "temperature", "feeling", "normal", "abnormal",
@@ -351,7 +358,18 @@ async def lifespan(app: FastAPI):
     
     try:
         print("🔄 Loading spaCy model...")
-        nlp = spacy.load("models/medical_ner_model")
+        
+        # Try to load trained model first, fallback to base model
+        model_path = "models/medical_ner_model"
+        if Path(model_path).exists():
+            nlp = spacy.load(model_path)
+            print(f"✅ Loaded trained model from {model_path}")
+        else:
+            # Fallback to base model (for deployment without trained model)
+            nlp = spacy.load("en_core_web_md")
+            print("✅ Loaded base model: en_core_web_md")
+            print("⚠️  Using base model without custom training")
+        
         print("✅ Model loaded successfully")
         
         # Add sentencizer (required for negex)
