@@ -48,6 +48,7 @@ STOPWORDS_TO_FILTER = {
     "which", "what", "when", "where", "why", "how",
     "which drug", "what medicine", "what drug",
     "need", "need to", "want", "want to", "use", "take",
+    "drug", "medicine", "medication", "tablet", "pill",  # Medical terms used in questions
     
     # Medical context words (not symptoms by themselves)
     "temperature", "feeling", "normal", "abnormal",
@@ -361,11 +362,12 @@ async def lifespan(app: FastAPI):
         
         # Try to load trained model first, fallback to base model
         model_path = "models/medical_ner_model"
-        if Path(model_path).exists():
+        try:
             nlp = spacy.load(model_path)
             print(f"✅ Loaded trained model from {model_path}")
-        else:
+        except (OSError, IOError, FileNotFoundError):
             # Fallback to base model (for deployment without trained model)
+            print(f"⚠️  Trained model not found at {model_path}")
             nlp = spacy.load("en_core_web_md")
             print("✅ Loaded base model: en_core_web_md")
             print("⚠️  Using base model without custom training")
@@ -394,9 +396,9 @@ async def lifespan(app: FastAPI):
             for duration in patterns_data.get("durations", []):
                 patterns.append({"label": "DURATION", "pattern": duration})
             
-            # Add entity ruler
+            # Add entity ruler with overwrite mode
             if "entity_ruler" not in nlp.pipe_names:
-                ruler = nlp.add_pipe("entity_ruler", before="ner")
+                ruler = nlp.add_pipe("entity_ruler", before="ner", config={"overwrite_ents": True})
                 ruler.add_patterns(patterns)
                 print(f"✅ Entity Ruler added with {len(patterns)} patterns")
                 print(f"   - Diseases: {len(patterns_data.get('diseases', []))}")
@@ -404,6 +406,7 @@ async def lifespan(app: FastAPI):
                 print(f"   - Severities: {len(patterns_data.get('severities', []))}")
                 print(f"   - Durations: {len(patterns_data.get('durations', []))}")
                 print(f"   - Total: {len(patterns)} patterns")
+                print(f"   - Overwrite mode: ON (Entity Ruler takes priority)")
             
         except FileNotFoundError:
             print(f"⚠️  Pattern file not found: {patterns_path}")

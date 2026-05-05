@@ -10,5 +10,4 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.10.13
-      - key: PORT
-        value: 10000
+    healthCheckPath: /health

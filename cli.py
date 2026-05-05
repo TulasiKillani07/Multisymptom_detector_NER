@@ -40,6 +40,7 @@ STOPWORDS_TO_FILTER = {
     "which", "what", "when", "where", "why", "how",
     "which drug", "what medicine", "what drug",
     "need", "need to", "want", "want to", "use", "take",
+    "drug", "medicine", "medication", "tablet", "pill",  # Medical terms used in questions
     
     # Medical context words (not symptoms by themselves)
     "temperature", "feeling", "normal", "abnormal",
@@ -241,9 +242,9 @@ def load_ner_model():
             patterns.append({"label": "DURATION", "pattern": duration})
         
         if "entity_ruler" not in nlp.pipe_names:
-            ruler = nlp.add_pipe("entity_ruler", before="ner")
+            ruler = nlp.add_pipe("entity_ruler", before="ner", config={"overwrite_ents": True})
             ruler.add_patterns(patterns)
-            print(f"✅ Entity Ruler added with {len(patterns)} patterns")
+            print(f"✅ Entity Ruler added with {len(patterns)} patterns (overwrite mode: ON)")
     
     except FileNotFoundError:
         print(f"⚠️  Pattern file not found: {patterns_path}")

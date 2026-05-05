@@ -64,14 +64,14 @@ dmypy.json
 .coverage
 htmlcov/
 
-# Model files (large binary files)
-models/medical_ner_model/ner/model
-models/medical_ner_model/parser/model
-models/medical_ner_model/senter/model
-models/medical_ner_model/tagger/model
-models/medical_ner_model/tok2vec/model
-models/medical_ner_model/lemmatizer/lookups/lookups.bin
-models/medical_ner_model/vocab/lookups.bin
+# Model files (large binary files) - COMMENTED OUT TO INCLUDE IN REPO
+# models/medical_ner_model/ner/model
+# models/medical_ner_model/parser/model
+# models/medical_ner_model/senter/model
+# models/medical_ner_model/tagger/model
+# models/medical_ner_model/tok2vec/model
+# models/medical_ner_model/lemmatizer/lookups/lookups.bin
+# models/medical_ner_model/vocab/lookups.bin
 
 # Temporary files
 *.tmp
